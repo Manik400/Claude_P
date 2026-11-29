@@ -1,6 +1,17 @@
 {
- "updated": "2026-11-29T14:51:24Z",
+ "updated": "2026-11-29T18:12:51Z",
  "items": [
+  {
+   "id": "naukri-20261129-181251-naukri-openings-2026-11-13-run-3",
+   "kind": "naukri",
+   "title": "Naukri openings 2026-11-13 run 3",
+   "when": "2026-11-29T18:12:51Z",
+   "file": "data/naukri/naukri-20261129-181251-naukri-openings-2026-11-13-run-3.html",
+   "bytes": 121701,
+   "meta": {
+    "jobs_file": "data/naukri/naukri-20261129-181251-naukri-openings-2026-11-13-run-3.jobs.json"
+   }
+  },
   {
    "id": "careers-20261129-145124-engineer-senior-software-developer-sse-s",
    "kind": "careers",
@@ -1832,18 +1843,6 @@
    "bytes": 70070,
    "meta": {
     "jobs_file": "data/naukri/naukri-20261116-091446-naukri-openings-2026-11-16-run-1-last-24.jobs.json",
-    "jobs": "100"
-   }
-  },
-  {
-   "id": "naukri-20261116-091446-naukri-openings-2026-11-16-run-2-early",
-   "kind": "naukri",
-   "title": "Job Openings 2026-11-16 r2 - Early",
-   "when": "2026-11-16T09:14:46Z",
-   "file": "data/naukri/naukri-20261116-091446-naukri-openings-2026-11-16-run-2-early.html",
-   "bytes": 71135,
-   "meta": {
-    "jobs_file": "data/naukri/naukri-20261116-091446-naukri-openings-2026-11-16-run-2-early.jobs.json",
     "jobs": "100"
    }
   },
