@@ -1,0 +1,537 @@
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function () {
+  try {
+    var r = document.documentElement, t = localStorage.getItem('jh:theme') || 'auto';
+    if (t === 'light' || t === 'dark') r.setAttribute('data-theme', t);
+    if (localStorage.getItem('jh:ui') === 'v2') {
+      r.setAttribute('data-ui', 'v2');
+      var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap'; document.head.appendChild(l);
+    }
+  } catch (e) { /* private window: follow the device */ }
+})();</script>
+
+<title>Job Openings 2026-11-29 r4</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  html { font-size: clamp(14.5px, calc(0.28vw + 11.2px), 18px); } @media (max-width: 899px) { html { font-size: 16px; } }  /* text scales with the screen */
+
+  :root {
+    --bg: #f2f4f7;
+    --surface: #ffffff;
+    --surface-2: #fafbfc;
+    --line: #dde2e9;
+    --ink: #161b22;
+    --muted: #5b6675;
+    --accent: #1f5c8b;
+    --accent-soft: #e8f0f7;
+    --accent-on: #ffffff;
+    --new: #a15c07;
+    --new-soft: #fdf3e3;
+    --good: #166534;
+    --good-soft: #e6f4ea;
+    --shadow: 0 1px 2px rgba(22, 27, 34, .06), 0 4px 12px rgba(22, 27, 34, .04);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0e1218;
+      --surface: #161c25;
+      --surface-2: #1b222c;
+      --line: #2a3441;
+      --ink: #e7ecf3;
+      --muted: #8d99a9;
+      --accent: #6aa9d8;
+      --accent-soft: #17293a;
+      --accent-on: #0e1218;
+      --new: #e0a54a;
+      --new-soft: #2e2413;
+      --good: #6ec48c;
+      --good-soft: #14291c;
+      --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 4px 14px rgba(0, 0, 0, .3);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0e1218;
+    --surface: #161c25;
+    --surface-2: #1b222c;
+    --line: #2a3441;
+    --ink: #e7ecf3;
+    --muted: #8d99a9;
+    --accent: #6aa9d8;
+    --accent-soft: #17293a;
+    --accent-on: #0e1218;
+    --new: #e0a54a;
+    --new-soft: #2e2413;
+    --good: #6ec48c;
+    --good-soft: #14291c;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 4px 14px rgba(0, 0, 0, .3);
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Source Sans 3", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    font-size: 0.9375rem;
+    line-height: 1.5;
+  }
+  .wrap { max-width: none; margin: 0; padding: 32px clamp(14px, 2.2vw, 36px) 80px; }  /* fill the screen - no empty side margins */
+
+  header { display: flex; flex-direction: column; gap: 6px; margin-bottom: 24px; }
+  .eyebrow {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 0.75rem; letter-spacing: .09em; text-transform: uppercase; color: var(--muted);
+  }
+  h1 {
+    font-family: Archivo, ui-sans-serif, system-ui, sans-serif;
+    font-weight: 700; font-size: clamp(26px, 4vw, 36px);
+    margin: 0; letter-spacing: -.02em; text-wrap: balance;
+  }
+  .sub { color: var(--muted); }
+
+  .stats { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0 18px; }
+  .stat {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+    padding: 12px 16px; min-width: 116px; box-shadow: var(--shadow);
+  }
+  .stat b {
+    display: block; font-family: "IBM Plex Mono", monospace; font-variant-numeric: tabular-nums;
+    font-size: 1.5rem; font-weight: 500; line-height: 1.15;
+  }
+  .stat span {
+    font-size: 0.6875rem; letter-spacing: .07em; text-transform: uppercase; color: var(--muted);
+    font-family: "IBM Plex Mono", monospace;
+  }
+  .stat.is-applied b { color: var(--good); }
+  .stat.is-new b { color: var(--new); }
+
+  .bar {
+    position: sticky; top: 0; z-index: 5;
+    display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+    background: var(--bg); padding: 6px 0; border-bottom: 1px solid var(--line); margin-bottom: 4px;
+  }
+  .chip {
+    font: 500 0.8125rem/1 Archivo, sans-serif;
+    border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+    padding: 5px 11px; border-radius: 999px; cursor: pointer;
+  }
+  .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-on); }
+  @media (max-height: 760px) { .bar { position: static; } }
+  .chip:focus-visible, .row a:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .spacer { flex: 1 1 auto; }
+  .bar-sep { width: 1px; align-self: stretch; background: var(--line); margin: 0 3px; }
+  .bar-label {
+    font-family: "IBM Plex Mono", monospace; font-size: 0.6875rem; letter-spacing: .08em;
+    text-transform: uppercase; color: var(--muted); padding-right: 2px;
+  }
+  .search {
+    font: 400 0.875rem "Source Sans 3", sans-serif; color: var(--ink);
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 8px; padding: 5px 10px; min-width: 180px; flex: 1 1 200px;
+  }
+
+  .group-head {
+    display: flex; align-items: baseline; gap: 10px;
+    margin: 26px 0 10px; padding-bottom: 6px; border-bottom: 2px solid var(--ink);
+  }
+  .group-head h2 {
+    font-family: Archivo, sans-serif; font-size: 0.9375rem; font-weight: 700;
+    letter-spacing: .06em; text-transform: uppercase; margin: 0;
+  }
+  .group-head .count { font-family: "IBM Plex Mono", monospace; font-size: 0.8125rem; color: var(--muted); }
+
+  .row {
+    display: grid;
+    grid-template-columns: 34px 1fr 172px 120px 92px;
+    gap: 14px; align-items: start;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+    padding: 13px 15px; margin-bottom: 7px; box-shadow: var(--shadow);
+  }
+  .row.done { background: var(--good-soft); border-color: color-mix(in srgb, var(--good) 30%, var(--line)); }
+  .row.done .title a { text-decoration: line-through; opacity: .62; }
+  .row input[type="checkbox"] { width: 19px; height: 19px; margin-top: 2px; accent-color: var(--good); cursor: pointer; }
+
+  .title { font-family: Archivo, sans-serif; font-weight: 600; font-size: 0.9688rem; line-height: 1.3; }
+  .title a { color: var(--ink); text-decoration: none; }
+  .title a:hover { color: var(--accent); text-decoration: underline; }
+  .company { color: var(--muted); font-size: 0.8438rem; margin-top: 2px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
+  .tag {
+    font-family: "IBM Plex Mono", monospace; font-size: 0.6562rem; letter-spacing: .05em;
+    text-transform: uppercase; padding: 2px 7px; border-radius: 4px;
+    border: 1px solid var(--line); color: var(--muted); background: var(--surface-2);
+  }
+  .tag.new { color: var(--new); background: var(--new-soft); border-color: color-mix(in srgb, var(--new) 32%, var(--line)); }
+  .tag.remote { color: var(--accent); background: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 32%, var(--line)); }
+  .tag.easy { color: var(--good); background: var(--good-soft); border-color: color-mix(in srgb, var(--good) 32%, var(--line)); }
+  .note { color: var(--muted); font-size: 0.7812rem; margin-top: 6px; }
+  .note.ai { color: var(--ink); border-left: 2px solid var(--accent); padding-left: 8px; }
+
+  .meta { font-size: 0.8125rem; color: var(--muted); }
+  .meta div + div { margin-top: 3px; }
+  .rank {
+    font-family: "IBM Plex Mono", monospace; font-variant-numeric: tabular-nums;
+    font-size: 1.0625rem; text-align: right; color: var(--accent);
+  }
+  .rank small { display: block; font-size: 0.5938rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+
+  .empty { color: var(--muted); padding: 26px 0; text-align: center; }
+
+  /* Shared with the interview-prep page, which links back here. */
+  nav.top {
+    display: flex; flex-wrap: wrap; gap: 4px; align-items: center;
+    border-bottom: 1px solid var(--line); margin-bottom: 22px;
+  }
+  nav.top a, nav.top span.here {
+    font: 600 0.8438rem/1 Archivo, sans-serif; text-decoration: none;
+    padding: 11px 15px; border-bottom: 2px solid transparent; color: var(--muted);
+    border-radius: 6px 6px 0 0;
+  }
+  nav.top a:hover { color: var(--ink); background: var(--surface-2); }
+  nav.top span.here { color: var(--ink); border-bottom-color: var(--accent); }
+  nav.top a.disabled { opacity: .45; pointer-events: none; }
+
+  /* Each scan of the day keeps its own page, so this is how you get back to
+     the 08:52 list from the 18:11 one. */
+  nav.runs {
+    display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline;
+    margin: -14px 0 20px; font: 400 0.7812rem/1.6 "Source Sans 3", sans-serif;
+  }
+  nav.runs .label { color: var(--muted); margin-right: 2px; }
+  nav.runs a, nav.runs span.here {
+    padding: 3px 9px; border-radius: 999px; text-decoration: none;
+    border: 1px solid var(--line); color: var(--muted);
+    font: 500 0.7812rem/1.6 "IBM Plex Mono", monospace;
+  }
+  nav.runs a:hover { color: var(--ink); background: var(--surface-2); }
+  nav.runs span.here { color: var(--ink); border-color: var(--accent); background: var(--surface-2); }
+  nav.runs .sep { color: var(--line); padding: 0 4px; }
+
+  footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.8125rem; }
+  footer code { font-family: "IBM Plex Mono", monospace; font-size: 0.75rem; }
+
+  @media (max-width: 760px) {
+    .row { grid-template-columns: 30px 1fr; }
+    .meta, .rank { grid-column: 2; text-align: left; }
+    .rank { font-size: 0.9375rem; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <nav class="top">
+    <span class="here">Job Scanner</span>
+    <a href="#" class="disabled">Top 10 Jobs</a>
+    <a href="#" class="disabled">Interview Preparation (not generated)</a>
+    <a href="applications.html">Applications sent</a>
+  </nav>
+
+  <nav class="runs">
+    <span class="label">Today&rsquo;s scans</span>
+    <a href="openings-2026-11-29-r1.html">r1</a>
+    <a href="openings-2026-11-29-r2.html">r2</a>
+    <a href="openings-2026-11-29-r3.html">r3</a>
+    <span class="here">r4</span>
+    <span class="sep">|</span>
+    <a href="openings-2026-11-28-r1.html">11-28</a>
+    <a href="openings-2026-11-27-r3.html">11-27</a>
+    <a href="openings-2026-11-26-r3.html">11-26</a>
+    <a href="openings-2026-11-25-r3.html">11-25</a>
+  </nav>
+
+  <header>
+    <div class="eyebrow">2026-11-29 &middot; scan 4 &middot; All locations &middot; first seen today</div>
+    <h1>95 openings, 95 new today</h1>
+    <p class="sub">Every opening this scan found, remote first. Tick a row when you have applied &mdash; ticks are saved in this browser and carry across every day&rsquo;s page.</p>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><b id="s-total">0</b><span>Openings</span></div>
+    <div class="stat is-new"><b id="s-new">0</b><span>New today</span></div>
+    <div class="stat"><b id="s-remote">0</b><span>Remote</span></div>
+    <div class="stat is-applied"><b id="s-applied">0</b><span>Applied</span></div>
+    <div class="stat"><b id="s-left">0</b><span>Still to do</span></div>
+  </div>
+
+  <div class="bar">
+    <span class="fgrp" data-grp="openings.show"><span class="flabel">Show</span><span class="fbody">
+      <button class="chip" data-filter="all" aria-pressed="true">All</button>
+      <button class="chip" data-filter="new" aria-pressed="false">New today</button>
+      <button class="chip" data-filter="remote" aria-pressed="false">Remote</button>
+      <button class="chip" data-filter="easy" aria-pressed="false">One-click apply</button>
+      <button class="chip" data-filter="todo" aria-pressed="false">Not applied</button>
+      <button class="chip" data-filter="mnc" aria-pressed="false">MNC / big tech / unicorn</button>
+      <button class="chip" data-filter="pay" aria-pressed="false">&#8805; 10 LPA</button>
+    </span></span>
+    <span class="fgrp" data-grp="openings.posted"><span class="flabel">Posted</span><span class="fbody">
+      <button class="chip" data-posted="any" aria-pressed="true">Any</button>
+      <button class="chip" data-posted="1" aria-pressed="false">1 day</button>
+      <button class="chip" data-posted="2" aria-pressed="false">2 days</button>
+      <button class="chip" data-posted="7" aria-pressed="false">7 days</button>
+    </span></span>
+    <span class="spacer"></span>
+    <span class="fgrp" data-grp="openings.search"><span class="flabel">Search</span><span class="fbody">
+      <input class="search" id="q" type="search" placeholder="Filter by title or company" aria-label="Filter by title or company">
+    </span></span>
+  </div>
+
+  <div id="list"></div>
+
+  <footer>
+    <p>Generated 2026-11-29 from 95 Naukri and 0 LinkedIn listings.
+    Naukri scores are 0&ndash;100 across skills, title, experience, location and freshness.
+    LinkedIn shows title match only &mdash; its cards carry no skills or experience range, so the two are not the same measure.</p>
+    <p>Ticks are stored in this browser under <code>jobtracker.applied</code>. Clearing site data clears them.</p>
+    <p>Every listing carries a posted date.</p>
+  </footer>
+</div>
+
+<script id="data" type="application/json">[{"id": "naukri:271126500179", "board": "Naukri", "title": "GSOC Engineer", "company": "Telarix", "location": "Remote", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "0-3 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 62.5, "rank_label": "score", "url": "https://www.naukri.com/job-listings-gsoc-engineer-telarix-remote-0-to-3-years-271126500179", "remote": true, "easy": false, "note": "SQL, Linux, Monitoring, Operations", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126500172", "board": "Naukri", "title": "GSOC Engineer", "company": "Tomia", "location": "Remote", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "0-3 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 59.6, "rank_label": "score", "url": "https://www.naukri.com/job-listings-gsoc-engineer-tomia-remote-0-to-3-years-271126500172", "remote": true, "easy": false, "note": "SQL, Linux, Monitoring, Operations", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126500465", "board": "Naukri", "title": "WebXR / Three.js Engineer", "company": "Innovare IT", "location": "Remote", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "2-4 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 57.4, "rank_label": "score", "url": "https://www.naukri.com/job-listings-webxr-three-js-engineer-innovare-it-solutions-remote-2-to-4-years-271126500465", "remote": true, "easy": false, "note": "GIT, Agile, Javascript", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126502857", "board": "Naukri", "title": "Software Engineer", "company": "Cisco", "location": "Bengaluru", "salary": "Not disclosed", "lpa": 17.0, "lpa_kind": "typical", "lpa_source": "typical for Cisco (Big tech, 0-2 yrs)", "mnc": true, "mnc_tier": "bigtech", "mnc_name": "Cisco", "experience": "0-3 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 84.6, "rank_label": "score", "url": "https://www.naukri.com/job-listings-software-engineer-cisco-bengaluru-0-to-3-years-271126502857", "remote": false, "easy": false, "note": "C++, Software, Python, Automation, Data", "ai": "Fit: Candidate has relevant backend and CI/CD experience but lacks C++ and networking protocols.  Gap: C++ and networking protocols", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:110626500882", "board": "Naukri", "title": "Software Engineer", "company": "Bhago Mobility Solutions", "location": "Gurugram", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "2-3 Yrs", "posted": "30+ Days Ago", "age": 171, "rank": 79.6, "rank_label": "score", "url": "https://www.naukri.com/job-listings-software-engineer-bhago-mobility-gurugram-2-to-3-years-110626500882", "remote": false, "easy": false, "note": "c++, css, hibernate, sql, spring, react.js", "ai": "Fit: Strong in Java, Spring Boot, React, AWS, and microservices.", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:281126008602", "board": "Naukri", "title": "Fullstack Developer (Junior & Senior)", "company": "Transformhub", "location": "Navi Mumbai, Thane", "salary": "5-15 Lacs PA", "lpa": 15.0, "lpa_kind": "stated", "lpa_source": "the posting", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "2-7 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 77.1, "rank_label": "score", "url": "https://www.naukri.com/job-listings-fullstack-developer-junior-senior-transformhub-thane-navi-mumbai-2-to-7-years-281126008602", "remote": false, "easy": false, "note": "Kubernetes, Full Stack, SQL, AWS, Cloud", "ai": "Fit: Experienced in Java, React, and microservices, fits well.", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126032056", "board": "Naukri", "title": "Data Scientist", "company": "3 Point Hrm", "location": "Mumbai", "salary": "12-15 Lacs PA", "lpa": 15.0, "lpa_kind": "stated", "lpa_source": "the posting", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "2-7 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 76.6, "rank_label": "score", "url": "https://www.naukri.com/job-listings-data-scientist-3-point-hrm-mumbai-2-to-7-years-271126032056", "remote": false, "easy": false, "note": "Docker, SQL, Data, Python, GIT, API", "ai": "Fit: Candidate has Docker, SQL, and API experience.", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126502975", "board": "Naukri", "title": "Full-Stack-Developer", "company": "Daftar Route", "location": "Gurugram", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-5 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 75.1, "rank_label": "score", "url": "https://www.naukri.com/job-listings-full-stack-developer-daftar-route-private-limited-gurugram-1-to-5-years-271126502975", "remote": false, "easy": false, "note": "GIT, AWS, Backend, Management, Javascript", "ai": "Fit: Experienced Full Stack Engineer with AWS, Docker, and Java skills.", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126504295", "board": "Naukri", "title": "Software Engineer- Java, Microservices, Spring boot, Kafka & Cloud", "company": "Blue Yonder", "location": "Hyderabad", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-3 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 74.9, "rank_label": "score", "url": "https://www.naukri.com/job-listings-software-engineer-java-microservices-spring-boot-kafka-cloud-jda-software-hyderabad-1-to-3-years-271126504295", "remote": false, "easy": false, "note": "Management, Cloud, Spring Boot, Hibernate, Spring", "ai": "Fit: Strong in Spring Boot, Kafka, and microservices; aligns well with job requirements.", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126932579", "board": "Naukri", "title": "Software Engineer - I", "company": "Fujitsu", "location": "Bengaluru", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "2-3 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 74.2, "rank_label": "score", "url": "https://www.naukri.com/job-listings-software-engineer-i-fujitsu-consulting-india-pvt-ltd-bengaluru-2-to-3-years-271126932579", "remote": false, "easy": false, "note": "C++, Development, Linux, .Net, SQL", "ai": "Fit: Candidate has experience in microservices, CI/CD, and real-time systems.", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:281126013012", "board": "Naukri", "title": "Python Full Stack Developer", "company": "Bootlabs", "location": "Mumbai, Navi Mumbai, Thane", "salary": "Not disclosed", "lpa": 9.7, "lpa_kind": "role", "lpa_source": "market median for a full stack developer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "2-5 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 73.3, "rank_label": "score", "url": "https://www.naukri.com/job-listings-python-full-stack-developer-bootlabs-mumbai-thane-navi-mumbai-2-to-5-years-281126013012", "remote": false, "easy": false, "note": "API, Microservices, Python, AWS, React.js", "ai": "Fit: Experience in microservices, React, and AWS aligns well.", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126922090", "board": "Naukri", "title": "Full Stack Developer", "company": "A C Agarwal Share Brokers", "location": "Vadodara", "salary": "Not disclosed", "lpa": 9.7, "lpa_kind": "role", "lpa_source": "market median for a full stack developer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-5 Yrs", "posted": "2 Days Ago", "age": 2, "rank": 72.9, "rank_label": "score", "url": "https://www.naukri.com/job-listings-full-stack-developer-a-c-agarwal-vadodara-3-to-5-years-271126922090", "remote": false, "easy": true, "note": "HTML, Postgresql, Typescript, Rest, CSS, Gitlab", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126920202", "board": "Naukri", "title": "Full Stack Developer", "company": "Concrete Software Solutions", "location": "Greater Noida", "salary": "Not disclosed", "lpa": 9.7, "lpa_kind": "role", "lpa_source": "market median for a full stack developer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "2-4 Yrs", "posted": "2 Days Ago", "age": 2, "rank": 72.5, "rank_label": "score", "url": "https://www.naukri.com/job-listings-full-stack-developer-concrete-software-solutions-pvt-ltd-greater-noida-2-to-4-years-271126920202", "remote": false, "easy": true, "note": "Rest, Development, Full Stack, SQL, Cd", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:021126007157", "board": "Naukri", "title": "UI+Node/Python Developer", "company": "Bounteous", "location": "Hybrid - Bengaluru", "salary": "Not disclosed", "lpa": 7.0, "lpa_kind": "role", "lpa_source": "market median for a backend developer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-5 Yrs", "posted": "3 Days Ago", "age": 3, "rank": 72.3, "rank_label": "score", "url": "https://www.naukri.com/job-listings-ui-node-python-developer-bounteous-bengaluru-3-to-5-years-021126007157", "remote": false, "easy": false, "note": "HTML, API, Data, Python, React.js, Typescript", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:261026917479", "board": "Naukri", "title": "Software Development Engineer 1", "company": "Consultbae", "location": "Hyderabad", "salary": "12-15 Lacs PA", "lpa": 15.0, "lpa_kind": "stated", "lpa_source": "the posting", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-4 Yrs", "posted": "2 Days Ago", "age": 2, "rank": 71.6, "rank_label": "score", "url": "https://www.naukri.com/job-listings-software-development-engineer-1-consultbae-hyderabad-1-to-4-years-261026917479", "remote": false, "easy": true, "note": "Software development, Javascript, Framework, Microservices", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126042486", "board": "Naukri", "title": "Software Engineer", "company": "Elmack Engg Services", "location": "Chennai(Anna Nagar)", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-5 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 71.6, "rank_label": "score", "url": "https://www.naukri.com/job-listings-software-engineer-elmack-engg-services-chennai-3-to-5-years-271126042486", "remote": false, "easy": false, "note": "Core, GIT, Software, Rest, C#, .Net Core", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126500435", "board": "Naukri", "title": "System Software Engineer", "company": "Nvidia", "location": "Bengaluru", "salary": "Not disclosed", "lpa": 25.0, "lpa_kind": "typical", "lpa_source": "typical for Nvidia (Big tech, 0-2 yrs)", "mnc": true, "mnc_tier": "bigtech", "mnc_name": "Nvidia", "experience": "3-8 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 70.2, "rank_label": "score", "url": "https://www.naukri.com/job-listings-system-software-engineer-nvidia-bengaluru-3-to-8-years-271126500435", "remote": false, "easy": false, "note": "C++, Software, Engineering", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126039939", "board": "Naukri", "title": "Senior Java Developer", "company": "FYN Tune Solution", "location": "Navi Mumbai, Mumbai (All Areas), Thane", "salary": "5-15 Lacs PA", "lpa": 15.0, "lpa_kind": "stated", "lpa_source": "the posting", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 68.2, "rank_label": "score", "url": "https://www.naukri.com/job-listings-senior-java-developer-fyn-tune-solution-thane-navi-mumbai-mumbai-all-areas-3-to-8-years-271126039939", "remote": false, "easy": false, "note": "Postgresql, Rest, Framework, Docker", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:040926502026", "board": "Naukri", "title": "Software Engineer", "company": "Mastercard", "location": "Pune", "salary": "Not disclosed", "lpa": 19.0, "lpa_kind": "typical", "lpa_source": "typical for Mastercard (Finance / bank, 0-2 yrs)", "mnc": true, "mnc_tier": "finance", "mnc_name": "Mastercard", "experience": "0-7 Yrs", "posted": "30+ Days Ago", "age": 86, "rank": 66.9, "rank_label": "score", "url": "https://www.naukri.com/job-listings-software-engineer-mastercard-pune-0-to-7-years-040926502026", "remote": false, "easy": false, "note": "Software, Python, Agile", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126504566", "board": "Naukri", "title": "Software Engineer", "company": "Whizhack Technologies", "location": "Gurugram", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "2-4 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 66.6, "rank_label": "score", "url": "https://www.naukri.com/job-listings-software-engineer-whizhack-technologies-pvt-ltd-gurugram-2-to-4-years-271126504566", "remote": false, "easy": false, "note": "Software, Automation, Python, Engineering", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:261126504218", "board": "Naukri", "title": "Software Engineer - AI & Angular or React", "company": "Nice", "location": "Pune", "salary": "Not disclosed", "lpa": 6.4, "lpa_kind": "role", "lpa_source": "market median for a frontend developer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-3 Yrs", "posted": "2 Days Ago", "age": 3, "rank": 66.4, "rank_label": "score", "url": "https://www.naukri.com/job-listings-software-engineer-ai-angular-or-react-nice-pune-1-to-3-years-261126504218", "remote": false, "easy": false, "note": "Angular, Cloud, Development, Github, Software development", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:170626500916", "board": "Naukri", "title": "Software Engineer", "company": "Nehire Technologies", "location": "Noida", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "30+ Days Ago", "age": 165, "rank": 66.0, "rank_label": "score", "url": "https://www.naukri.com/job-listings-software-engineer-nehire-technology-noida-3-to-8-years-170626500916", "remote": false, "easy": false, "note": "c#, css, software development, engineering, hibernate, javascript", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126505316", "board": "Naukri", "title": "Software Developer - C#, Software Tools Development", "company": "Siemens Healthineers", "location": "Bengaluru", "salary": "Not disclosed", "lpa": 12.0, "lpa_kind": "typical", "lpa_source": "typical for Siemens (MNC engineering centre, 0-2 yrs)", "mnc": true, "mnc_tier": "gcc", "mnc_name": "Siemens", "experience": "3-5 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 65.4, "rank_label": "score", "url": "https://www.naukri.com/job-listings-software-developer-c-software-tools-development-siemens-healthcare-bengaluru-3-to-5-years-271126505316", "remote": false, "easy": false, "note": "Software, Software development, Agile, Analysis", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126505500", "board": "Naukri", "title": "Software Development Engineer 2 (SDE 2)", "company": "Convegenius Edu", "location": "Noida", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-5 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 62.4, "rank_label": "score", "url": "https://www.naukri.com/job-listings-software-development-engineer-2-sde-2-convegenius-edu-solutions-pvt-ltd-noida-3-to-5-years-271126505500", "remote": false, "easy": false, "note": "Backend, GIT, Python, Data", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126502853", "board": "Naukri", "title": "Software Engineer", "company": "Cisco", "location": "Bengaluru", "salary": "Not disclosed", "lpa": 17.0, "lpa_kind": "typical", "lpa_source": "typical for Cisco (Big tech, 0-2 yrs)", "mnc": true, "mnc_tier": "bigtech", "mnc_name": "Cisco", "experience": "1-3 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 62.1, "rank_label": "score", "url": "https://www.naukri.com/job-listings-software-engineer-cisco-bengaluru-1-to-3-years-271126502853", "remote": false, "easy": false, "note": "Python", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126502852", "board": "Naukri", "title": "Software Engineer", "company": "Cisco", "location": "Bengaluru, Chennai", "salary": "Not disclosed", "lpa": 17.0, "lpa_kind": "typical", "lpa_source": "typical for Cisco (Big tech, 0-2 yrs)", "mnc": true, "mnc_tier": "bigtech", "mnc_name": "Cisco", "experience": "3-8 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 61.6, "rank_label": "score", "url": "https://www.naukri.com/job-listings-software-engineer-cisco-chennai-bengaluru-3-to-8-years-271126502852", "remote": false, "easy": false, "note": "Automation, Python", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126503725", "board": "Naukri", "title": "Midlevel Backend Developer", "company": "JPR Systems", "location": "Jaipur", "salary": "Not disclosed", "lpa": 7.0, "lpa_kind": "role", "lpa_source": "market median for a backend developer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "0-3 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 61.5, "rank_label": "score", "url": "https://www.naukri.com/job-listings-midlevel-backend-developer-jpr-systems-jaipur-0-to-3-years-271126503725", "remote": false, "easy": false, "note": "Backend, SQL, Development", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:261126504410", "board": "Naukri", "title": "Full Stack Engineer", "company": "Taylor & Francis", "location": "Bengaluru", "salary": "Not disclosed", "lpa": 9.7, "lpa_kind": "role", "lpa_source": "market median for a full stack developer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "2 Days Ago", "age": 3, "rank": 61.4, "rank_label": "score", "url": "https://www.naukri.com/job-listings-full-stack-engineer-taylor-and-francis-group-bengaluru-3-to-8-years-261126504410", "remote": false, "easy": false, "note": "Full Stack, Backend, SQL, Architecture", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126504320", "board": "Naukri", "title": "Wealth Management-Bengaluru-Associate-Software Engineering", "company": "Goldman Sachs", "location": "Bengaluru", "salary": "Not disclosed", "lpa": 24.0, "lpa_kind": "typical", "lpa_source": "typical for Goldman Sachs (Finance / bank, 0-2 yrs)", "mnc": true, "mnc_tier": "finance", "mnc_name": "Goldman Sachs", "experience": "1-3 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 60.7, "rank_label": "score", "url": "https://www.naukri.com/job-listings-wealth-management-bengaluru-associate-software-engineering-goldman-sachs-bengaluru-1-to-3-years-271126504320", "remote": false, "easy": false, "note": "Postgresql, Agile", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126505016", "board": "Naukri", "title": "AI Engineer II", "company": "AMERICAN EXPRESS", "location": "Bengaluru", "salary": "Not disclosed", "lpa": 17.0, "lpa_kind": "typical", "lpa_source": "typical for American Express (Finance / bank, 0-2 yrs)", "mnc": true, "mnc_tier": "finance", "mnc_name": "American Express", "experience": "2-7 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 60.4, "rank_label": "score", "url": "https://www.naukri.com/job-listings-ai-engineer-ii-american-express-india-bengaluru-2-to-7-years-271126505016", "remote": false, "easy": false, "note": "Data, Management, Engineering", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126921082", "board": "Naukri", "title": "Solution Engineer", "company": "IBM", "location": "Bengaluru, Mumbai", "salary": "Not disclosed", "lpa": 10.0, "lpa_kind": "typical", "lpa_source": "typical for IBM (IT services MNC, 0-2 yrs)", "mnc": true, "mnc_tier": "itservices", "mnc_name": "IBM", "experience": "2-6 Yrs", "posted": "2 Days Ago", "age": 2, "rank": 60.1, "rank_label": "score", "url": "https://www.naukri.com/job-listings-solution-engineer-ibm-india-pvt-limited-mumbai-bengaluru-2-to-6-years-271126921082", "remote": false, "easy": false, "note": "Cloud Infrastructure, Streaming, Architecture, Data", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:251126500112", "board": "Naukri", "title": "Programmer", "company": "Ccshau Hisar", "location": "Hisar", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "0-5 Yrs", "posted": "4 Days Ago", "age": 4, "rank": 59.4, "rank_label": "score", "url": "https://www.naukri.com/job-listings-programmer-chaudhary-charan-singh-haryana-agricultural-university-hisar-hisar-0-to-5-years-251126500112", "remote": false, "easy": false, "note": "Software, Software development, Management", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126920712", "board": "Naukri", "title": "Frontend Developer", "company": "Gozo", "location": "Bengaluru, Delhi / NCR, Mumbai", "salary": "Not disclosed", "lpa": 6.4, "lpa_kind": "role", "lpa_source": "market median for a frontend developer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "2-5 Yrs", "posted": "2 Days Ago", "age": 2, "rank": 59.4, "rank_label": "score", "url": "https://www.naukri.com/job-listings-frontend-developer-gozo-technologies-pvt-ltd-mumbai-delhi-ncr-bengaluru-2-to-5-years-271126920712", "remote": false, "easy": true, "note": "HTML, Typescript, Framework", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126936317", "board": "Naukri", "title": "Junior Data/AI Engineer", "company": "Reve Cloud Inc.", "location": "Bengaluru", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "0-2 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 58.8, "rank_label": "score", "url": "https://www.naukri.com/job-listings-junior-data-ai-engineer-reve-cloud-inc-bengaluru-0-to-2-years-271126936317", "remote": false, "easy": true, "note": "Development, SQL, API, Python", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:261126504691", "board": "Naukri", "title": "Software Engineer II", "company": "Antuit", "location": "Bengaluru", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "2 Days Ago", "age": 3, "rank": 58.6, "rank_label": "score", "url": "https://www.naukri.com/job-listings-software-engineer-ii-antuit-inc-bengaluru-3-to-8-years-261126504691", "remote": false, "easy": false, "note": "Linux, Integration, Backend, Agile, Engineering", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:231126917561", "board": "Naukri", "title": "Senior Engineer - Audio DSP", "company": "Qualcomm", "location": "Hyderabad", "salary": "Not disclosed", "lpa": 20.0, "lpa_kind": "typical", "lpa_source": "typical for Qualcomm (Big tech, 0-2 yrs)", "mnc": true, "mnc_tier": "bigtech", "mnc_name": "Qualcomm", "experience": "3-4 Yrs", "posted": "5 Days Ago", "age": 6, "rank": 58.5, "rank_label": "score", "url": "https://www.naukri.com/job-listings-senior-engineer-audio-dsp-qualcomm-india-pvt-ltd-hyderabad-3-to-4-years-231126917561", "remote": false, "easy": false, "note": "Architecture, Processing, Software development", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:120325503973", "board": "Naukri", "title": "Backend Engineer", "company": "Queuebuster", "location": "Noida", "salary": "Not disclosed", "lpa": 7.0, "lpa_kind": "role", "lpa_source": "market median for a backend developer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "2-4 Yrs", "posted": "30+ Days Ago", "age": 627, "rank": 58.4, "rank_label": "score", "url": "https://www.naukri.com/job-listings-backend-engineer-queuebuster-pos-noida-2-to-4-years-120325503973", "remote": false, "easy": false, "note": "SQL, Backend, Linux", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126505018", "board": "Naukri", "title": "Memory Subsystem Firmware Engineer", "company": "Nvidia", "location": "Bengaluru", "salary": "Not disclosed", "lpa": 25.0, "lpa_kind": "typical", "lpa_source": "typical for Nvidia (Big tech, 0-2 yrs)", "mnc": true, "mnc_tier": "bigtech", "mnc_name": "Nvidia", "experience": "3-8 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 58.4, "rank_label": "score", "url": "https://www.naukri.com/job-listings-memory-subsystem-firmware-engineer-nvidia-bengaluru-3-to-8-years-271126505018", "remote": false, "easy": false, "note": "Data, C++, Management", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:231126917547", "board": "Naukri", "title": "NOC Design - Sr Engineer", "company": "Qualcomm", "location": "Bengaluru", "salary": "Not disclosed", "lpa": 20.0, "lpa_kind": "typical", "lpa_source": "typical for Qualcomm (Big tech, 0-2 yrs)", "mnc": true, "mnc_tier": "bigtech", "mnc_name": "Qualcomm", "experience": "2-6 Yrs", "posted": "5 Days Ago", "age": 6, "rank": 58.2, "rank_label": "score", "url": "https://www.naukri.com/job-listings-noc-design-sr-engineer-qualcomm-india-pvt-ltd-bengaluru-2-to-6-years-231126917547", "remote": false, "easy": false, "note": "Architecture, Rest", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:231126917602", "board": "Naukri", "title": "WLAN test - Sr Engineer", "company": "Qualcomm", "location": "Chennai", "salary": "Not disclosed", "lpa": 20.0, "lpa_kind": "typical", "lpa_source": "typical for Qualcomm (Big tech, 0-2 yrs)", "mnc": true, "mnc_tier": "bigtech", "mnc_name": "Qualcomm", "experience": "1-4 Yrs", "posted": "5 Days Ago", "age": 6, "rank": 58.0, "rank_label": "score", "url": "https://www.naukri.com/job-listings-wlan-test-sr-engineer-qualcomm-india-pvt-ltd-chennai-1-to-4-years-231126917602", "remote": false, "easy": false, "note": "Linux", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:251126500768", "board": "Naukri", "title": "Agentic Full-Stack Engineer - India", "company": "Adasoft", "location": "Chennai", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "2-5 Yrs", "posted": "3 Days Ago", "age": 4, "rank": 56.6, "rank_label": "score", "url": "https://www.naukri.com/job-listings-agentic-full-stack-engineer-india-securin-chennai-2-to-5-years-251126500768", "remote": false, "easy": false, "note": "Angular, Rest, Development", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126505549", "board": "Naukri", "title": "Backend Developer", "company": "Simpel Techlabs", "location": "Bengaluru", "salary": "Not disclosed", "lpa": 7.0, "lpa_kind": "role", "lpa_source": "market median for a backend developer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 56.6, "rank_label": "score", "url": "https://www.naukri.com/job-listings-backend-developer-simpel-techlabs-bengaluru-3-to-8-years-271126505549", "remote": false, "easy": false, "note": "Postgresql, SQL, Python", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126920199", "board": "Naukri", "title": "Azure DevOps Engineer ( Kubernetes)", "company": "Concrete Software Solutions", "location": "Hybrid - New Delhi", "salary": "Not disclosed", "lpa": 9.3, "lpa_kind": "role", "lpa_source": "market median for a devops engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-5 Yrs", "posted": "2 Days Ago", "age": 2, "rank": 56.6, "rank_label": "score", "url": "https://www.naukri.com/job-listings-azure-devops-engineer-kubernetes-concrete-software-solutions-pvt-ltd-new-delhi-3-to-5-years-271126920199", "remote": false, "easy": true, "note": "Kubernetes, Cloud Infrastructure, Cloud, Cd", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126504167", "board": "Naukri", "title": "Software Engineer - Databricks", "company": "Smart", "location": "Bengaluru", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-5 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 56.5, "rank_label": "score", "url": "https://www.naukri.com/job-listings-software-engineer-databricks-smart-bengaluru-3-to-5-years-271126504167", "remote": false, "easy": false, "note": "SQL, GIT, Python, Data", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126505870", "board": "Naukri", "title": "Payment Lifecycle Specialist", "company": "JPMorgan Chase Bank", "location": "Bengaluru", "salary": "Not disclosed", "lpa": 19.0, "lpa_kind": "typical", "lpa_source": "typical for JPMorgan Chase (Finance / bank, 0-2 yrs)", "mnc": true, "mnc_tier": "finance", "mnc_name": "JPMorgan Chase", "experience": "0-4 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 55.1, "rank_label": "score", "url": "https://www.naukri.com/job-listings-lifecycle-specialist-jp-morgan-and-chase-bengaluru-0-to-4-years-271126505870", "remote": false, "easy": false, "note": "Analytics, Processing, Analysis", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126501856", "board": "Naukri", "title": "SDE 2", "company": "Soignesys", "location": "Gurugram", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "2-5 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 55.0, "rank_label": "score", "url": "https://www.naukri.com/job-listings-sde-2-soignesys-gurugram-2-to-5-years-271126501856", "remote": false, "easy": false, "note": "Postgresql", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126920569", "board": "Naukri", "title": "MEAN Stack Developer", "company": "Cambium Networks", "location": "Bengaluru", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "2-6 Yrs", "posted": "2 Days Ago", "age": 2, "rank": 54.8, "rank_label": "score", "url": "https://www.naukri.com/job-listings-mean-stack-developer-cambium-networks-bengaluru-2-to-6-years-271126920569", "remote": false, "easy": true, "note": "Angular, Angularjs, Javascript", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126922896", "board": "Naukri", "title": "Software Engineer", "company": "Amrita Technologies", "location": "Kollam", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-5 Yrs", "posted": "2 Days Ago", "age": 2, "rank": 54.8, "rank_label": "score", "url": "https://www.naukri.com/job-listings-software-engineer-amrita-technologies-kollam-3-to-5-years-271126922896", "remote": false, "easy": true, "note": "Integration, Development, SQL", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126505864", "board": "Naukri", "title": "Analyst - Quant Analytics - Analytics Centre of Excellence", "company": "JPMorgan Chase Bank", "location": "Mumbai", "salary": "Not disclosed", "lpa": 19.0, "lpa_kind": "typical", "lpa_source": "typical for JPMorgan Chase (Finance / bank, 0-2 yrs)", "mnc": true, "mnc_tier": "finance", "mnc_name": "JPMorgan Chase", "experience": "3-8 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 53.8, "rank_label": "score", "url": "https://www.naukri.com/job-listings-analyst-quant-analytics-analytics-centre-of-excellence-jp-morgan-and-chase-mumbai-3-to-8-years-271126505864", "remote": false, "easy": false, "note": "Management, Process, Analytics", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126501864", "board": "Naukri", "title": "SDE-2", "company": "Soignesys", "location": "Gurugram", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 53.7, "rank_label": "score", "url": "https://www.naukri.com/job-listings-sde-2-soignesys-gurugram-3-to-8-years-271126501864", "remote": false, "easy": false, "note": "HTTP, Production", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126017286", "board": "Naukri", "title": "Software Engineer 2 To 15 Years", "company": "Emerson", "location": "Bengaluru(BTM Layout)", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "2-7 Yrs", "posted": "2 Days Ago", "age": 2, "rank": 53.5, "rank_label": "score", "url": "https://www.naukri.com/job-listings-software-engineer-2-to-15-years-emerson-bengaluru-2-to-7-years-271126017286", "remote": false, "easy": false, "note": "Architecture, Software, Design", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126954699", "board": "Naukri", "title": "Prompt Engineer", "company": "Hindco Recruitment Consultants", "location": "Pune", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-5 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 53.0, "rank_label": "score", "url": "https://www.naukri.com/job-listings-prompt-engineer-hindco-recruitment-consultants-pune-1-to-5-years-271126954699", "remote": false, "easy": true, "note": "Large, Processing, Data", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126952539", "board": "Naukri", "title": "Prompt Engineer", "company": "Hindco Recruitment Consultants", "location": "Indore", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-5 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 53.0, "rank_label": "score", "url": "https://www.naukri.com/job-listings-prompt-engineer-hindco-recruitment-consultants-indore-1-to-5-years-271126952539", "remote": false, "easy": true, "note": "Large, Processing, Data", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126506066", "board": "Naukri", "title": "Advanced Engineer - Python Testing", "company": "Harman International", "location": "Bengaluru, Kalyani", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 52.7, "rank_label": "score", "url": "https://www.naukri.com/job-listings-advanced-engineer-python-testing-harman-india-kalyani-bengaluru-3-to-8-years-271126506066", "remote": false, "easy": false, "note": "Core, Analytics, Scrum", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126050534", "board": "Naukri", "title": "AI Engineer", "company": "RIBU", "location": "Mumbai (All Areas)", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-5 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 52.2, "rank_label": "score", "url": "https://www.naukri.com/job-listings-ai-engineer-ribu-mumbai-all-areas-1-to-5-years-271126050534", "remote": false, "easy": false, "note": "Large, Python", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126920546", "board": "Naukri", "title": "SDE 2 Python/Django Developer", "company": "Bombay Softwares", "location": "Mumbai", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "2 Days Ago", "age": 2, "rank": 50.8, "rank_label": "score", "url": "https://www.naukri.com/job-listings-sde-2-python-django-developer-bombay-softwares-mumbai-3-to-8-years-271126920546", "remote": false, "easy": true, "note": "Python, Docker, SQL", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126500568", "board": "Naukri", "title": "VBCS developer", "company": "Redolent", "location": "Bengaluru, Hubballi, Mangaluru, Mysuru, Belagavi", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-7 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 50.6, "rank_label": "score", "url": "https://www.naukri.com/job-listings-vbcs-developer-redolent-inc-hubballi-mangaluru-mysuru-bengaluru-belagavi-1-to-7-years-271126500568", "remote": false, "easy": false, "note": "SQL, Data", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126505180", "board": "Naukri", "title": "ADAS Perception Engineer", "company": "Embitel Technologies", "location": "Bengaluru", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 49.6, "rank_label": "score", "url": "https://www.naukri.com/job-listings-adas-perception-engineer-embitel-bengaluru-3-to-8-years-271126505180", "remote": false, "easy": false, "note": "C++, Automation, Python, Analysis", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126505644", "board": "Naukri", "title": "Flutter Mobile App Developer", "company": "Lennox Software", "location": "Jaipur", "salary": "Not disclosed", "lpa": 10.5, "lpa_kind": "role", "lpa_source": "market median for a mobile developer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-4 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 49.4, "rank_label": "score", "url": "https://www.naukri.com/job-listings-flutter-mobile-app-developer-lennox-software-jaipur-1-to-4-years-271126505644", "remote": false, "easy": false, "note": "Flutter", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:261126043936", "board": "Naukri", "title": "Reporting & Insights - Data Engineer", "company": "Omnicom Global Solutions", "location": "Bengaluru", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "2-4 Yrs", "posted": "2 Days Ago", "age": 3, "rank": 49.0, "rank_label": "score", "url": "https://www.naukri.com/job-listings-reporting-insights-data-engineer-omnicom-media-group-bengaluru-2-to-4-years-261126043936", "remote": false, "easy": false, "note": "SQL, Data", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126506034", "board": "Naukri", "title": "Controllers-Product Controllers-Senior Analyst- Bengaluru", "company": "Goldman Sachs", "location": "Bengaluru", "salary": "Not disclosed", "lpa": 24.0, "lpa_kind": "typical", "lpa_source": "typical for Goldman Sachs (Finance / bank, 0-2 yrs)", "mnc": true, "mnc_tier": "finance", "mnc_name": "Goldman Sachs", "experience": "2-6 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 49.0, "rank_label": "score", "url": "https://www.naukri.com/job-listings-controllers-product-controllers-senior-analyst-bengaluru-goldman-sachs-bengaluru-2-to-6-years-271126506034", "remote": false, "easy": false, "note": "", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126952538", "board": "Naukri", "title": "Prompt Engineer", "company": "Hindco Recruitment Consultants", "location": "Jaipur", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-5 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 48.9, "rank_label": "score", "url": "https://www.naukri.com/job-listings-prompt-engineer-hindco-recruitment-consultants-jaipur-1-to-5-years-271126952538", "remote": false, "easy": true, "note": "Processing, AWS", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126952537", "board": "Naukri", "title": "Prompt Engineer", "company": "Hindco Recruitment Consultants", "location": "Kochi", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-5 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 48.9, "rank_label": "score", "url": "https://www.naukri.com/job-listings-prompt-engineer-hindco-recruitment-consultants-kochi-1-to-5-years-271126952537", "remote": false, "easy": true, "note": "Processing, AWS", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126954700", "board": "Naukri", "title": "Prompt Engineer", "company": "Hindco Recruitment Consultants", "location": "Hyderabad", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-5 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 48.9, "rank_label": "score", "url": "https://www.naukri.com/job-listings-prompt-engineer-hindco-recruitment-consultants-hyderabad-1-to-5-years-271126954700", "remote": false, "easy": true, "note": "Processing, AWS", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126949756", "board": "Naukri", "title": "Prompt Engineer", "company": "Hindco Recruitment Consultants", "location": "Noida", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-5 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 48.9, "rank_label": "score", "url": "https://www.naukri.com/job-listings-prompt-engineer-hindco-recruitment-consultants-noida-1-to-5-years-271126949756", "remote": false, "easy": true, "note": "Processing, AWS", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126954701", "board": "Naukri", "title": "Prompt Engineer", "company": "Hindco Recruitment Consultants", "location": "Mumbai", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-5 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 48.2, "rank_label": "score", "url": "https://www.naukri.com/job-listings-prompt-engineer-hindco-recruitment-consultants-mumbai-1-to-5-years-271126954701", "remote": false, "easy": true, "note": "AWS, Processing", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126946701", "board": "Naukri", "title": "Prompt Engineer", "company": "Hindco Recruitment Consultants", "location": "Gurugram", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-5 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 48.2, "rank_label": "score", "url": "https://www.naukri.com/job-listings-prompt-engineer-hindco-recruitment-consultants-gurugram-1-to-5-years-271126946701", "remote": false, "easy": true, "note": "AWS, Processing", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126954698", "board": "Naukri", "title": "Prompt Engineer", "company": "Hindco Recruitment Consultants", "location": "Chennai", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-5 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 48.2, "rank_label": "score", "url": "https://www.naukri.com/job-listings-prompt-engineer-hindco-recruitment-consultants-chennai-1-to-5-years-271126954698", "remote": false, "easy": true, "note": "AWS, Processing", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126955655", "board": "Naukri", "title": "Prompt Engineer", "company": "Hindco Recruitment Consultants", "location": "Bengaluru", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-5 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 48.2, "rank_label": "score", "url": "https://www.naukri.com/job-listings-prompt-engineer-hindco-recruitment-consultants-bengaluru-1-to-5-years-271126955655", "remote": false, "easy": true, "note": "AWS, Processing", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126501831", "board": "Naukri", "title": "Robotics Software Engineer", "company": "Petpooja", "location": "Ahmedabad", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-3 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 47.5, "rank_label": "score", "url": "https://www.naukri.com/job-listings-robotics-software-engineer-prayosha-food-services-pvt-ltd-ahmedabad-1-to-3-years-271126501831", "remote": false, "easy": false, "note": "Motion", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126504604", "board": "Naukri", "title": "Applied AI AM Associate", "company": "JPMorgan Chase Bank", "location": "Bengaluru", "salary": "Not disclosed", "lpa": 19.0, "lpa_kind": "typical", "lpa_source": "typical for JPMorgan Chase (Finance / bank, 0-2 yrs)", "mnc": true, "mnc_tier": "finance", "mnc_name": "JPMorgan Chase", "experience": "3-8 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 47.5, "rank_label": "score", "url": "https://www.naukri.com/job-listings-applied-ai-am-associate-jp-morgan-and-chase-bengaluru-3-to-8-years-271126504604", "remote": false, "easy": false, "note": "Analytics, Analysis", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126504598", "board": "Naukri", "title": "Fund Servicing Analyst", "company": "JPMorgan Chase Bank", "location": "Mumbai", "salary": "Not disclosed", "lpa": 19.0, "lpa_kind": "typical", "lpa_source": "typical for JPMorgan Chase (Finance / bank, 0-2 yrs)", "mnc": true, "mnc_tier": "finance", "mnc_name": "JPMorgan Chase", "experience": "3-8 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 47.4, "rank_label": "score", "url": "https://www.naukri.com/job-listings-fund-servicing-analyst-jp-morgan-and-chase-mumbai-3-to-8-years-271126504598", "remote": false, "easy": false, "note": "Analytics, Operations", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:011015500067", "board": "Naukri", "title": "dot NET developer", "company": "Xturion", "location": "Chennai, Chennai", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "30+ Days Ago", "age": 2685, "rank": 47.1, "rank_label": "score", "url": "https://www.naukri.com/job-listings-dot-net-developer-xturion-chennai-chennai-3-to-8-years-011015500067", "remote": false, "easy": false, "note": "SQL, .Net, Data", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126504037", "board": "Naukri", "title": "TCIO Product Controller Analyst", "company": "JPMorgan Chase Bank", "location": "Mumbai", "salary": "Not disclosed", "lpa": 19.0, "lpa_kind": "typical", "lpa_source": "typical for JPMorgan Chase (Finance / bank, 0-2 yrs)", "mnc": true, "mnc_tier": "finance", "mnc_name": "JPMorgan Chase", "experience": "1-6 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 47.1, "rank_label": "score", "url": "https://www.naukri.com/job-listings-tcio-product-controller-analyst-jp-morgan-and-chase-mumbai-1-to-6-years-271126504037", "remote": false, "easy": false, "note": "Project", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126504592", "board": "Naukri", "title": "Valuation Controller-Associate", "company": "JPMorgan Chase Bank", "location": "Bengaluru", "salary": "Not disclosed", "lpa": 19.0, "lpa_kind": "typical", "lpa_source": "typical for JPMorgan Chase (Finance / bank, 0-2 yrs)", "mnc": true, "mnc_tier": "finance", "mnc_name": "JPMorgan Chase", "experience": "3-8 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 47.0, "rank_label": "score", "url": "https://www.naukri.com/job-listings-valuation-controller-associate-jp-morgan-and-chase-bengaluru-3-to-8-years-271126504592", "remote": false, "easy": false, "note": "Automation, Management", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126048292", "board": "Naukri", "title": "Account Executive", "company": "Amazon Infosolution", "location": "Patna", "salary": "50,000-3 Lacs PA", "lpa": 20.0, "lpa_kind": "typical", "lpa_source": "typical for Amazon (Big tech, 0-2 yrs)", "mnc": true, "mnc_tier": "bigtech", "mnc_name": "Amazon", "experience": "1-4 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 46.8, "rank_label": "score", "url": "https://www.naukri.com/job-listings-account-executive-amazon-infosolution-patna-1-to-4-years-271126048292", "remote": false, "easy": true, "note": "Software", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126505028", "board": "Naukri", "title": "Analyst - Control Management (RCSA Control Testing)", "company": "AMERICAN EXPRESS", "location": "Gurugram, Manesar", "salary": "Not disclosed", "lpa": 17.0, "lpa_kind": "typical", "lpa_source": "typical for American Express (Finance / bank, 0-2 yrs)", "mnc": true, "mnc_tier": "finance", "mnc_name": "American Express", "experience": "1-4 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 45.7, "rank_label": "score", "url": "https://www.naukri.com/job-listings-analyst-control-management-rcsa-control-testing-american-express-india-gurugram-manesar-1-to-4-years-271126505028", "remote": false, "easy": false, "note": "", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126932679", "board": "Naukri", "title": "Dynatrace Observability Engineer", "company": "Capgemini", "location": "Bengaluru, Hyderabad, Chennai", "salary": "Not disclosed", "lpa": 5.8, "lpa_kind": "typical", "lpa_source": "typical for Capgemini (IT services MNC, 0-2 yrs)", "mnc": true, "mnc_tier": "itservices", "mnc_name": "Capgemini", "experience": "0-5 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 45.0, "rank_label": "score", "url": "https://www.naukri.com/job-listings-dynatrace-observability-engineer-capgemini-technology-services-india-limited-hyderabad-chennai-bengaluru-0-to-5-years-271126932679", "remote": false, "easy": true, "note": "Management, AWS", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:050116500743", "board": "Naukri", "title": "DOTNET developer", "company": "Xturion", "location": "Chennai", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "30+ Days Ago", "age": 2685, "rank": 44.2, "rank_label": "score", "url": "https://www.naukri.com/job-listings-dotnet-developer-xturion-chennai-3-to-8-years-050116500743", "remote": false, "easy": false, "note": "SQL, Server, API", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:291026919087", "board": "Naukri", "title": "Senior Software Engineer", "company": "Newgen", "location": "Mumbai", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "2 Days Ago", "age": 2, "rank": 43.8, "rank_label": "score", "url": "https://www.naukri.com/job-listings-senior-software-engineer-newgen-software-technologies-ltd-mumbai-3-to-8-years-291026919087", "remote": false, "easy": true, "note": "Framework", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126915927", "board": "Naukri", "title": "Software Engineer", "company": "Bajaj Finance", "location": "Pune", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-4 Yrs", "posted": "2 Days Ago", "age": 2, "rank": 43.5, "rank_label": "score", "url": "https://www.naukri.com/job-listings-software-engineer-bajaj-finance-limited-pune-3-to-4-years-271126915927", "remote": false, "easy": true, "note": "Integration", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126504088", "board": "Naukri", "title": "PD Engineer", "company": "Proxelera", "location": "Hyderabad", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-5 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 42.4, "rank_label": "score", "url": "https://www.naukri.com/job-listings-pd-engineer-proxelera-hyderabad-3-to-5-years-271126504088", "remote": false, "easy": false, "note": "Python, Linux", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126935142", "board": "Naukri", "title": "AI Platform Operations Engineer (L1)", "company": "Serendipity Corporate Services", "location": "Bengaluru, Hyderabad, Delhi / NCR", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "2-7 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 41.9, "rank_label": "score", "url": "https://www.naukri.com/job-listings-ai-platform-operations-engineer-l1-serendipity-corporate-services-hyderabad-bengaluru-delhi-ncr-2-to-7-years-271126935142", "remote": false, "easy": true, "note": "Data", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126920548", "board": "Naukri", "title": "Business Analyst Project Documentation & Coordination", "company": "Bombay Softwares", "location": "Ahmedabad", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-5 Yrs", "posted": "2 Days Ago", "age": 2, "rank": 40.8, "rank_label": "score", "url": "https://www.naukri.com/job-listings-business-analyst-project-documentation-coordination-bombay-softwares-ahmedabad-1-to-5-years-271126920548", "remote": false, "easy": true, "note": "Management, Usage", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126047287", "board": "Naukri", "title": "AI -ML Engineer", "company": "Centricore Systems", "location": "Pune(Baner)", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-6 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 40.7, "rank_label": "score", "url": "https://www.naukri.com/job-listings-ai-ml-engineer-centricore-systems-pune-3-to-6-years-271126047287", "remote": false, "easy": true, "note": "Video, Analytics", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126920380", "board": "Naukri", "title": "Video Editor & Motion Graphic Designer - Events Video production", "company": "Stch Integrated Marketing Solution", "location": "Gurugram", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-5 Yrs", "posted": "2 Days Ago", "age": 2, "rank": 40.1, "rank_label": "score", "url": "https://www.naukri.com/job-listings-video-editor-motion-graphic-designer-events-video-production-stch-integrated-marketing-solution-pvt-ltd-gurugram-3-to-5-years-271126920380", "remote": false, "easy": true, "note": "Video, Events, Motion", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:251126504742", "board": "Naukri", "title": "Software Engineer II", "company": "Beta Simulation Solutions", "location": "Noida", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "2-7 Yrs", "posted": "3 Days Ago", "age": 4, "rank": 39.6, "rank_label": "score", "url": "https://www.naukri.com/job-listings-software-engineer-ii-beta-simulation-solutions-noida-2-to-7-years-251126504742", "remote": false, "easy": false, "note": "", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126500720", "board": "Naukri", "title": "Datadog Engineer", "company": "Cloudeq", "location": "Chandigarh", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-4 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 37.1, "rank_label": "score", "url": "https://www.naukri.com/job-listings-datadog-engineer-cloudeq-inc-chandigarh-3-to-4-years-271126500720", "remote": false, "easy": false, "note": "AWS", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:310815501163", "board": "Naukri", "title": "Dot net developer", "company": "Xturion", "location": "Chennai, Chennai", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-6 Yrs", "posted": "30+ Days Ago", "age": 2685, "rank": 36.8, "rank_label": "score", "url": "https://www.naukri.com/job-listings-dot-net-developer-xturion-chennai-chennai-3-to-6-years-310815501163", "remote": false, "easy": false, "note": "SQL", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:290915503412", "board": "Naukri", "title": "Dot NET developer", "company": "Xturion", "location": "Chennai, Chennai", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "30+ Days Ago", "age": 2685, "rank": 36.5, "rank_label": "score", "url": "https://www.naukri.com/job-listings-dot-net-developer-xturion-chennai-chennai-3-to-8-years-290915503412", "remote": false, "easy": false, "note": "SQL", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:150715504301", "board": "Naukri", "title": "DOT NET developer", "company": "Xturion", "location": "Chennai", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "30+ Days Ago", "age": 2685, "rank": 35.7, "rank_label": "score", "url": "https://www.naukri.com/job-listings-dot-net-developer-xturion-chennai-3-to-8-years-150715504301", "remote": false, "easy": false, "note": "SQL", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:291015500227", "board": "Naukri", "title": "DotNET developer", "company": "Xturion", "location": "Chennai", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "30+ Days Ago", "age": 2685, "rank": 34.1, "rank_label": "score", "url": "https://www.naukri.com/job-listings-dotnet-developer-xturion-chennai-3-to-8-years-291015500227", "remote": false, "easy": false, "note": "SQL", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126500092", "board": "Naukri", "title": "Photographer & Videographer", "company": "New Roots Hair Clinic", "location": "Siliguri", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-4 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 33.5, "rank_label": "score", "url": "https://www.naukri.com/job-listings-photographer-videographer-new-roots-skin-hair-clinic-siliguri-1-to-4-years-271126500092", "remote": false, "easy": false, "note": "Software", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126500091", "board": "Naukri", "title": "Photographer & Videographer", "company": "New Roots Hair Clinic", "location": "Pune", "salary": "Not disclosed", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-4 Yrs", "posted": "1 Day Ago", "age": 2, "rank": 33.0, "rank_label": "score", "url": "https://www.naukri.com/job-listings-photographer-videographer-new-roots-skin-hair-clinic-pune-1-to-4-years-271126500091", "remote": false, "easy": false, "note": "Operations", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}, {"id": "naukri:271126013521", "board": "Naukri", "title": "Medical Representative / Expert Detailing Executive", "company": "Alliance Trade Solutions", "location": "Mumbai (All Areas), Chennai, Vellore", "salary": "50,000-2.25 Lacs PA", "lpa": 9.1, "lpa_kind": "role", "lpa_source": "market median for a software engineer in India, 0-2 yrs (web: ambitionbox.com)", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "0-5 Yrs", "posted": "2 Days Ago", "age": 2, "rank": 26.0, "rank_label": "score", "url": "https://www.naukri.com/job-listings-medical-representative-expert-detailing-executive-alliance-trade-solutions-chennai-vellore-mumbai-all-areas-0-to-5-years-271126013521", "remote": false, "easy": false, "note": "", "ai": "", "new": true, "first_seen": "2026-11-29", "status": "", "status_note": ""}]</script>
+<script>
+  const ROWS = JSON.parse(document.getElementById('data').textContent);
+  const KEY = 'jobtracker.applied';
+  const TODAY = '2026-11-29';
+
+  const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };
+  const save = (v) => { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) {} };
+  let applied = load();
+  let filter = 'all';
+  let postedMax = null;   // null = any age
+  let query = '';
+
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, c => (
+    {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+  function visible(r) {
+    if (filter === 'new' && !r.new) return false;
+    if (filter === 'remote' && !r.remote) return false;
+    if (filter === 'easy' && !r.easy) return false;
+    if (filter === 'todo' && (applied[r.id] || r.status === 'applied')) return false;
+    if (filter === 'mnc' && !r.mnc) return false;
+    if (filter === 'pay' && !((r.lpa || 0) >= 10)) return false;
+    // Posted is a separate axis, so "remote" and "2 days" combine rather than
+    // replacing each other. A row with no readable date is excluded whenever a
+    // date filter is on - it cannot be shown to satisfy it.
+    if (postedMax !== null && (r.age === null || r.age > postedMax)) return false;
+    if (query) {
+      const hay = (r.title + ' ' + r.company + ' ' + r.location).toLowerCase();
+      if (!hay.includes(query)) return false;
+    }
+    return true;
+  }
+
+  function statusTag(r) {
+    const note = r.status_note ? ' title="' + esc(r.status_note) + '"' : '';
+    if (r.status === 'applied') return '<span class="tag easy"' + note + '>Applied by agent</span>';
+    if (r.status === 'would-apply') return '<span class="tag easy"' + note + '>Would apply</span>';
+    if (r.status === 'questionnaire') return '<span class="tag new"' + note + '>Needs your answer</span>';
+    if (r.status === 'offsite') return '<span class="tag"' + note + '>Company site</span>';
+    if (r.status === 'already') return '<span class="tag"' + note + '>Applied earlier</span>';
+    if (r.status) return '<span class="tag"' + note + '>' + esc(r.status) + '</span>';
+    return '';
+  }
+
+  function rowHtml(r) {
+    const done = !!applied[r.id] || r.status === 'applied';
+    const tags = [
+      statusTag(r),
+      r.new ? '<span class="tag new">New</span>' : '',
+      r.remote ? '<span class="tag remote">Remote</span>' : '',
+      r.easy ? '<span class="tag easy">One-click</span>' : '',
+      r.mnc ? '<span class="tag new" title="' + esc(r.mnc_name || '') + '">MNC' + (r.mnc_tier ? ' · ' + esc(r.mnc_tier) : '') + '</span>' : '',
+      r.lpa ? '<span class="tag' + (r.lpa >= 10 ? ' easy' : '') + '" title="' + esc(r.lpa_source || '') + '">' +
+                (r.lpa_kind === 'stated' ? '' : '~') + '₹' + esc(r.lpa) + ' LPA' + (r.lpa_kind === 'stated' ? '' : ' (' + esc(r.lpa_kind) + ')') + '</span>' : '',
+      '<span class="tag">' + esc(r.board) + '</span>',
+      (!r.new && r.first_seen) ? '<span class="tag">seen ' + esc(r.first_seen) + '</span>' : '',
+    ].join('');
+    return '' +
+      '<div class="row' + (done ? ' done' : '') + '" data-id="' + esc(r.id) + '">' +
+        '<input type="checkbox" ' + (done ? 'checked' : '') +
+          ' aria-label="Mark ' + esc(r.title) + ' as applied">' +
+        '<div>' +
+          '<div class="title"><a href="' + esc(r.url) + '" target="_blank" rel="noopener">' + esc(r.title) + '</a></div>' +
+          '<div class="company">' + esc(r.company) + '</div>' +
+          '<div class="tags">' + tags + '</div>' +
+          (r.note ? '<div class="note">' + esc(r.note) + '</div>' : '') +
+          (r.ai ? '<div class="note ai" title="from the local model">' + esc(r.ai) + '</div>' : '') +
+        '</div>' +
+        '<div class="meta"><div>' + (r.location ? esc(r.location) : '&mdash;') + '</div>' +
+          (r.salary ? '<div>' + esc(r.salary) + '</div>' : '') + '</div>' +
+        '<div class="meta">' + (r.experience ? '<div>' + esc(r.experience) + '</div>' : '') +
+          (r.posted ? '<div>' + esc(r.posted) + '</div>' : '') + '</div>' +
+        '<div class="rank">' + (r.rank == null ? '&mdash;' : esc(r.rank)) +
+          '<small>' + esc(r.rank_label) + '</small></div>' +
+      '</div>';
+  }
+
+  function render() {
+    const list = document.getElementById('list');
+    const shown = ROWS.filter(visible);
+    const boards = ['Naukri', 'LinkedIn'];
+    let html = '';
+    boards.forEach(board => {
+      const group = shown.filter(r => r.board === board);
+      if (!group.length) return;
+      html += '<div class="group-head"><h2>' + board + '</h2>' +
+              '<span class="count">' + group.length + ' shown</span></div>';
+      html += group.map(rowHtml).join('');
+    });
+    list.innerHTML = html || '<p class="empty">Nothing matches this filter.</p>';
+    stats();
+  }
+
+  function stats() {
+    const n = (id, v) => document.getElementById(id).textContent = v;
+    const doneCount = ROWS.filter(r => applied[r.id] || r.status === 'applied').length;
+    n('s-total', ROWS.length);
+    n('s-new', ROWS.filter(r => r.new).length);
+    n('s-remote', ROWS.filter(r => r.remote).length);
+    n('s-applied', doneCount);
+    n('s-left', ROWS.length - doneCount);
+  }
+
+  document.getElementById('list').addEventListener('change', (e) => {
+    if (e.target.type !== 'checkbox') return;
+    const row = e.target.closest('.row');
+    const id = row.getAttribute('data-id');
+    if (e.target.checked) applied[id] = { date: TODAY };
+    else delete applied[id];
+    save(applied);
+    row.classList.toggle('done', e.target.checked);
+    if (filter === 'todo') render(); else stats();
+  });
+
+  function wire(selector, apply) {
+    document.querySelectorAll(selector).forEach(chip => {
+      chip.addEventListener('click', () => {
+        apply(chip);
+        document.querySelectorAll(selector).forEach(c =>
+          c.setAttribute('aria-pressed', String(c === chip)));
+        render();
+      });
+    });
+  }
+  wire('.chip[data-filter]', chip => { filter = chip.dataset.filter; });
+  wire('.chip[data-posted]', chip => {
+    postedMax = chip.dataset.posted === 'any' ? null : Number(chip.dataset.posted);
+  });
+
+  document.getElementById('q').addEventListener('input', (e) => {
+    query = e.target.value.trim().toLowerCase();
+    render();
+  });
+
+  render();
+</script>
+
+<style>
+  details.fgrp { display: inline-block; vertical-align: middle; border: 1px solid rgba(127,127,127,.28);
+    border-radius: 12px; padding: 3px 6px; }
+  details.fgrp > summary { display: inline-flex; align-items: center; gap: 4px; cursor: pointer; list-style: none;
+    font-size: 0.6875rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; opacity: .7;
+    padding: 4px 4px; white-space: nowrap; user-select: none; }
+  details.fgrp > summary::-webkit-details-marker { display: none; }
+  details.fgrp > summary::before { content: "\25B8"; font-size: 0.625rem; transition: transform .15s; }
+  details.fgrp[open] > summary::before { transform: rotate(90deg); }
+  details.fgrp > summary:hover { opacity: 1; }
+  details.fgrp > .fbody { display: inline-flex; flex-wrap: wrap; gap: 6px; align-items: center; vertical-align: middle; margin-left: 4px; }
+  details.fgrp:not([open]) { opacity: .9; }
+  /* a filter field: a labelled group, always open - only the whole toolbar collapses */
+  span.fgrp { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 6px; vertical-align: middle;
+    border: 1px solid rgba(127,127,127,.28); border-radius: 12px; padding: 3px 8px; }
+  span.fgrp > .flabel { font-size: 0.6875rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+    opacity: .7; padding: 4px 2px; white-space: nowrap; }
+  span.fgrp > .fbody { display: inline-flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+
+  /* the whole filter toolbar can be hidden: only its Filters button stays */
+  .tb-toggle { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; font: inherit; font-size: 0.75rem; font-weight: 700;
+    letter-spacing: .05em; text-transform: uppercase; padding: 5px 10px; border-radius: 8px; border: 1px solid rgba(127,127,127,.35);
+    background: transparent; color: inherit; opacity: .85; flex: none; }
+  .tb-toggle:hover { opacity: 1; }
+  .tb-toggle::after { content: "\25B4"; font-size: 0.7rem; }
+  .tb-hidden .tb-toggle::after { content: "\25BE"; }
+  .tb-hidden > :not(.tb-toggle) { display: none !important; }
+  .tb-hidden { padding-top: 4px !important; padding-bottom: 4px !important; }
+
+  /* thin scrollbars that follow the page's light / dark theme */
+  :root { color-scheme: light dark; } :root[data-theme="light"] { color-scheme: light; } :root[data-theme="dark"] { color-scheme: dark; }
+  * { scrollbar-width: thin; }
+
+  /* V2 skin (the site's portfolio look): one layer over each page's own variables */
+  :root[data-ui="v2"] {
+    --bg: #E9EAE4; --surface: #FFFFFF; --surface-2: #F5F6F2; --card: #FFFFFF; --card2: #F5F6F2;
+    --ink: #11151A; --fg: #11151A; --muted: #4E575F; --line: #11151A; --line2: #C9CCC3;
+    --accent: #EE3D28; --accent-on: #FFFFFF; --accent-soft: rgba(238,61,40,.12); --accent-bg: rgba(238,61,40,.12);
+    --v2-mono: 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; --v2-display: 'Archivo Black', Impact, system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) { :root[data-ui="v2"]:not([data-theme="light"]) {
+    --bg: #0D1114; --surface: #151A1F; --surface-2: #1B2228; --card: #151A1F; --card2: #1B2228;
+    --ink: #ECEEE9; --fg: #ECEEE9; --muted: #98A4AC; --line: #2B333A; --line2: #232A30;
+    --accent: #FF5F49; --accent-on: #11151A; --accent-soft: rgba(255,95,73,.16); --accent-bg: rgba(255,95,73,.16); } }
+  :root[data-ui="v2"][data-theme="dark"] {
+    --bg: #0D1114; --surface: #151A1F; --surface-2: #1B2228; --card: #151A1F; --card2: #1B2228;
+    --ink: #ECEEE9; --fg: #ECEEE9; --muted: #98A4AC; --line: #2B333A; --line2: #232A30;
+    --accent: #FF5F49; --accent-on: #11151A; --accent-soft: rgba(255,95,73,.16); --accent-bg: rgba(255,95,73,.16); }
+  :root[data-ui="v2"] body, :root[data-ui="v2"] button, :root[data-ui="v2"] input, :root[data-ui="v2"] select, :root[data-ui="v2"] textarea {
+    font-family: 'Archivo', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+  :root[data-ui="v2"] h1, :root[data-ui="v2"] h2, :root[data-ui="v2"] h3 { font-family: var(--v2-display); font-weight: 400; letter-spacing: -.01em; }
+  :root[data-ui="v2"] .chip, :root[data-ui="v2"] .tag, :root[data-ui="v2"] .pill, :root[data-ui="v2"] .ghost, :root[data-ui="v2"] .tb-toggle,
+  :root[data-ui="v2"] details.fgrp > summary, :root[data-ui="v2"] span.fgrp > .flabel, :root[data-ui="v2"] .muted, :root[data-ui="v2"] th, :root[data-ui="v2"] code {
+    font-family: var(--v2-mono); letter-spacing: .02em; }
+  :root[data-ui="v2"] *:not(svg):not(path):not(circle) { border-radius: 0 !important; }
+  :root[data-ui="v2"] button, :root[data-ui="v2"] input, :root[data-ui="v2"] select, :root[data-ui="v2"] textarea,
+  :root[data-ui="v2"] .chip, :root[data-ui="v2"] .tb-toggle, :root[data-ui="v2"] details.fgrp, :root[data-ui="v2"] span.fgrp { border: 2px solid var(--line) !important; }
+  :root[data-ui="v2"] button, :root[data-ui="v2"] .chip, :root[data-ui="v2"] .tb-toggle { box-shadow: 2px 2px 0 var(--line); font-weight: 700; }
+  :root[data-ui="v2"] .chip[aria-pressed="true"], :root[data-ui="v2"] button[aria-pressed="true"] { background: var(--accent) !important; color: #fff !important; }
+  :root[data-ui="v2"] [class*="card"], :root[data-ui="v2"] .app, :root[data-ui="v2"] .stat, :root[data-ui="v2"] section,
+  :root[data-ui="v2"] .q, :root[data-ui="v2"] .row, :root[data-ui="v2"] article { border-color: var(--line) !important; box-shadow: 3px 3px 0 var(--line); }
+</style>
+<script>
+(function () {
+  "use strict";
+  // collapsible filter groups, open / closed remembered
+  document.querySelectorAll("details.fgrp[data-acc]").forEach(function (d) {
+    var key = "acc:" + d.getAttribute("data-acc");
+    try { var v = localStorage.getItem(key); if (v !== null) d.open = v === "1"; } catch (e) { /* private window */ }
+    d.addEventListener("toggle", function () {
+      try { localStorage.setItem(key, d.open ? "1" : "0"); } catch (e) { /* private window */ }
+    });
+  });
+
+  // a Filters button on every filter toolbar: hides / shows the whole bar
+  var kind = (document.title || "page").split(/\s+/).slice(0, 2).join("-").toLowerCase();
+  var bars = Array.prototype.filter.call(document.querySelectorAll(".bar-tools, section.controls, div.bar"), function (el) {
+    return el.querySelector(".chip, input[type=search], .search, select");   // a real filter bar, not a progress bar
+  });
+  bars.forEach(function (bar, i) {
+    if (bar.querySelector(":scope > .tb-toggle")) return;
+    var key = "tb:" + kind + ":" + i, btn = document.createElement("button");
+    btn.type = "button"; btn.className = "tb-toggle";
+    function paint(hidden) {
+      bar.classList.toggle("tb-hidden", hidden);
+      btn.textContent = hidden ? "Show filters" : "Filters";
+      btn.setAttribute("aria-expanded", hidden ? "false" : "true");
+      btn.title = hidden ? "Show the filters" : "Hide the filters";
+    }
+    var hidden = false;
+    try { hidden = localStorage.getItem(key) === "1"; } catch (e) {}
+    bar.insertBefore(btn, bar.firstChild);
+    paint(hidden);
+    btn.addEventListener("click", function () {
+      var h = !bar.classList.contains("tb-hidden"); paint(h);
+      try { h ? localStorage.setItem(key, "1") : localStorage.removeItem(key); } catch (e) {}
+    });
+  });
+
+  // the site's theme / skin changed while this page is open: follow it
+  window.addEventListener("storage", function (e) {
+    if (e.key !== "jh:theme" && e.key !== "jh:ui") return;
+    var r = document.documentElement, t = localStorage.getItem("jh:theme") || "auto";
+    if (t === "light" || t === "dark") r.setAttribute("data-theme", t); else r.removeAttribute("data-theme");
+    if (localStorage.getItem("jh:ui") === "v2") r.setAttribute("data-ui", "v2"); else r.removeAttribute("data-ui");
+  });
+})();
+</script>
+
