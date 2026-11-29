@@ -1,0 +1,465 @@
+[
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Product Engineer (Backend)",
+  "company": "Granola",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/granola/product-engineer-backend-old-street-30386",
+  "country": "DE",
+  "location": "London",
+  "remote": false,
+  "posted": "2026-11-29",
+  "posted_at": "2026-11-29T09:40:22+00:00",
+  "posted_raw": 1795945222,
+  "salary": "love to hear from you. Compensation: £100K – £130K • Offers Equity • + Benefits (inc Private Health Insur",
+  "snippet": "Hey! We're team Granola 👋 We're building a category-defining product, backed by a $125M Series C and used daily by teams at companies like Cursor, Vanta, and Linear. We started by making meeting notes better. Now we're turning every conversation a company has into context that people and agents can act on: shared team workspaces, APIs and integrations, and agentic workflows that do something with",
+  "description": "Hey! We're team Granola 👋 We're building a category-defining product, backed by a $125M Series C and used daily by teams at companies like Cursor, Vanta, and Linear. We started by making meeting notes better. Now we're turning every conversation a company has into context that people and agents can act on: shared team workspaces, APIs and integrations, and agentic workflows that do something with what was said. If you haven't already, you should check out what we're building , and why you should work here . The Granola team is kind, curious and design-obsessed. Many of us are former founders, others have built products at Figma, Apple, Google and Meta, and we're all still learning from each other. You'll own the systems that make Granola fast, accurate and trustworthy for the next 100x of users, and you'll help decide what's worth building. Our backend engineers talk to users and ship product, not just services. What you'll work on The voice pipeline. Scale real-time transcription so notes land accurately in seconds, on every device people use. New models in production. Evaluate new voice and transcription models as they're released, and get the best ones into users' hands. The agent harness. Build the harness Granola's agents run in: long-running jobs, tool calls, retries, and retrieving the right context. APIs and integrations. Extend the APIs and integrations that let people bring Granola context into the AI tools they already use. Enterprise-grade trust. Build the permissions, data isolation and admin controls that let a company roll Granola out across every team. Data at scale. Own Postgres performance, observability and alerting as usage grows. Who we're looking for We don't set a minimum number of years. Some of our strongest engineers graduated two years ago; others have run their own companies. We care about what you've built and how you think about it. You've owned backend systems in production that real users depended on, and you can talk through the trade-offs you made. You're strong in TypeScript and Node.js. You know relational databases deeply (we use Postgres): query plans, indexing, and migrations without downtime. You're comfortable with cloud infrastructure as code (we use AWS, Terraform and a lot of Lambda). You think about security and failure modes before the happy path. You have product sense: you can explain why a system matters to the person using it, and you'd rather ship what users need this week than the perfect version next quarter. How we work People and product first. We hire people who are kind, down to earth and pragmatic, who care deeply about the product, and who want to stay connected to the customers using it. Product isn't one team's job here; it's everyone's. High autonomy. Engineers spot opportunities and ship improvements themselves. We’d rather you ship it than write about it. Everyone talks to users. Every engineer works directly with the people using Granola, and that's where most of our best ideas come from. A high bar for engineering and product. We expect strong technical ability and strong product sense. Engineers think like PMs: they understand the user's problem and help shape the direction of what they build. Room to experiment. Every engineer has a budget from day one to use new models, tools and technologies which make them more productive. Design and quality matter. Thoughtful design, a high quality bar and close collaboration on everything we build. We work in person, with flexibility. We’re in the office five days a week because we genuinely like building together. It’s relaxed: dress down, bring your dog, and no fixed office hours. What that looks like in practice: the version of Granola we use internally goes far beyond the public app. We're building at the frontier of agentic software, and we try every new capability on ourselves first. Bonus: experience with speech or audio pipelines, LLM infrastructure, evals, or streaming systems. Our stack TypeScript, Node.js, Postgres, AWS (with plenty of Lambda), Terraform, plus whichever new models and tools prove themselves. You don't need experience with everything, but you should be excited to work close to the product and at real scale. What we offer We're living in the most exciting time for tool builders since Engelbart's demo in 1968, and we want to build that future together in London. We pay slightly above market on salary and above market on equity. We work together in person five days a week at our office in Old Street, and we offer relocation support if you're moving to London. Great people come from all kinds of backgrounds. If this speaks to you, whether or not you look like a fit on paper, we'd love to hear from you. Compensation: £100K – £130K • Offers Equity • + Benefits (inc Private Health Insurance, Mallorca villa & more) • Base Salary £100K – £130K • Offers Equity • + Benefits (inc Private Health Insurance, Mallorca villa & more) Find more English Speaking Jobs in United Kingdom on Arbeitnow",
+  "skills": [
+   "Tech"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 52.2,
+  "matched_skills": [
+   "postgresql",
+   "typescript",
+   "aws",
+   "c",
+   "observability",
+   "english"
+  ],
+  "missing_skills": [
+   "ai agents",
+   "node.js",
+   "terraform",
+   "lambda",
+   "figma",
+   "artificial intelligence",
+   "infrastructure as code",
+   "llm"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "4e08b2408a78",
+  "extra": {
+   "salary_stated": true,
+   "salary_inr": 14040000,
+   "salary_lpa": 140.4,
+   "salary_text": "love to hear from you. Compensation: £100K – £130K • Offers Equity • + Benefits (inc Private Health Insur",
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…We work together in person five days a week at our office in Old Street, and we offer relocation support if you're moving to London.…"
+   },
+   "semantic": 0.418,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong backend experience with PostgreSQL, Kafka, and AWS aligns with Granola's core stack. Proven ability to optimize database performance and build scalable systems matches the requirement for high-accuracy, real-time product systems.",
+    "gaps": "Lacks direct experience with AI agents, Node.js, Terraform, and Lambda, though strong in TypeScript and cloud infrastructure."
+   },
+   "is_mnc": false,
+   "lpa": 140.4,
+   "lpa_kind": "stated",
+   "lpa_source": "the posting",
+   "pay_bonus": 8.0,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Granola%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Granola%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Granola%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Granola%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Granola%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Granola%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Granola%22%20%28%22Senior%20engineer%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Granola%22%20%28%22Senior%20engineer%22%29%20%22London%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Product Engineer (Full Stack)",
+  "company": "Granola",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/granola/product-engineer-full-stack-old-street-23487",
+  "country": "DE",
+  "location": "London",
+  "remote": false,
+  "posted": "2026-11-29",
+  "posted_at": "2026-11-29T09:40:22+00:00",
+  "posted_raw": 1795945222,
+  "salary": "love to hear from you. Compensation: £100K – £130K • Offers Equity • + Benefits (inc Private Health Insur",
+  "snippet": "Hey! We're team Granola 👋 We're building a category-defining product, backed by a $125M Series C and used daily by teams at companies like Cursor, Vanta, and Linear. We started by making meeting notes better. Now we're turning every conversation a company has into context that people and agents can act on. Most of what that means for users hasn't been designed yet. If you haven't already, you shou",
+  "description": "Hey! We're team Granola 👋 We're building a category-defining product, backed by a $125M Series C and used daily by teams at companies like Cursor, Vanta, and Linear. We started by making meeting notes better. Now we're turning every conversation a company has into context that people and agents can act on. Most of what that means for users hasn't been designed yet. If you haven't already, you should check out what we're building , and why you should work here . The Granola team is kind, curious and design-obsessed. Many of us are former founders, others have built products at Figma, Apple, Google and Meta, and we're all still learning from each other. You'll own user-facing features end to end: talking to users, deciding what to build, working closely with the Granola team. You'll take ideas from zero to one inside a product people already rely on every day. What you'll work on Agentic workflows: Turn what was said in a meeting into what gets done. Build the tools and context that let Granola’s agents pick up where the conversation left off. Team workspaces. Help companies build a shared context layer from their most important conversations, while still prioritising user privacy and ownership. The core note experience. Keep AI-enhanced notes accurate and trustworthy, so people rely on them without checking. Prototype, then ship. Ship daily experiments to our internal app for quick feedback, and collaborate with the team and our users to get it to production. New surfaces. Bring Granola to more of the places people work, across desktop, mobile and integrations. Who we're looking for We don't set a minimum number of years. Some of our strongest engineers graduated two years ago; others have run their own companies. We care about what you've built and how you think about it. You've shipped user-facing features end to end, with visible impact on a product, and you can show us. You're strong in TypeScript, React and Node.js, and comfortable down to Postgres and AWS. You have taste: you care about UX, speed and polish, and you push back when something doesn't feel right. You're comfortable shaping the problem, not just building the solution, and you enjoy talking to users to get there. You can take an idea from zero to one: a rough prototype in front of users, then iteration until it's polished. You're curious about building with LLMs. Direct experience with prompts, evals or agents is a bonus, not a requirement. How we work People and product first. We hire people who are kind, down to earth and pragmatic, who care deeply about the product, and who want to stay connected to the customers using it. Product isn't one team's job here; it's everyone's. High autonomy. Engineers spot opportunities and ship improvements themselves. We’d rather you ship it than write about it. Everyone talks to users. Every engineer works directly with the people using Granola, and that's where most of our best ideas come from. A high bar for engineering and product. We expect strong technical ability and strong product sense. Engineers think like PMs: they understand the user's problem and help shape the direction of what they build. Room to experiment. Every engineer has a budget from day one to use new models, tools and technologies which make them more productive. Design and quality matter. Thoughtful design, a high quality bar and close collaboration on everything we build. We work in person, with flexibility. We’re in the office five days a week because we genuinely like building together. It’s relaxed: dress down, bring your dog, and no fixed office hours. What that looks like in practice: the version of Granola we use internally goes far beyond the public app. We're building at the frontier of agentic software, and we try every new capability on ourselves first. Our stack TypeScript, React, Node.js, Postgres, AWS and Terraform, plus whichever new models and tools prove themselves. You don't need experience with everything, but you should be excited to work close to users and ship often. What we offer We're living in the most exciting time for tool builders since Engelbart's demo in 1968, and we want to build that future together in London. We pay slightly above market on salary and above market on equity. We work together in person five days a week at our office in Old Street, and we offer relocation support if you're moving to London. Great people come from all kinds of backgrounds. If this speaks to you, whether or not you look like a fit on paper, we'd love to hear from you. Compensation: £100K – £130K • Offers Equity • + Benefits (inc Private Health Insurance, Mallorca villa & more) • Base Salary £100K – £130K • Offers Equity • + Benefits (inc Private Health Insurance, Mallorca villa & more) Find more English Speaking Jobs in United Kingdom on Arbeitnow",
+  "skills": [
+   "Tech"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 44.7,
+  "matched_skills": [
+   "typescript",
+   "react",
+   "postgresql",
+   "aws",
+   "c",
+   "english"
+  ],
+  "missing_skills": [
+   "ai agents",
+   "node.js",
+   "figma",
+   "artificial intelligence",
+   "ui/ux",
+   "llm",
+   "terraform"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "7ce7316defa5",
+  "extra": {
+   "salary_stated": true,
+   "salary_inr": 14040000,
+   "salary_lpa": 140.4,
+   "salary_text": "love to hear from you. Compensation: £100K – £130K • Offers Equity • + Benefits (inc Private Health Insur",
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…We work together in person five days a week at our office in Old Street, and we offer relocation support if you're moving to London.…"
+   },
+   "semantic": 0.301,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong match in core stack (React, TypeScript, PostgreSQL, AWS) and experience with high-throughput systems. Proven track record of shipping user-facing features with measurable performance improvements.",
+    "gaps": "Limited direct experience with AI agents, LLMs, and Figma; strong backend skills but less product design/UX focus."
+   },
+   "is_mnc": false,
+   "lpa": 140.4,
+   "lpa_kind": "stated",
+   "lpa_source": "the posting",
+   "pay_bonus": 8.0,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Granola%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Granola%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Granola%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Granola%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Granola%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Granola%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Granola%22%20%28%22Senior%20engineer%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Granola%22%20%28%22Senior%20engineer%22%29%20%22London%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Senior Engineer",
+  "company": "Kaluza",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/kaluza/senior-engineer-edinburgh-467382",
+  "country": "DE",
+  "location": "Edinburgh, UK",
+  "remote": false,
+  "posted": "2026-11-29",
+  "posted_at": "2026-11-29T03:43:23+00:00",
+  "posted_raw": 1795923803,
+  "salary": "eer I Team: Engineering Salary: £60,000 – £90,000 + discretionary bonus Contract: Permanent Reportin",
+  "snippet": "Senior Engineer (Flex) Location: London (hybrid, three days a week in the office) Level: Senior Engineer I Team: Engineering Salary: £60,000 – £90,000 + discretionary bonus Contract: Permanent Reporting To: Software Engineering Manager Please note: This role requires an existing right to work in the UK. We can’t offer visa sponsorship, but we review sponsorship role by role, so keep an eye on our",
+  "description": "Senior Engineer (Flex) Location: London (hybrid, three days a week in the office) Level: Senior Engineer I Team: Engineering Salary: £60,000 – £90,000 + discretionary bonus Contract: Permanent Reporting To: Software Engineering Manager Please note: This role requires an existing right to work in the UK. We can’t offer visa sponsorship, but we review sponsorship role by role, so keep an eye on our careers site for future opportunities. About Kaluza Kaluza is the Energy Intelligence Platform, turning energy complexity into seamless coordination. We help energy companies overcome today’s challenges while accelerating the shift to a clean, electrified future. Our platform orchestrates millions of real-time decisions across homes, devices, markets and grids. By combining predictive algorithms with human-centred design, Kaluza makes clean energy dependable, affordable and adaptive to everyday life. With teams across Europe, Asia and Australia, and a joint venture with Mitsubishi Corporation in Japan, we power leading companies including OVO, AGL and ENGIE, as well as innovators like Volvo and Volkswagen. The role You'll be joining the technology area of Kaluza Flex. With increasing volatility in energy prices, the need for a distributed intelligent zero carbon electricity grid has never been greater. Kaluza Flex is bridging the gap between distributed renewable generation such as wind turbines and solar panels and smart devices like electric vehicles to optimise their charging to the times where low cost, renewable generation is at its highest. By dynamically matching consumption with generation we’re bringing lower cost, lower carbon energy to end consumers while also balancing the grid. You’ll be working with electric vehicles, real-time distributed systems and machine learning algorithms to build the intelligent zero carbon grid of the future. Within Kaluza Flex, we’re a small team of data-led and product focused Software Engineers, Product Managers and Data Scientists, pushing the boundaries of energy flexibility to bring the intelligent zero carbon grid of the future to life. As a collective we strive for engineering greatness and ensuring best practices across the board of the engineering community. What you’ll do Own a slice of the product end to end: shape the problem with product and design, build the interface and the services behind it, ship it, and run it in production. Build across the stack: you’ll work across the interface people use, the services behind it, and the APIs between them. Our stack is GCP, Golang, Kafka, React, etc. Build with AI coding agents as your default : break work down so agents can execute it, direct them, review what they produce as carefully as a colleague’s PR, and maintain the tests and guardrails that let agent-written code merge safely. Stay close to the people who use what you build, directly or through our forward-deployed engineers: a supplier’s operations team, a customer plugging in a car at night. Instrument what you ship so you can see how it’s used, and turn what you learn into shipped changes. Make good work the default: shape the codebase, conventions and automated checks so that agents and new teammates produce the right thing without anyone catching it in review. Mentor , review, and share what you know. What you’ll bring These are the practices and behaviours we see most in our top engineers and value deeply, but we don't expect everyone to tick every single box. If you're excited by the role and can see yourself thriving here, we’d love to hear from you. Ideally, you’ll have: Experience shipping production software : You bring real depth to either the front or back end of a modern stack, and an openness to stretch across both as you navigate our diverse ecosystem. A daily agentic development practice: You build with tools like Cursor or Claude Code, can walk us through work you’ve shipped this way, and review AI output as rigorously as a colleague’s PR. Able to navigate a complex, high-stakes domain: You keep complex energy logic legible across microservices, knowing exactly when to use REST/GraphQL versus decoupling with Kafka/SQS to prevent cascading failures. Cloud and operational ownership: You're comfortable deploying on major cloud platforms using shared tooling. You fully own your software in production, which includes participating in an out-of-hours on-call rota. Strong product sense: You relentlessly ask \"why\" before building, and can point to times when direct user feedback or metrics materially changed what you ultimately shipped. Clear written communication: You write specs, PR descriptions, and post-mortems with enough clarity and context that either a human teammate or an AI agent can immediately act on them. A multiplier for your team: You mentor peers and proactively shape how the team works; introducing conventions, checks, or shared context that makes everyone else’s output consistently better. Nice to have: you’ve built tooling around coding agents (MCP servers, skills, CI checks); experience in energy or another real-time, regulated domain. Our Values Five values guide how we work at Kaluza: Play to win: Collective pride in decarbonising energy at scale. Solve the real problem: Cutting through complexity to focus on real-world outcomes. Build trust every day: Consistency, transparency and doing what we say. Own the outcome: Full accountability, wins and setbacks, without ego. Go further together: Collaboration, respect and different perspectives. Our Perks Time off and family: 26 days’ holiday, plus 26 weeks’ full pay for new parents with no qualifying service period Health and security: Private medical insurance with virtual GP, life assurance, pension scheme, free mortgage advice and eye tests Pay and flexibility: Discretionary bonus, a Flex Fund of 5% [of salary] to spend on the benefits you want most, retail discounts through Perks at Work Growth and setup: Personal learning budget, home office budget Climate: Furthr, our climate action app Come as you are We want to meet people from all walks of life. The more inclusive we are, the better our work will be, and we recognise talent on merit and potential. If you’re excited about the role but don’t tick every box, we’d still love to hear from you. Find out more on our careers page and LinkedIn. Our Applicant Data Protection Policy is here. Find out more about working in Kaluza on our careers page and LinkedIn . Find more English Speaking Jobs in United Kingdom on Arbeitnow",
+  "skills": [
+   "Engineering"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "senior",
+  "fit": "stretch",
+  "exp_class": "C",
+  "exp_class_label": "STRETCH OPPORTUNITY",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 44.1,
+  "matched_skills": [
+   "data structures",
+   "kafka",
+   "distributed systems",
+   "react",
+   "microservices",
+   "english"
+  ],
+  "missing_skills": [
+   "artificial intelligence",
+   "ai agents",
+   "machine learning",
+   "gcp",
+   "golang",
+   "graphql"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "ff433733d919",
+  "extra": {
+   "salary_stated": true,
+   "salary_inr": 9720000,
+   "salary_lpa": 97.2,
+   "salary_text": "eer I Team: Engineering Salary: £60,000 – £90,000 + discretionary bonus Contract: Permanent Reportin",
+   "reloc": {
+    "label": "visa",
+    "relocation": "unknown",
+    "visa": "yes",
+    "evidence": "…We can’t offer visa sponsorship, but we review sponsorship role by role, so keep an eye on our careers site for future opportunities.…"
+   },
+   "semantic": 0.083,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong match on Kafka, distributed systems, and React skills with 2 years of production experience scaling video analytics systems.",
+    "gaps": "Missing AI/ML and GCP experience relevant to Kaluza's energy grid focus."
+   },
+   "is_mnc": false,
+   "lpa": 97.2,
+   "lpa_kind": "stated",
+   "lpa_source": "the posting",
+   "pay_bonus": 8.0,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Kaluza%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Edinburgh%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Kaluza%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Edinburgh%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Kaluza%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Edinburgh%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Kaluza%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Edinburgh%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Kaluza%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Edinburgh%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Kaluza%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Edinburgh%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Kaluza%22%20%28%22Senior%20engineer%22%29%20%22Edinburgh%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Kaluza%22%20%28%22Senior%20engineer%22%29%20%22Edinburgh%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "linkedin",
+  "source_name": "LinkedIn",
+  "title": "(Junior) iOS Engineer",
+  "company": "Scalable Capital",
+  "url": "https://www.linkedin.com/jobs/view/4483537784",
+  "country": "DE",
+  "location": "Munich, Bavaria, Germany",
+  "remote": null,
+  "posted": "2026-11-27",
+  "posted_at": null,
+  "posted_raw": "1 day ago",
+  "salary": "ady entrusted more than €50 billion to the platform. Founded in 2014, Scalable Capital now empl",
+  "snippet": "Scalable Capital is a leading digital investment and banking platform with a full banking licence, empowering people across Europe to shape their own finances. Scalable Broker makes it easy and affordable for clients to invest professionally in stocks, ETFs, cryptocurrencies, and derivatives, as well as set up savings plans. Scalable Wealth, the digital wealth management service, offers clients pr",
+  "description": "Scalable Capital is a leading digital investment and banking platform with a full banking licence, empowering people across Europe to shape their own finances. Scalable Broker makes it easy and affordable for clients to invest professionally in stocks, ETFs, cryptocurrencies, and derivatives, as well as set up savings plans. Scalable Wealth, the digital wealth management service, offers clients professional investment in ETF portfolios, and is also adopted as a white-label solution by banks and other B2B partners. The company’s offerings are rounded off by attractive interest rates, loans, and private equity. With the European Investor Exchange, Scalable Capital offers an exchange specifically for retail investors. Over one million clients have already entrusted more than €50 billion to the platform. Founded in 2014, Scalable Capital now employs over 700 people across Munich, Berlin, Vienna, Milan, and London. Together with the founding and management team, including Erik Podzuweit and Florian Prucker, they are working on a new generation of financial services. Visit our finance blog or check out our Social Media channels to find out what our Expert Teams have to say. Our Company Values guide us every day in how we work and collaborate. To learn more about them, you can find our values here (English). Job Description Work alongside a highly motivated team of software engineers and academics to help build products that make complex topics like investing more accessible to our users Contribute to the design and implementation of user interfaces and features on iOS Learn to take ownership of parts of the app and gradually grow responsibility across the full development lifecycle Collaborate closely with engineers, product managers, and designers to deliver high-quality user experiences Experiment with iOS technologies and best practices, supported by experienced team members Write clean, testable, and well-documented code, with a strong focus on quality and security Continuously improve your technical skills and stay curious about developments in the iOS ecosystem Qualifications A University degree in a relevant field of study (e.g. computer science, engineering, natural sciences, etc.) or a comparable qualification Hands-on experience in iOS development, including initial experience in a professional setting (such as internships or working student roles), in addition to academic or personal projects.) Familiarity with Swift and the iOS SDK, and basic experience with UIKit and Auto Layout Motivation to learn modern iOS development practices and deepen your understanding of the platform Solid analytical thinking and an interest in understanding both technical and product-related problems Interest in building great user experiences and learning how to implement custom UI components Good communication skills and an openness to ask questions, give feedback, and learn from others Fluent in English, both in writing and reading, German is a plus Ability and motivation to quickly pick up new concepts and adapt to changes in the iOS ecosystem Curiosity about other technology stacks and platforms beyond iOS Prior Fintech experience is not required, but interest in investing or digital finance is a plus. Ideally, you are curious about or already a customer of Scalable Capital Additional Information Be part of one of the fastest-growing and most visible Fintech startups in Europe, creating innovative services that have a substantial impact on the lives of our customers Work with an international, diverse, inclusive, and ever-growing team that loves creating the best products for our clients Be productive with the latest hardware and tools Learn and grow by joining our in-house knowledge sharing or career development sessions and spending your individual Education Budget Learn and experience German culture first hand by joining our free German language classes International relocation support is provided if required Opportunity to work from abroad Benefit from an attractive compensation package and from the company pension scheme Monthly contribution of 50% for the ‘Deutschland Jobticket’ Say goodbye to order commissions and say hello to your complimentary subscription of Scalable Capital's PRIME+ Broker Enjoy flexible and discounted sports activities with Urban Sports Club",
+  "skills": [],
+  "employment_type": "Full-time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "junior",
+  "fit": "fit",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 43.5,
+  "matched_skills": [
+   "german",
+   "english"
+  ],
+  "missing_skills": [
+   "ios",
+   "fintech",
+   "swift",
+   "uikit"
+  ],
+  "also_on": [],
+  "query": "engineer",
+  "id": "li4483537784",
+  "extra": {
+   "linkedin_id": "4483537784",
+   "seniority_level": "Entry level",
+   "details_fetched": true,
+   "salary_stated": true,
+   "salary_inr": 9568000,
+   "salary_lpa": 95.7,
+   "salary_text": "ady entrusted more than €50 billion to the platform. Founded in 2014, Scalable Capital now empl",
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…Budget Learn and experience German culture first hand by joining our free German language classes International relocation support is provided if required Opportunity to work from abroad Benefit from an attractive compensation package and from the company pension scheme Monthly…"
+   },
+   "semantic": 0.315,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong backend experience with Kafka, PostgreSQL, and AWS aligns well with the technical skills required for iOS development.",
+    "gaps": "Lacks specific iOS/Swift experience and fintech background."
+   },
+   "is_mnc": false,
+   "lpa": 95.7,
+   "lpa_kind": "stated",
+   "lpa_source": "the posting",
+   "pay_bonus": 8.0,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Scalable%20Capital%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Munich%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Scalable%20Capital%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Munich%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Scalable%20Capital%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Munich%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Scalable%20Capital%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Munich%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Scalable%20Capital%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Munich%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Scalable%20Capital%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Munich%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Scalable%20Capital%22%20%28%22Senior%20engineer%22%29%20%22Munich%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Scalable%20Capital%22%20%28%22Senior%20engineer%22%29%20%22Munich%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Forward Deployed Engineer",
+  "company": "Frontier Health",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/frontier-health/forward-deployed-engineer-london-24133",
+  "country": "DE",
+  "location": "London",
+  "remote": false,
+  "posted": "2026-11-29",
+  "posted_at": "2026-11-29T06:40:24+00:00",
+  "posted_raw": 1795934424,
+  "salary": "",
+  "snippet": "About Frontier Health Frontier Health is building the system of action for healthcare: end-to-end AI co-workers that perform administrative jobs. Healthcare has an administrative crisis breaking patient care — the WHO predicts a 10 million person workforce shortfall by 2030. Administrative staff are the invisible machinery powering healthcare systems, yet they're over capacity, under-resourced, an",
+  "description": "About Frontier Health Frontier Health is building the system of action for healthcare: end-to-end AI co-workers that perform administrative jobs. Healthcare has an administrative crisis breaking patient care — the WHO predicts a 10 million person workforce shortfall by 2030. Administrative staff are the invisible machinery powering healthcare systems, yet they're over capacity, under-resourced, and underfunded. Care coordination runs on shadow IT: spreadsheets, paper notes, phone calls, and outdated technology. Frontier's AI co-workers fast-track the admin behind care decisions, designed to slot into the teams, processes, and tools already in place. Founded 18 months ago, we've experience deploying to over 40 hospitals. The team comes from Palantir, Google DeepMind, and Apple. We've raised $16M and were recently valued at $60M, backed by Tier One UK and international investors. We’re an in person Company, valuing being in the office (Farringdon/Chancery Lane) 5 days a week, or onsite with the customer (as required). We’re also flat, valuing ownership and impact of hierarchy, process and structure. You’ll be collaborating with people across engineering and business functions, with functional leadership, where required, and close and regular touchpoints with the CEO. Values Outcome Orientation — we focus on results and delivering value to customers Grit — we stick with hard problems and see them through Kindness — we presume best intentions and treat each other with respect Bias to Action — we prioritise forward momentum and proactive problem-solving Who we're looking for You care deeply about fixing healthcare and can empathise with administrators who are stressed and under-resourced. You take ownership — not just of your work, but of anything broken that you spot. You're honest about mistakes and use them to do better. You embrace challenges as opportunities to grow. The Role You'll own end-to-end delivery of AI workflows across the full stack — taking ambiguous, non- technical requirements and shipping world-class product that solves real problems for healthcare administrators. You'll work directly with customers and the product team, bringing back what you learn in the field to improve the core product. What success looks like You ship high-quality product quickly and fix things you spot that are broken, from day one You proactively identify what's needed, not just what's assigned — and act on it You gather customer insight that directly translates into improvements in the core product You raise the bar on engineering quality and velocity, and contribute positively to the team's culture You solicit feedback and constantly strive to learn and grow Good-to-know information Tech stack: Python (FastAPI), JavaScript (TypeScript + React), Postgres What we offer Visa sponsorship: we are able to sponsor visas if required. Benefits: Health Insurance, Pension, Monthly Team Socials, Enhanced Parental Leave, Snacks Holiday: 25 days holiday + UK bank holidays Expectations: we work from the office (Farringdon/Chancery Lane), or customer site (as needed) 5 days a week. Find more English Speaking Jobs in United Kingdom on Arbeitnow",
+  "skills": [
+   "Engineering"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 33.9,
+  "matched_skills": [
+   "javascript",
+   "typescript",
+   "react",
+   "postgresql",
+   "english"
+  ],
+  "missing_skills": [
+   "artificial intelligence",
+   "team leadership",
+   "python",
+   "fastapi"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "0e303116e6cc",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "visa",
+    "relocation": "unknown",
+    "visa": "yes",
+    "evidence": "…and grow Good-to-know information Tech stack: Python (FastAPI), JavaScript (TypeScript + React), Postgres What we offer Visa sponsorship: we are able to sponsor visas if required.…"
+   },
+   "semantic": 0.175,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong match in full-stack skills (React, TypeScript, PostgreSQL) and cloud experience (AWS). Proven ability to ship high-velocity AI workflows and fix production bottlenecks.",
+    "gaps": "Lacks direct healthcare domain experience and AI/ML background; needs to bridge technical skills with business context and domain expertise."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Frontier%20Health%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Frontier%20Health%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Frontier%20Health%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Frontier%20Health%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Frontier%20Health%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Frontier%20Health%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Frontier%20Health%22%20%28%22Senior%20engineer%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Frontier%20Health%22%20%28%22Senior%20engineer%22%29%20%22London%22"
+     }
+    }
+   }
+  }
+ }
+]
