@@ -1,0 +1,930 @@
+[
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Software Engineer - Automated Trading Systems",
+  "company": "Optiverus",
+  "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/software-engineer-automated-trading-systems-amsterdam-422984",
+  "country": "DE",
+  "location": "Amsterdam",
+  "remote": false,
+  "posted": "2026-12-01",
+  "posted_at": "2026-12-01T18:55:29+00:00",
+  "posted_raw": 1796151329,
+  "salary": "",
+  "snippet": "<p></p> <p>Optiver leverages technology to solve a variety of complex problems: optimising for scarce bandwidth, responding to market events with nanosecond speed, automatically pricing complex sets of financial instruments with extremely low error tolerance, and analysing huge volumes of data. Our systems are built to add to the stability of the market, not detract from it; therefore they must op",
+  "description": "<p></p> <p>Optiver leverages technology to solve a variety of complex problems: optimising for scarce bandwidth, responding to market events with nanosecond speed, automatically pricing complex sets of financial instruments with extremely low error tolerance, and analysing huge volumes of data. Our systems are built to add to the stability of the market, not detract from it; therefore they must operate at peak efficiency in the most extreme market conditions. To achieve this, our user interfaces must present coherent, responsive, real-time visualisations of market activity and system performance while providing intuitive control of a highly complex system. </p> <p>Our Core Software Engineers focus on the infrastructural and strategic components of our software landscape, ensuring the core elements provide a stable, performant, and trusted foundation upon which our systems are built.</p> <p> </p> <p><strong>WHAT YOU'LL DO:</strong></p> <p>Our systems play an essential role in everything we do in the trading domain. That is why our Technology and Trading Teams collaborate closely to jointly explore ideas and establish the new directions. Together, they build and maintain an outstanding suite of reliable, high-performing systems and applications.</p> <p>As a member of the Core Software Team:</p> <ul> <li>You will provide the rock-solid software backbone on which the business relies every single day, and will define the technical arena in which the trading-focused development teams continue to innovate.</li> <li>You will not only be challenged on your technical knowledge and skills, but also on your capacity for producing simple and elegant solutions in face of an incredibly fast-paced and ever changing business environment.</li> </ul> <p> </p> <p><strong>WHAT YOU'LL GET:</strong>:</p> <p data-renderer-start-pos=\"200\">You’ll join a culture of collaboration and excellence, where you’ll be surrounded by curious thinkers and creative problem solvers. Motivated by a passion for continuous improvement, you’ll thrive in a supportive, high-performing environment alongside talented colleagues, working collectively to tackle the toughest problems in the financial markets.</p> <p data-renderer-start-pos=\"553\">In addition, you’ll receive:</p> <ul class=\"ak-ul\" data-indent-level=\"1\"> <li> <p data-renderer-start-pos=\"585\">A performance-based bonus structure unmatched anywhere in the industry. We combine our profits across desks, teams and offices into a global profit pool.</p> </li> <li> <p data-renderer-start-pos=\"742\">The opportunity to work alongside best-in-class professionals from over 40 different countries.</p> </li> <li> <p data-renderer-start-pos=\"841\">25 paid vacation days and fully paid first-class commuting expenses.</p> </li> <li> <p data-renderer-start-pos=\"913\">Training opportunities and discounts on health insurance.</p> </li> <li> <p data-renderer-start-pos=\"974\">Extensive office perks, including breakfast and lunch, world-class barista coffee, sports and leisure activities, Friday afternoon drinks, and weekly in-house chair massages.</p> </li> <li> <p data-renderer-start-pos=\"1152\">Competitive relocation packages and visa sponsorship where necessary for expats.</p> </li> </ul> <p> </p> <p><strong>WHO YOU ARE:</strong></p> <ul> <li>A Software Engineer with a genuine and deep desire to write clean and correct code, combined with a strong interest in delivering architectural and strategic solutions, topped off with a considerable dose of realistic and sustainable pragmatism allowing you to simply get things done</li> <li>4+ Years of experience (doesn't require experience in Finance)</li> <li>A solid grasp of computer science, knowing your algorithms, memory and concurrency models, CPU-architecture, operating systems and relational databases etc</li> <li>As our main body of software is written in C++ and runs on Linux, you will either need to have extensive experience in this language and platform or be more than willing to learn on the job. Next to C++, we also extensively use Python, C# and other languages in Optiver, and you are therefore expected to be willing and able to learn new languages quickly</li> <li>We are looking for both senior and junior brilliant minds. If you feel comfortable with the characteristics outlined above, we strongly encourage you to apply!</li> </ul> <p> </p> <p> </p> <p><strong>WHO WE ARE:</strong></p> <p>At Optiver, our mission is to constantly improve the market by injecting liquidity, providing accurate pricing, increasing transparency and acting as a stabilizing force no matter the market conditions. With a focus on continuous improvement, we participate in the safeguarding of healthy and efficient markets for everyone who participates. As one of the largest market making institutions, we are a trusted partner of 70+ exchanges across the globe.</p> <p> </p> <p><strong>HOW TO APPLY:</strong></p> <p><strong>Are you interested in furthering your career on one of the most dynamic and exciting trading floors in Europe?</strong></p> <p>Apply directly via the form below for the position of Core Software Engineer. If you are selected from your application to proceed to the next round for the position of Core Software Engineer, you will be required to take an online assessment. If you have any questions feel free to contact our Recruitment team via our <a class=\"c-link c-link--underline\" href=\"https://optiver.com/contact-eu-recruitment/\" target=\"_blank\" data-stringify-link=\"https://optiver.com/contact-eu-recruitment/\" data-sk=\"tooltip_parent\">recruitment inquiry form</a>.</p> <p>Please note:</p> <ul> <li>We cannot accept applications via email for data protection reasons.</li> <li>We do not require any assistance from third-parties including agencies in the recruitment of this role.</li> </ul> <p> </p> <p><strong>DIVERSITY STATEMENT:</strong></p> <p>Optiver is committed to <a href=\"https://optiver.com/diversity-statement/?_gl=1*bh82o8*_up*MQ..&gclid=EAIaIQobChMItNH9v-THiQMVyJZQBh1Kbw3YEAAYASABEgI0z_D_BwE\">diversity and inclusion</a>.</p> <p> </p> Find more English Speaking Jobs in Netherlands on Arbeitnow",
+  "skills": [
+   "Software"
+  ],
+  "employment_type": "",
+  "exp_min": 4.0,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "stretch",
+  "exp_class": "C",
+  "exp_class_label": "STRETCH OPPORTUNITY",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 55.5,
+  "matched_skills": [
+   "data structures",
+   "concurrency",
+   "linux",
+   "c#",
+   "english"
+  ],
+  "missing_skills": [
+   "c++",
+   "trading systems",
+   "python"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "07b365d07b5b",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "yes",
+    "evidence": "…afternoon drinks, and weekly in-house chair massages.</p> </li> <li> <p data-renderer-start-pos=\"1152\">Competitive relocation packages and visa sponsorship where necessary for expats.</p> </li> </ul> <p> </p> <p><strong>WHO YOU ARE:</strong></p> <ul> <li>A Software Engineer with a genuine…"
+   },
+   "semantic": 0.415,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong experience with Kafka, PostgreSQL, and AWS aligns with Optiver's need for high-performance, low-latency systems. Proven ability to optimize database queries and handle massive data volumes matches the requirement for nanosecond speed",
+    "gaps": "Lacks specific experience in financial trading systems, Python, or concurrency handling for high-frequency trading environments."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Amsterdam%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Amsterdam%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Amsterdam%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Senior%20engineer%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Senior%20engineer%22%29%20%22Amsterdam%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Software engineer - Real-Time Pricing",
+  "company": "Optiverus",
+  "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/software-engineer-real-time-pricing-amsterdam-439570",
+  "country": "DE",
+  "location": "Amsterdam",
+  "remote": false,
+  "posted": "2026-12-01",
+  "posted_at": "2026-12-01T18:55:29+00:00",
+  "posted_raw": 1796151329,
+  "salary": "",
+  "snippet": "<p data-renderer-start-pos=\"1\" data-local-id=\"ce38bbffd38a\">Optiver is looking for a software engineer to join our real-time pricing systems team. Team builds and runs the highly reliable, traceable and scalable pricing platform responsible for automated real-time pricing of millions of derivative contracts listed on 70+ exchanges. We continuously need to react to the new low latency pricing signa",
+  "description": "<p data-renderer-start-pos=\"1\" data-local-id=\"ce38bbffd38a\">Optiver is looking for a software engineer to join our real-time pricing systems team. Team builds and runs the highly reliable, traceable and scalable pricing platform responsible for automated real-time pricing of millions of derivative contracts listed on 70+ exchanges. We continuously need to react to the new low latency pricing signals and instruct our execution to update our prices in all affected instruments. At the same time we need to continuously produce large volumes of various pricing datasets allowing us to trade, analyze and breakdown our trade quality, visualize and understand our positions, run automation, systematic analysis and trading strategies. All of this while allowing for a rapid development and pricing model research cycle with multiple releases per day.</p> <p data-renderer-start-pos=\"1\" data-local-id=\"ce38bbffd38a\"> </p> <p data-renderer-start-pos=\"794\" data-local-id=\"73489e9dc294\"><strong>What you’ll do:</strong></p> <ul class=\"ak-ul\" data-local-id=\"62d86d9e7a32\" data-indent-level=\"1\"> <li> <p data-renderer-start-pos=\"813\" data-local-id=\"2b04f1f9696a\">Work directly with trading, researchers and other development teams in tightly knit working groups being responsible for overall success of the projects. We are not afraid of crossing team boundaries, learn about each other’s domain and apply this expertise in practice.</p> </li> <li> <p data-renderer-start-pos=\"813\" data-local-id=\"2b04f1f9696a\">Apply your engineering background to translate business problems into robust, production grade software</p> </li> <li>Work on our pricing platform - already a key competitive advantage - while helping push it even further by: <ul class=\"ak-ul\" data-local-id=\"62d86d9e7a32\" data-indent-level=\"1\"> <li>optimizing our low-latency data processing</li> <li>optimizing our large scale compute </li> <li>distribution of large volume datasets across multiple physical locations while ensuring consistency and atomicity</li> <li>increasing automation to further reduce our time to market </li> </ul> </li> <li> <p data-renderer-start-pos=\"1562\" data-local-id=\"7c30a12c9431\">Have a direct impact on business with a tight feedback loop</p> </li> <li> <p data-renderer-start-pos=\"1625\" data-local-id=\"83dd3f1996ef\">Join a strong and dynamic team</p> </li> </ul> <p data-renderer-start-pos=\"1661\" data-local-id=\"294ee24936ca\"> </p> <p data-renderer-start-pos=\"1661\" data-local-id=\"294ee24936ca\"><strong>Who you are:</strong></p> <ul> <li data-renderer-start-pos=\"1677\" data-local-id=\"dc997733bea7\">A software engineer with an entrepreneurial mindset and the ability to strategically identify the tools which are best placed and where time is best spent, to achieve the results needed for our business to continue performing at the highest possible level.</li> </ul> <ul class=\"ak-ul\" data-local-id=\"f36214c883fd\" data-indent-level=\"1\"> <li> <p data-renderer-start-pos=\"1937\" data-local-id=\"901b10816aca\">Experience designing and building large-scale, distributed or real-time systems</p> </li> <li> <p data-renderer-start-pos=\"2020\" data-local-id=\"fe96d64c9f60\">Strong software engineering fundamentals and an interest in writing reliable, maintainable production code</p> </li> <li> <p data-renderer-start-pos=\"2130\" data-local-id=\"1841fd8d2d41\">Ability to operate autonomously as well as collaborate with Traders, Researchers, other technical teams and business operations counterparts to deliver on complex business initiatives</p> </li> <li> <p data-renderer-start-pos=\"2317\" data-local-id=\"5adf1ef4a1a2\">Experience with C++ is a plus</p> </li> <li> <p data-renderer-start-pos=\"2350\" data-local-id=\"6be38e38b561\">Interest in systematic trading, derivatives pricing, or quantitative finance more broadly is a strong plus - but not a hard requirement; we will teach you what you need to know</p> </li> </ul> <p> </p> <p><strong>What you'll get</strong>:</p> <p data-renderer-start-pos=\"200\">You’ll join a culture of collaboration and excellence, where you’ll be surrounded by curious thinkers and creative problem solvers. Motivated by a passion for continuous improvement, you’ll thrive in a supportive, high-performing environment alongside talented colleagues, working collectively to tackle the toughest problems in the financial markets.</p> <p data-renderer-start-pos=\"553\">In addition, you’ll receive:</p> <ul class=\"ak-ul\" data-indent-level=\"1\"> <li> <p data-renderer-start-pos=\"585\">A performance-based bonus structure unmatched anywhere in the industry. We combine our profits across desks, teams and offices into a global profit pool.</p> </li> <li> <p data-renderer-start-pos=\"742\">The opportunity to work alongside best-in-class professionals from over 40 different countries.</p> </li> <li> <p data-renderer-start-pos=\"841\">25 paid vacation days and fully paid first-class commuting expenses.</p> </li> <li> <p data-renderer-start-pos=\"913\">Training opportunities and discounts on health insurance.</p> </li> <li> <p data-renderer-start-pos=\"974\">Extensive office perks, including breakfast and lunch, world-class barista coffee, sports and leisure activities, Friday afternoon drinks, and weekly in-house chair massages.</p> </li> <li> <p data-renderer-start-pos=\"1152\">Competitive relocation packages and visa sponsorship where necessary for expats.</p> </li> </ul> <p> </p> <p><strong>Who we are:</strong></p> <p>At Optiver, our mission is to constantly improve the market by injecting liquidity, providing accurate pricing, increasing transparency and acting as a stabilizing force no matter the market conditions. With a focus on continuous improvement, we participate in the safeguarding of healthy and efficient markets for everyone who participates. As one of the largest market making institutions, we are a trusted partner of 70+ exchanges across the globe.</p> <p> </p> <p><strong>How to apply:</strong></p> <p><strong>Are you interested in furthering your career on one of the most dynamic and exciting trading floors in Europe?</strong></p> <p>Apply directly via the form below for the position of Core Software Engineer. If you are selected from your application to proceed to the next round for the position of Core Software Engineer, you will be required to take an online assessment. If you have any questions feel free to contact our Recruitment team via our <a class=\"c-link c-link--underline\" href=\"https://optiver.com/contact-eu-recruitment/\" target=\"_blank\" data-stringify-link=\"https://optiver.com/contact-eu-recruitment/\" data-sk=\"tooltip_parent\">recruitment inquiry form</a>.</p> <p>Please note:</p> <ul> <li>We cannot accept applications via email for data protection reasons.</li> <li>We do not require any assistance from third-parties including agencies in the recruitment of this role.</li> </ul> <p> </p> <p><strong>DIVERSITY STATEMENT:</strong></p> <p>Optiver is committed to <a href=\"https://optiver.com/diversity-statement/?_gl=1*bh82o8*_up*MQ..&gclid=EAIaIQobChMItNH9v-THiQMVyJZQBh1Kbw3YEAAYASABEgI0z_D_BwE\">diversity and inclusion</a>.</p> Find more English Speaking Jobs in Netherlands on Arbeitnow",
+  "skills": [
+   "Software"
+  ],
+  "employment_type": "",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 52.6,
+  "matched_skills": [
+   "react",
+   "english"
+  ],
+  "missing_skills": [
+   "c++"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "e45c1f65b13c",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "yes",
+    "evidence": "…afternoon drinks, and weekly in-house chair massages.</p> </li> <li> <p data-renderer-start-pos=\"1152\">Competitive relocation packages and visa sponsorship where necessary for expats.</p> </li> </ul> <p> </p> <p><strong>Who we are:</strong></p> <p>At Optiver, our mission is to constantly…"
+   },
+   "semantic": 0.382,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong experience with Kafka for real-time data processing and PostgreSQL for large-scale datasets, aligning with Optiver's need for low-latency pricing systems.",
+    "gaps": "Lacks C++ expertise and has no direct experience with trading execution or low-latency compute optimization."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Amsterdam%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Amsterdam%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Amsterdam%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Senior%20engineer%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Senior%20engineer%22%29%20%22Amsterdam%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Software Engineer - Talent Tooling",
+  "company": "Optiverus",
+  "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/software-engineer-talent-tooling-amsterdam-103811",
+  "country": "DE",
+  "location": "Amsterdam",
+  "remote": false,
+  "posted": "2026-12-01",
+  "posted_at": "2026-12-01T18:55:29+00:00",
+  "posted_raw": 1796151329,
+  "salary": "",
+  "snippet": "<p>At Optiver, we’re looking for a Software Engineer to join our Global Talent Assessment Tooling Team (GTAT), the cornerstone of our global recruitment, engaging 100,000+ users annually. You'll be instrumental in ensuring scalability and reliability of our in house built platforms. With expertise in server-side platforms and a genuine interest in UI/UX, you'll contribute to the full software deve",
+  "description": "<p>At Optiver, we’re looking for a Software Engineer to join our Global Talent Assessment Tooling Team (GTAT), the cornerstone of our global recruitment, engaging 100,000+ users annually. You'll be instrumental in ensuring scalability and reliability of our in house built platforms. With expertise in server-side platforms and a genuine interest in UI/UX, you'll contribute to the full software development lifecycle of our global platforms, serving as the central hub for all talent assessments, training and education activities, and test authorization. Join us in shaping the future of global talent acquisition at Optiver.</p> <p><strong>Who we are</strong></p> <p>Optiver’s story began over 30 years ago, when we started business as a single trader on the floor of Amsterdam’s options exchange. Today, we are at the forefront of trading and technology as a leading global electronic market maker, focused on pricing, execution and risk management. </p> <p><strong>What you’ll do</strong></p> <p>As a Software Engineer, you’ll be responsible for designing, developing, and maintaining our talent assessment tooling platform and our assessments. This critical infrastructure is key to our ability to hire at scale and speed, representing one of the first interactions individuals have with Optiver during their recruitment journey. You’ll work within a dynamic team to ensure the platform's scalability and reliability, contributing to the success of our global talent assessment initiatives. You’ll work closely with our recruitment teams globally on a day to day basis to ensure that the platform is scalable, reliable, and user-friendly.</p> <p>Some of what you’ll do day to day:</p> <ul> <li>Design, develop and maintain our assessment tooling platform and features supporting recruitment</li> <li>Collaborate with recruitment teams on a global scale to ensure that the platform is scalable, reliable, and user-friendly</li> <li>Write clean, maintainable code that is easy to understand and modify and participate in code reviews to ensure that code meets quality standards</li> <li>Utilize frontend technologies (React/Angular) to enhance user interfaces and experiences.</li> </ul> <p><strong>Who You Are</strong></p> <p> </p> <ul> <li>Strong technical background consisting of 3+ years of experience in full stack development</li> <li>Proficiency in server-side development utilizing C# .NET or Python </li> <li>Experience with relational databases (e.g. PostgreSQL or SQL Server)</li> <li>Experience with frontend technologies including HTML, CSS, JavaScript, and modern frontend frameworks</li> <li>A proactive approach to problem solving and an entrepreneurial attitude </li> <li>Ability to clearly explain your thoughts through written and verbal communication, ask the right questions, and work collaboratively with a range of technical and non technical stakeholders</li> </ul> <p> </p> <p><strong>Nice to Haves</strong></p> <ul> <li>Experience in UI/UX design</li> <li>Experience with server hosting on cloud providers (e.g. AWS)</li> </ul> <p> </p> <h2 id=\"Who-we-are\" data-local-id=\"3acdce942c6b\" data-renderer-start-pos=\"2863\"><strong style=\"font-size: 14px;\">What you'll get</strong></h2> <p data-renderer-start-pos=\"197\">You’ll join a culture of collaboration and excellence, where you’ll be surrounded by curious thinkers and creative problem solvers. Motivated by a passion for continuous improvement, you’ll thrive in a supportive, high-performing environment alongside talented colleagues, working collectively to tackle the toughest problems in the financial markets.</p> <p data-renderer-start-pos=\"550\">In addition, you’ll receive:</p> <ul> <li>A performance-based bonus structure unmatched anywhere in the industry. We combine our profits across desks, teams and offices into a global profit pool.</li> <li>The opportunity to work alongside best-in-class professionals from over 50 different countries.</li> <li>25 paid vacation days in your first year, increasing to 30 from your second year onwards.</li> <li>Training opportunities, discounts on health insurance, and fully paid first-class commuting expenses.</li> <li>Extensive office perks, including breakfast, lunch and dinner, world-class barista coffee, in-house physio and chair massages, organised sports and leisure activities, and Friday afternoon drinks.</li> <li>Training and continuous learning opportunities, including access to conferences and tech events.</li> <li>Competitive relocation packages and visa sponsorship where necessary for expats.</li> </ul> <p> </p> <p> </p> <p><strong>WHO WE ARE:</strong></p> <p>At Optiver, our mission is to constantly improve the market by injecting liquidity, providing accurate pricing, increasing transparency and acting as a stabilizing force no matter the market conditions. With a focus on continuous improvement, we participate in the safeguarding of healthy and efficient markets for everyone who participates. As one of the largest market making institutions, we are a trusted partner of 70+ exchanges across the globe.</p> <p><strong>HOW TO APPLY:</strong></p> <p>Apply directly via the form below for the position of Software Engineer - Talent Tooling. If you are selected from your application to proceed to the next round, you will be required to take an online assessment. If you have any questions feel free to contact our Recruitment team via our <a class=\"c-link c-link--underline\" href=\"https://optiver.com/contact-eu-recruitment/\" target=\"_blank\" data-stringify-link=\"https://optiver.com/contact-eu-recruitment/\" data-sk=\"tooltip_parent\">recruitment inquiry form</a>.</p> <p>Please note:</p> <ul> <li>We cannot accept applications via email for data protection reasons.</li> <li>We do not require any assistance from third-parties including agencies in the recruitment of this role.</li> </ul> <p><strong>DIVERSITY STATEMENT:</strong></p> <p>Optiver is committed to <a href=\"https://optiver.com/diversity-statement/?_gl=1*bh82o8*_up*MQ..&gclid=EAIaIQobChMItNH9v-THiQMVyJZQBh1Kbw3YEAAYASABEgI0z_D_BwE\">diversity and inclusion</a>.</p> <h2 id=\"Diversity-statement\" data-local-id=\"a7875001389c\" data-renderer-start-pos=\"3834\">Diversity statement</h2> <p data-renderer-start-pos=\"3855\" data-local-id=\"70d0564c666f\">Optiver is committed to building a diverse and inclusive workplace where everyone can do their best work. We welcome applications from candidates of all backgrounds.</p> <p> </p> <p> </p> <p> </p> Find Jobs in Netherlands on Arbeitnow",
+  "skills": [
+   "Technology"
+  ],
+  "employment_type": "",
+  "exp_min": 3.0,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "stretch",
+  "exp_class": "C",
+  "exp_class_label": "STRETCH OPPORTUNITY",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 50.5,
+  "matched_skills": [
+   "code review",
+   "react",
+   "angular",
+   "c#",
+   ".net",
+   "postgresql",
+   "html",
+   "css",
+   "javascript",
+   "aws"
+  ],
+  "missing_skills": [
+   "scalability",
+   "ui/ux",
+   "python",
+   "sql server"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "9d45a1be2748",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "yes",
+    "evidence": "…and continuous learning opportunities, including access to conferences and tech events.</li> <li>Competitive relocation packages and visa sponsorship where necessary for expats.</li> </ul> <p> </p> <p> </p> <p><strong>WHO WE ARE:</strong></p> <p>At Optiver, our mission is to constantly…"
+   },
+   "semantic": 0.321,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong match in full-stack development, React/Angular, and cloud infrastructure (AWS) with 2+ years of production experience.",
+    "gaps": "Limited experience with C#/.NET and Python; lacks specific UI/UX focus and SQL Server expertise."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Amsterdam%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Amsterdam%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Amsterdam%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Senior%20engineer%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Senior%20engineer%22%29%20%22Amsterdam%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Senior Full-Stack Software Engineer - Webfuse",
+  "company": "Surfly",
+  "url": "https://www.arbeitnow.nl/jobs/companies/surfly/senior-full-stack-software-engineer-webfuse-amsterdam-89111",
+  "country": "DE",
+  "location": "Amsterdam, Noord-Holland, Netherlands",
+  "remote": false,
+  "posted": "2026-12-01",
+  "posted_at": "2026-12-01T18:31:59+00:00",
+  "posted_raw": 1796149919,
+  "salary": "",
+  "snippet": "Webfuse is Surfly’s browser-based platform for securely adding functionality, automation, and collaboration to existing web applications without changing their source code. It combines JavaScript sandboxing with proxy infrastructure, creating unusual engineering challenges across browser APIs, web security, real-time communication, and distributed systems. As a Senior Full-Stack Software Engineer,",
+  "description": "Webfuse is Surfly’s browser-based platform for securely adding functionality, automation, and collaboration to existing web applications without changing their source code. It combines JavaScript sandboxing with proxy infrastructure, creating unusual engineering challenges across browser APIs, web security, real-time communication, and distributed systems. As a Senior Full-Stack Software Engineer, you will join our Product Engineering team in Amsterdam. This is a genuinely full-stack role: projects regularly cross frontend and backend boundaries. You will own production features from technical design and implementation through testing, release, and maintenance. Your work will include a mix of: Building in-session interfaces and tools using TypeScript and Vue.js Developing APIs and backend services using Python, Django, Django REST Framework, Node.js, and Go Building real-time collaboration features using WebSockets and WebRTC Developing browser automation, in-session extensions, and security controls Building integrations with customer and partner systems Developing MCP and WebMCP capabilities that allow AI agents to interact with Webfuse sessions Testing, debugging, deployment, and production maintenance are part of owning a feature - not separate responsibilities handed to another team. We expect you to bring deep expertise in at least one part of the stack and to contribute confidently across the wider platform. As part of a small engineering team, you will have direct influence over technical decisions and how features are built. Our team is international and English is our working language. This is an office-first hybrid role: you will work from our Amsterdam office four days per week, with the option to work from home one day per week. Candidates must currently be based in the Netherlands. Surfly can provide or transfer Dutch visa sponsorship. A bachelor’s or master’s degree in Computer Science, Software Engineering, or a closely related technical field At least five years of professional software engineering experience building and maintaining production web applications Direct experience with Python, Django, Vue.js, Node.js, or Go Strong full-stack development experience, with deeper expertise in either backend or frontend engineering Professional experience with server-side development and TypeScript-based frontend development Experience designing, building, and maintaining APIs or backend services Strong engineering fundamentals, including automated testing, debugging, code review, Git, and maintainable software design The ability to investigate complex problems across browser, frontend, and backend systems A track record of owning software beyond its initial implementation, including rollout, debugging, and production maintenance Clear written and verbal communication in English Currently based in the Netherlands and able to work from our Amsterdam office four days per week A GitHub profile containing publicly viewable code that you wrote Nice to have: Browser automation experience with Playwright, Puppeteer, or the Chrome DevTools Protocol Knowledge of CSP, cookies, SameSite, SRI, or cross-origin isolation Experience with WebSockets, WebRTC, or browser extension development Experience with PostgreSQL, Redis, microservices, containers, or deployment pipelines Experience with MCP, WebMCP, or other AI-agent integrations Find Jobs in Netherlands on Arbeitnow",
+  "skills": [
+   "Development"
+  ],
+  "employment_type": "Experienced, fulltime permanent",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "senior",
+  "fit": "stretch",
+  "exp_class": "C",
+  "exp_class_label": "STRETCH OPPORTUNITY",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 46.9,
+  "matched_skills": [
+   "javascript",
+   "distributed systems",
+   "typescript",
+   "websockets",
+   "webrtc",
+   "english",
+   "test automation",
+   "code review",
+   "postgresql",
+   "microservices"
+  ],
+  "missing_skills": [
+   "django",
+   "vue",
+   "python",
+   "node.js",
+   "ai agents",
+   "dutch",
+   "git",
+   "playwright"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "d3151af741f7",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "visa",
+    "relocation": "unknown",
+    "visa": "yes",
+    "evidence": "…Surfly can provide or transfer Dutch visa sponsorship.…"
+   },
+   "semantic": 0.407,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong 2+ years of experience with Kafka, PostgreSQL, and AWS aligns well with Webfuse's distributed systems and backend requirements.",
+    "gaps": "Lacks direct experience with Python, Django, Vue.js, Node.js, and AI agents, which are core to Webfuse's stack."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "surfly.com",
+    "site": "",
+    "emails": [
+     "yuri@surfly.com",
+     "vipin@surfly.com",
+     "pablo@surfly.com",
+     "vamsi@surfly.com",
+     "pattern: {first}@surfly.com"
+    ],
+    "people": [
+     {
+      "name": "Yuri Papouski",
+      "title": "Software Engineer",
+      "company": "Surfly",
+      "location": "",
+      "email": "yuri@surfly.com",
+      "linkedin": "https://www.linkedin.com/in/yuri-papouski-38628144",
+      "source": "hunter",
+      "confidence": 75
+     },
+     {
+      "name": "Vipin Pillai",
+      "title": "Engineer",
+      "company": "Surfly",
+      "location": "",
+      "email": "vipin@surfly.com",
+      "linkedin": "https://www.linkedin.com/in/connect2vipinpillai",
+      "source": "hunter",
+      "confidence": 75
+     },
+     {
+      "name": "Pablo Menichelli",
+      "title": "Frontend Developer",
+      "company": "Surfly",
+      "location": "",
+      "email": "pablo@surfly.com",
+      "linkedin": "https://www.linkedin.com/in/pablo-menichelli",
+      "source": "hunter",
+      "confidence": 75
+     },
+     {
+      "name": "Vamsi Krishna",
+      "title": "Full Stack Developer",
+      "company": "Surfly",
+      "location": "",
+      "email": "vamsi@surfly.com",
+      "linkedin": "https://www.linkedin.com/in/vamsi-krishna-9a9971174",
+      "source": "hunter",
+      "confidence": 75
+     }
+    ],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Surfly%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Surfly%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Amsterdam%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Surfly%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Surfly%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Amsterdam%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Surfly%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Surfly%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Amsterdam%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Surfly%22%20%28%22Senior%20engineer%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Surfly%22%20%28%22Senior%20engineer%22%29%20%22Amsterdam%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "linkedin",
+  "source_name": "LinkedIn",
+  "title": "(Junior) iOS Engineer",
+  "company": "Scalable Capital",
+  "url": "https://www.linkedin.com/jobs/view/4483537784",
+  "country": "DE",
+  "location": "Munich, Bavaria, Germany",
+  "remote": null,
+  "posted": "2026-12-01",
+  "posted_at": "2026-12-01T16:42:28.975191+00:00",
+  "posted_raw": "5 hours ago",
+  "salary": "ady entrusted more than €50 billion to the platform. Founded in 2014, Scalable Capital now empl",
+  "snippet": "Scalable Capital is a leading digital investment and banking platform with a full banking licence, empowering people across Europe to shape their own finances. Scalable Broker makes it easy and affordable for clients to invest professionally in stocks, ETFs, cryptocurrencies, and derivatives, as well as set up savings plans. Scalable Wealth, the digital wealth management service, offers clients pr",
+  "description": "Scalable Capital is a leading digital investment and banking platform with a full banking licence, empowering people across Europe to shape their own finances. Scalable Broker makes it easy and affordable for clients to invest professionally in stocks, ETFs, cryptocurrencies, and derivatives, as well as set up savings plans. Scalable Wealth, the digital wealth management service, offers clients professional investment in ETF portfolios, and is also adopted as a white-label solution by banks and other B2B partners. The company’s offerings are rounded off by attractive interest rates, loans, and private equity. With the European Investor Exchange, Scalable Capital offers an exchange specifically for retail investors. Over one million clients have already entrusted more than €50 billion to the platform. Founded in 2014, Scalable Capital now employs over 700 people across Munich, Berlin, Vienna, Milan, and London. Together with the founding and management team, including Erik Podzuweit and Florian Prucker, they are working on a new generation of financial services. Visit our finance blog or check out our Social Media channels to find out what our Expert Teams have to say. Our Company Values guide us every day in how we work and collaborate. To learn more about them, you can find our values here (English). Job Description Work alongside a highly motivated team of software engineers and academics to help build products that make complex topics like investing more accessible to our users Contribute to the design and implementation of user interfaces and features on iOS Learn to take ownership of parts of the app and gradually grow responsibility across the full development lifecycle Collaborate closely with engineers, product managers, and designers to deliver high-quality user experiences Experiment with iOS technologies and best practices, supported by experienced team members Write clean, testable, and well-documented code, with a strong focus on quality and security Continuously improve your technical skills and stay curious about developments in the iOS ecosystem Qualifications A University degree in a relevant field of study (e.g. computer science, engineering, natural sciences, etc.) or a comparable qualification Hands-on experience in iOS development, including initial experience in a professional setting (such as internships or working student roles), in addition to academic or personal projects.) Familiarity with Swift and the iOS SDK, and basic experience with UIKit and Auto Layout Motivation to learn modern iOS development practices and deepen your understanding of the platform Solid analytical thinking and an interest in understanding both technical and product-related problems Interest in building great user experiences and learning how to implement custom UI components Good communication skills and an openness to ask questions, give feedback, and learn from others Fluent in English, both in writing and reading, German is a plus Ability and motivation to quickly pick up new concepts and adapt to changes in the iOS ecosystem Curiosity about other technology stacks and platforms beyond iOS Prior Fintech experience is not required, but interest in investing or digital finance is a plus. Ideally, you are curious about or already a customer of Scalable Capital Additional Information Be part of one of the fastest-growing and most visible Fintech startups in Europe, creating innovative services that have a substantial impact on the lives of our customers Work with an international, diverse, inclusive, and ever-growing team that loves creating the best products for our clients Be productive with the latest hardware and tools Learn and grow by joining our in-house knowledge sharing or career development sessions and spending your individual Education Budget Learn and experience German culture first hand by joining our free German language classes International relocation support is provided if required Opportunity to work from abroad Benefit from an attractive compensation package and from the company pension scheme Monthly contribution of 50% for the ‘Deutschland Jobticket’ Say goodbye to order commissions and say hello to your complimentary subscription of Scalable Capital's PRIME+ Broker Enjoy flexible and discounted sports activities with Urban Sports Club",
+  "skills": [],
+  "employment_type": "Full-time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "junior",
+  "fit": "fit",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 43.3,
+  "matched_skills": [
+   "german",
+   "english"
+  ],
+  "missing_skills": [
+   "ios",
+   "fintech",
+   "swift",
+   "uikit"
+  ],
+  "also_on": [],
+  "query": "engineer",
+  "id": "li4483537784",
+  "extra": {
+   "linkedin_id": "4483537784",
+   "seniority_level": "Entry level",
+   "details_fetched": true,
+   "salary_stated": true,
+   "salary_inr": 9568000,
+   "salary_lpa": 95.7,
+   "salary_text": "ady entrusted more than €50 billion to the platform. Founded in 2014, Scalable Capital now empl",
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…Budget Learn and experience German culture first hand by joining our free German language classes International relocation support is provided if required Opportunity to work from abroad Benefit from an attractive compensation package and from the company pension scheme Monthly…"
+   },
+   "semantic": 0.315,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong backend experience with Kafka, PostgreSQL, and AWS aligns well with the technical skills required for iOS development.",
+    "gaps": "Lacks specific iOS/Swift experience and fintech background."
+   },
+   "is_mnc": false,
+   "lpa": 95.7,
+   "lpa_kind": "stated",
+   "lpa_source": "the posting",
+   "pay_bonus": 8.0,
+   "contacts": {
+    "domain": "scalable.capital",
+    "site": "",
+    "emails": [
+     "dirk.franzmeyer@scalable.capital",
+     "johannes.weiss@scalable.capital",
+     "katharina.brunsendorf@scalable.capital",
+     "dirk.urmoneit@scalable.capital",
+     "lev.olkhovich@scalable.capital",
+     "robert.dumke@scalable.capital",
+     "philipp.ramser@scalable.capital",
+     "florian.benz@scalable.capital",
+     "alessandro.saldutti@scalable.capital",
+     "timo.slametschka@scalable.capital"
+    ],
+    "people": [
+     {
+      "name": "Dirk Franzmeyer",
+      "title": "CEO",
+      "company": "Scalable Capital",
+      "location": "",
+      "email": "dirk.franzmeyer@scalable.capital",
+      "linkedin": "https://www.linkedin.com/in/dirk-franzmeyer-92518a1ab",
+      "source": "hunter",
+      "confidence": 99
+     },
+     {
+      "name": "Johannes Weiß",
+      "title": "Vice President of Engineering",
+      "company": "Scalable Capital",
+      "location": "",
+      "email": "johannes.weiss@scalable.capital",
+      "linkedin": "https://www.linkedin.com/in/johannes-d-weiss",
+      "source": "hunter",
+      "confidence": 98
+     },
+     {
+      "name": "Katharina Brunsendorf",
+      "title": "Content Director",
+      "company": "Scalable Capital",
+      "location": "",
+      "email": "katharina.brunsendorf@scalable.capital",
+      "linkedin": "https://www.linkedin.com/in/katharina-brunsendorf-9877a370",
+      "source": "hunter",
+      "confidence": 98
+     },
+     {
+      "name": "Dirk Urmoneit",
+      "title": "Chief Strategy Officer",
+      "company": "Scalable Capital",
+      "location": "",
+      "email": "dirk.urmoneit@scalable.capital",
+      "linkedin": "https://www.linkedin.com/in/dirk-urmoneit-767041115",
+      "source": "hunter",
+      "confidence": 98
+     },
+     {
+      "name": "Lev Olkhovich",
+      "title": "Vice President of Engineering",
+      "company": "Scalable Capital",
+      "location": "",
+      "email": "lev.olkhovich@scalable.capital",
+      "linkedin": "https://www.linkedin.com/in/olkhovich",
+      "source": "hunter",
+      "confidence": 95
+     },
+     {
+      "name": "Robert Dumke",
+      "title": "Chief Information Security Officer",
+      "company": "Scalable Capital",
+      "location": "",
+      "email": "robert.dumke@scalable.capital",
+      "linkedin": "https://www.linkedin.com/in/robert-dumke",
+      "source": "hunter",
+      "confidence": 95
+     },
+     {
+      "name": "Philipp Ramser",
+      "title": "Director of Engineering",
+      "company": "Scalable Capital",
+      "location": "",
+      "email": "philipp.ramser@scalable.capital",
+      "linkedin": "https://www.linkedin.com/in/philipp-ramser-a208b98b",
+      "source": "hunter",
+      "confidence": 95
+     },
+     {
+      "name": "Florian Benz",
+      "title": "Vice President of Engineering",
+      "company": "Scalable Capital",
+      "location": "",
+      "email": "florian.benz@scalable.capital",
+      "linkedin": "https://www.linkedin.com/in/florianbenz",
+      "source": "hunter",
+      "confidence": 95
+     },
+     {
+      "name": "Alessandro Saldutti",
+      "title": "Country Manager",
+      "company": "Scalable Capital",
+      "location": "",
+      "email": "alessandro.saldutti@scalable.capital",
+      "linkedin": "https://www.linkedin.com/in/alessandro-saldutti-cfa-73a094106",
+      "source": "hunter",
+      "confidence": 95
+     },
+     {
+      "name": "Timo Slametschka",
+      "title": "Director of Partnerships",
+      "company": "Scalable Capital",
+      "location": "",
+      "email": "timo.slametschka@scalable.capital",
+      "linkedin": "https://www.linkedin.com/in/timo-slametschka",
+      "source": "hunter",
+      "confidence": 95
+     }
+    ],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Scalable%20Capital%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Munich%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Scalable%20Capital%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Munich%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Scalable%20Capital%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Munich%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Scalable%20Capital%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Munich%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Scalable%20Capital%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Munich%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Scalable%20Capital%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Munich%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Scalable%20Capital%22%20%28%22Senior%20engineer%22%29%20%22Munich%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Scalable%20Capital%22%20%28%22Senior%20engineer%22%29%20%22Munich%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Data Center Engineer",
+  "company": "Optiverus",
+  "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/data-center-engineer-amsterdam-55056",
+  "country": "DE",
+  "location": "Amsterdam",
+  "remote": false,
+  "posted": "2026-12-01",
+  "posted_at": "2026-12-01T18:55:29+00:00",
+  "posted_raw": 1796151329,
+  "salary": "",
+  "snippet": "<p><span style=\"color: rgb(0, 0, 0);\">At Optiver, we strive for excellence in everything we do. We’re looking for a Data Center Engineer that shares our excellence-only mindset. Because we believe that thoughtfully planned and well-orchestrated data center infrastructure is just as important as the algorithms running on our trading software. Without best-in-class infrastructure, there would be no",
+  "description": "<p><span style=\"color: rgb(0, 0, 0);\">At Optiver, we strive for excellence in everything we do. We’re looking for a Data Center Engineer that shares our excellence-only mindset. Because we believe that thoughtfully planned and well-orchestrated data center infrastructure is just as important as the algorithms running on our trading software. Without best-in-class infrastructure, there would be no foundation upon which to build our global market making core business. For that reason, we are looking for a Data Center Engineer who is committed to continuous improvement and thrives bringing new ideas to the table. This is a chance to take ownership of the physical parts of our trading infrastructure across multiple data centers and thousands of servers, all the while striving for simplicity and operational excellence.</span></p> <p><strong>What you'll do </strong></p> <p data-renderer-start-pos=\"613\">As a Data Center Engineer, you will be responsible for maintaining and optimizing our global data center environments. You will have the opportunity to combine your knowledge in IT Infrastructure in order to solve business issues and independently work on improvement opportunities. You will be working on projects of all sizes, either as a resource or leading engineer and delivering it from conception all the way to completion in this hands-on, high impact and high performance role. Specifically, your responsibilities include:</p> <ul class=\"ak-ul\" data-indent-level=\"1\"> <li> <p data-renderer-start-pos=\"1148\">Installing and cabling switches, servers and appliances in our data centers and co-locations;</p> </li> <li> <p data-renderer-start-pos=\"1245\">Coordinating server and network equipment installation with smart hands in remote locations;</p> </li> <li> <p data-renderer-start-pos=\"1341\">Managing power and space allocation, including capacity planning and monitoring;</p> </li> <li> <p data-renderer-start-pos=\"1425\">Maintaining clean and consistent cable management practices;</p> </li> <li> <p data-renderer-start-pos=\"1489\">Tracking and managing spare parts and cable inventory;</p> </li> <li> <p data-renderer-start-pos=\"1547\">Performing break-fix repairs, replacing components like hard drives, memory and transceivers;</p> </li> <li> <p data-renderer-start-pos=\"1644\">Planning and executing data center build-outs, relocations and new equipment installations;</p> </li> <li> <p data-renderer-start-pos=\"1739\">Packing, shipping, and managing the logistics of equipment for remote co-locations;</p> </li> <li> <p data-renderer-start-pos=\"1826\">Maintaining comprehensive data center documentation and support the standardization of procedures;</p> </li> <li> <p data-renderer-start-pos=\"1928\">Contributing to the build and maintenance of our core office IT infrastructure, including the trading floor;</p> </li> <li> <p data-renderer-start-pos=\"2040\">Troubleshooting and testing cabling (fiber and copper) using cable testers;</p> </li> <li> <p data-renderer-start-pos=\"2119\">Supporting system builds, configuration, and troubleshooting as needed.</p> </li> </ul> <p data-renderer-start-pos=\"2119\"> </p> <p><strong>Who you are</strong></p> <p> </p> <p> </p> <p data-renderer-start-pos=\"2208\"><u data-renderer-mark=\"true\">Technical Skills:</u></p> <ul class=\"ak-ul\" data-indent-level=\"1\"> <li> <p data-renderer-start-pos=\"2229\">Experience working in modern, large-scale data centers;</p> </li> <li> <p data-renderer-start-pos=\"2288\">Ability to identify basic parts of network equipment (SFPs, line cards, chassis) and servers (memory, network cards, hard drives);</p> </li> <li> <p data-renderer-start-pos=\"2422\">Knowledge of structured cabling systems (Cat 5, Cat 6, multi-mode, and single-mode fiber);</p> </li> <li> <p data-renderer-start-pos=\"2516\">Familiarity with power and communications cabling standards;</p> </li> <li> <p data-renderer-start-pos=\"2580\">Experience with cable testers to troubleshoot both fiber and copper cabling issues;</p> </li> <li> <p data-renderer-start-pos=\"2667\">An understanding of change control processes;</p> </li> <li> <p data-renderer-start-pos=\"2716\">Basic server operating system installation and configuration skills;</p> </li> <li> <p data-renderer-start-pos=\"2788\">Strong documentation skills and a meticulous approach to tracking details.</p> </li> </ul> <p data-renderer-start-pos=\"2866\"><u data-renderer-mark=\"true\">Non-Technical Skills:</u></p> <ul class=\"ak-ul\" data-indent-level=\"1\"> <li> <p data-renderer-start-pos=\"2891\">Excellent verbal and written communication skills;</p> </li> <li> <p data-renderer-start-pos=\"2945\">Creative problem-solving mindset, bringing new ideas to improve data center operations;</p> </li> <li> <p data-renderer-start-pos=\"3036\">Experience leading or coordinating resources in infrastructure projects, from conception to completion;</p> </li> <li> <p data-renderer-start-pos=\"3143\">Ability to work both independently and collaboratively in fast-paced environments;</p> </li> <li> <p data-renderer-start-pos=\"3229\">Ability to lift heavy objects </p> </li> <li> <p data-renderer-start-pos=\"3456\">Willingness to work flexible hours outside of regular business hours, including weekends, to execute physical infrastructure changes;</p> </li> <li> <p data-renderer-start-pos=\"3593\">Willingness to travel to support regional data center operations. </p> </li> </ul> <p> </p> <p><strong>Who we are</strong></p> <p>At Optiver, our mission is to constantly improve the market by injecting liquidity, providing accurate pricing, increasing transparency and acting as a stabilizing force no matter the market conditions. With a focus on continuous improvement, we participate in the safeguarding of healthy and efficient markets for everyone who participates. As one of the largest market making institutions, we are a trusted partner of 70+ exchanges across the globe.</p> <p><strong>What you'll get</strong></p> <p data-renderer-start-pos=\"197\">You’ll join a culture of collaboration and excellence, where you’ll be surrounded by curious thinkers and creative problem solvers. Motivated by a passion for continuous improvement, you’ll thrive in a supportive, high-performing environment alongside talented colleagues, working collectively to tackle the toughest problems in the financial markets.</p> <p data-renderer-start-pos=\"550\">In addition, you’ll receive:</p> <ul> <li>A performance-based bonus structure unmatched anywhere in the industry. We combine our profits across desks, teams and offices into a global profit pool.</li> <li>The opportunity to work alongside best-in-class professionals from over 50 different countries.</li> <li>25 paid vacation days in your first year, increasing to 30 from your second year onwards.</li> <li>Training opportunities, discounts on health insurance, and fully paid first-class commuting expenses.</li> <li>Extensive office perks, including breakfast, lunch and dinner, world-class barista coffee, in-house physio and chair massages, organized sports and leisure activities, and Friday afternoon drinks.</li> <li>Training and continuous learning opportunities, including access to conferences and tech events.</li> <li>Competitive relocation packages and visa sponsorship where necessary for expats.</li> </ul> <p><strong>How to apply<br><br></strong>Apply directly via the form below. If you have any questions feel free to contact our Recruitment team via our <a href=\"https://optiver.com/contact-eu-recruitment/\">recruitment inquiry form</a>.</p> <p>Please note:</p> <ul> <li>We do not require any assistance from third-parties including agencies in the recruitment of this role</li> <li>We cannot accept applications via email</li> </ul> <p><strong>Diversity statement</strong></p> <p>Optiver is committed to <a href=\"https://optiver.com/diversity-statement/?_gl=1*bh82o8*_up*MQ..&gclid=EAIaIQobChMItNH9v-THiQMVyJZQBh1Kbw3YEAAYASABEgI0z_D_BwE\">diversity and inclusion</a>.</p> Find more English Speaking Jobs in Netherlands on Arbeitnow",
+  "skills": [
+   "Infrastructure"
+  ],
+  "employment_type": "",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 35.9,
+  "matched_skills": [
+   "data structures",
+   "english"
+  ],
+  "missing_skills": [
+   "fiber",
+   "monitoring"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "9d7197033ce2",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "yes",
+    "evidence": "…and continuous learning opportunities, including access to conferences and tech events.</li> <li>Competitive relocation packages and visa sponsorship where necessary for expats.</li> </ul> <p><strong>How to apply<br><br></strong>Apply directly via the form below.…"
+   },
+   "semantic": 0.365,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong backend experience with Kafka, PostgreSQL, and AWS aligns with data center infrastructure management and monitoring needs.",
+    "gaps": "Lacks hands-on physical data center skills like cabling, server installation, and cable management required for this role."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Amsterdam%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Amsterdam%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Amsterdam%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Senior%20engineer%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Senior%20engineer%22%29%20%22Amsterdam%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Software Engineer - Research Infrastructure",
+  "company": "Optiverus",
+  "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/software-engineer-research-infrastructure-amsterdam-417010",
+  "country": "DE",
+  "location": "Amsterdam",
+  "remote": false,
+  "posted": "2026-12-01",
+  "posted_at": "2026-12-01T18:55:29+00:00",
+  "posted_raw": 1796151329,
+  "salary": "",
+  "snippet": "<p> </p> <p data-renderer-start-pos=\"46\" data-local-id=\"fa3a188234fb\">Our cash equities engineering team is building out systems that must ingest and react to market data feeds from major US exchanges in microseconds or less, efficiently price and hedge positions of single stocks and ETFs and execute orders with extremely low error tolerance. We continually refine, store, and analyze terabytes of",
+  "description": "<p> </p> <p data-renderer-start-pos=\"46\" data-local-id=\"fa3a188234fb\">Our cash equities engineering team is building out systems that must ingest and react to market data feeds from major US exchanges in microseconds or less, efficiently price and hedge positions of single stocks and ETFs and execute orders with extremely low error tolerance. We continually refine, store, and analyze terabytes of data produced by market activity and our trading systems. Our user interfaces must present coherent, responsive real-time visualizations of market activity and system performance while providing intuitive control of a highly complex system. Our core systems must provide a stable, performant, and trusted foundation on which our systems are built</p> <p data-renderer-start-pos=\"84\" data-local-id=\"71dfef2802f3\">You'll build the Quantitative Research framework at the core of our systematic equities business. The framework models how trading strategies would behave against historical market data, allowing researchers to test ideas before they ever reach production. The same framework researchers use to develop and test new trading ideas is the one that powers production, meaning the systems you build have a direct impact on what the desk can research, deploy and trade.</p> <p data-renderer-start-pos=\"550\" data-local-id=\"7357161255c9\">Working alongside quant researchers and traders, you'll develop the tools, datasets and distributed systems that enable large-scale research across the cash equities markets in US, Europe and <span data-highlighted=\"true\" data-vc=\"highlighted-text\"><span class=\"_kqswh2mm\"><span class=\"_5pioz8co _189e1dm9 _1il9buyh _19lc184f _d0altlke\" data-testid=\"definition-highlighter\">APAC</span></span></span>. Every improvement you make helps the team evaluate new ideas and deploy them into production faster.</p> <h2 id=\"What-you'll-do\" data-local-id=\"a18e1bfc56b5\" data-renderer-start-pos=\"850\">What you'll do</h2> <p data-renderer-start-pos=\"866\" data-local-id=\"4aa94f0bc986\">You'll work closely with researchers and traders to build the software that underpins our systematic trading platform, from research through to production.</p> <p data-renderer-start-pos=\"1023\" data-local-id=\"dadf2d95c583\">Your work will include:</p> <ul class=\"ak-ul\" data-local-id=\"e470951f-4820-482d-aff1-0141a0495d81\" data-indent-level=\"1\"> <li> <p data-renderer-start-pos=\"1050\" data-local-id=\"5f731a4365ae\">Developing and extending the simulation framework used to research and run systematic cash equities strategies across ETFs and stocks.</p> </li> <li> <p data-renderer-start-pos=\"1188\" data-local-id=\"e4d864e70050\">Building distributed systems that scale backtesting and model training across cloud and on-premise compute environments.</p> </li> <li> <p data-renderer-start-pos=\"1312\" data-local-id=\"934cf8181561\">Curating high-quality research datasets by combining live and historical market data into accurate, reproducible and scalable inputs for large-scale experimentation.</p> </li> <li> <p data-renderer-start-pos=\"1481\" data-local-id=\"c93bb3c2917f\">Working directly with researchers to understand new requirements and translate them into robust, production-ready software.</p> </li> <li> <p data-renderer-start-pos=\"1608\" data-local-id=\"62837fd793d7\">Improving the tools and workflows that allow researchers to experiment, validate ideas and deploy strategies efficiently.</p> </li> <li> <p data-renderer-start-pos=\"1733\" data-local-id=\"86ac21c290cc\">Applying modern AI tools where they add value across the research and software development lifecycle.</p> </li> </ul> <h2 id=\"Who-you-are\" data-local-id=\"dec0043f8ab2\" data-renderer-start-pos=\"1838\">Who you are</h2> <p data-renderer-start-pos=\"1851\" data-local-id=\"92e88b73d275\">You are a software engineer who enjoys solving complex technical problems and building systems that other engineers and researchers rely on every day.</p> <p data-renderer-start-pos=\"2003\" data-local-id=\"ad90331d99de\">You'll likely have:</p> <ul class=\"ak-ul\" data-local-id=\"788db5b8-0daf-4c1f-abd5-3e034a8b831a\" data-indent-level=\"1\"> <li> <p data-renderer-start-pos=\"2026\" data-local-id=\"521b7c8c6851\">Strong Python development skills.</p> </li> <li> <p data-renderer-start-pos=\"2063\" data-local-id=\"8a8cd73c6122\">Experience building simulation, backtesting or other large-scale computational frameworks. Experience in systematic trading, <span data-highlighted=\"true\" data-vc=\"highlighted-text\"><span class=\"_kqswh2mm\"><span class=\"_5pioz8co _189e1dm9 _1il9buyh _19lc184f _d0altlke\" data-testid=\"definition-highlighter\">HFT</span></span></span> or quantitative finance is a strong advantage.</p> </li> <li> <p data-renderer-start-pos=\"2242\" data-local-id=\"3622d5d7e6cb\">Experience designing and building large-scale, distributed or real-time systems.</p> </li> <li> <p data-renderer-start-pos=\"2326\" data-local-id=\"31c974402b86\">Experience using Python in research, data-intensive or analytical environments.</p> </li> <li> <p data-renderer-start-pos=\"2409\" data-local-id=\"bee9e85401b2\">Strong software engineering fundamentals and an interest in writing reliable, maintainable production code.</p> </li> </ul> <p data-renderer-start-pos=\"2520\" data-local-id=\"6ac8d5b29727\">The following would also be beneficial:</p> <ul class=\"ak-ul\" data-local-id=\"3ea64094-ddd4-4302-bfab-e488febe010d\" data-indent-level=\"1\"> <li> <p data-renderer-start-pos=\"2563\" data-local-id=\"d9f98a41ba90\">Experience with C++, particularly for performance-critical systems.</p> </li> <li> <p data-renderer-start-pos=\"2634\" data-local-id=\"8b35dce16f74\">Experience building data pipelines using technologies such as Spark, Polars, or Airflow.</p> </li> <li> <p data-renderer-start-pos=\"2726\" data-local-id=\"9f89af9d715f\">Familiarity with cloud infrastructure or distributed compute platforms.</p> </li> <li> <p data-renderer-start-pos=\"2801\" data-local-id=\"98d0180c44ba\">An interest in quantitative finance or systematic trading.</p> </li> </ul> <h2 id=\"Who-we-are\" data-local-id=\"3acdce942c6b\" data-renderer-start-pos=\"2863\"><strong style=\"font-size: 14px;\">What you'll get</strong></h2> <p data-renderer-start-pos=\"197\">You’ll join a culture of collaboration and excellence, where you’ll be surrounded by curious thinkers and creative problem solvers. Motivated by a passion for continuous improvement, you’ll thrive in a supportive, high-performing environment alongside talented colleagues, working collectively to tackle the toughest problems in the financial markets.</p> <p data-renderer-start-pos=\"550\">In addition, you’ll receive:</p> <ul> <li>A performance-based bonus structure unmatched anywhere in the industry. We combine our profits across desks, teams and offices into a global profit pool.</li> <li>The opportunity to work alongside best-in-class professionals from over 50 different countries.</li> <li>25 paid vacation days in your first year, increasing to 30 from your second year onwards.</li> <li>Training opportunities, discounts on health insurance, and fully paid first-class commuting expenses.</li> <li>Extensive office perks, including breakfast, lunch and dinner, world-class barista coffee, in-house physio and chair massages, organised sports and leisure activities, and Friday afternoon drinks.</li> <li>Training and continuous learning opportunities, including access to conferences and tech events.</li> <li>Competitive relocation packages and visa sponsorship where necessary for expats.</li> </ul> <p data-renderer-start-pos=\"3790\" data-local-id=\"abc507d50a22\"> </p> <p><strong>WHO WE ARE:</strong></p> <p>At Optiver, our mission is to constantly improve the market by injecting liquidity, providing accurate pricing, increasing transparency and acting as a stabilizing force no matter the market conditions. With a focus on continuous improvement, we participate in the safeguarding of healthy and efficient markets for everyone who participates. As one of the largest market making institutions, we are a trusted partner of 70+ exchanges across the globe.</p> <p> </p> <p><strong>HOW TO APPLY:</strong></p> <p><strong>Are you interested in furthering your career on one of the most dynamic and exciting trading floors in Europe?</strong></p> <p>Apply directly via the form below for the position of Core Software Engineer. If you are selected from your application to proceed to the next round for the position of Core Software Engineer, you will be required to take an online assessment. If you have any questions feel free to contact our Recruitment team via our <a class=\"c-link c-link--underline\" href=\"https://optiver.com/contact-eu-recruitment/\" target=\"_blank\" data-stringify-link=\"https://optiver.com/contact-eu-recruitment/\" data-sk=\"tooltip_parent\">recruitment inquiry form</a>.</p> <p>Please note:</p> <ul> <li>We cannot accept applications via email for data protection reasons.</li> <li>We do not require any assistance from third-parties including agencies in the recruitment of this role.</li> </ul> <p> </p> <p><strong>DIVERSITY STATEMENT:</strong></p> <p>Optiver is committed to <a href=\"https://optiver.com/diversity-statement/?_gl=1*bh82o8*_up*MQ..&gclid=EAIaIQobChMItNH9v-THiQMVyJZQBh1Kbw3YEAAYASABEgI0z_D_BwE\">diversity and inclusion</a>.</p> <p data-renderer-start-pos=\"3790\" data-local-id=\"abc507d50a22\"> </p> <h2 id=\"Diversity-statement\" data-local-id=\"a7875001389c\" data-renderer-start-pos=\"3834\">Diversity statement</h2> <p data-renderer-start-pos=\"3855\" data-local-id=\"70d0564c666f\">Optiver is committed to building a diverse and inclusive workplace where everyone can do their best work. We welcome applications from candidates of all backgrounds.</p> <p> </p> Find Jobs in Netherlands on Arbeitnow",
+  "skills": [
+   "Software"
+  ],
+  "employment_type": "",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 33.0,
+  "matched_skills": [
+   "react",
+   "distributed systems"
+  ],
+  "missing_skills": [
+   "python",
+   "trading systems",
+   "artificial intelligence",
+   "c++",
+   "data pipelines",
+   "spark",
+   "polars",
+   "airflow"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "85d58060892f",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "yes",
+    "evidence": "…and continuous learning opportunities, including access to conferences and tech events.</li> <li>Competitive relocation packages and visa sponsorship where necessary for expats.</li> </ul> <p data-renderer-start-pos=\"3790\" data-local-id=\"abc507d50a22\"> </p> <p><strong>WHO WE…"
+   },
+   "semantic": 0.463,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong match in distributed systems, Kafka, PostgreSQL, and React; proven ability to optimize high-throughput data pipelines and build scalable microservices.",
+    "gaps": "Missing core trading infrastructure skills (Python, Spark, Polars, Airflow) and experience with real-time market data ingestion and execution systems."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Amsterdam%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Amsterdam%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Amsterdam%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Senior%20engineer%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Senior%20engineer%22%29%20%22Amsterdam%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "AI Engineer",
+  "company": "Optiverus",
+  "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/ai-engineer-amsterdam-99195",
+  "country": "DE",
+  "location": "Amsterdam",
+  "remote": false,
+  "posted": "2026-12-01",
+  "posted_at": "2026-12-01T18:55:29+00:00",
+  "posted_raw": 1796151329,
+  "salary": "",
+  "snippet": "<p><strong>WHAT YOU’LL DO</strong></p> <p>We are seeking a highly skilled and experienced AI Engineer to join our dynamic team. In this hands-on role, you’ll design, build, and deploy sophisticated agents that orchestrate data, workflows, and decisions across the firm. You’ll own the full lifecycle—from rapid prototyping through production rollout—while always tying technical choices back to clear",
+  "description": "<p><strong>WHAT YOU’LL DO</strong></p> <p>We are seeking a highly skilled and experienced AI Engineer to join our dynamic team. In this hands-on role, you’ll design, build, and deploy sophisticated agents that orchestrate data, workflows, and decisions across the firm. You’ll own the full lifecycle—from rapid prototyping through production rollout—while always tying technical choices back to clear business outcomes. If you can translate strategy into code, measure impact in dollars (or hours saved), and thrive in a fast-moving environment, we want to meet you.</p> <p>Key Responsibilities:</p> <ul data-indent-level=\"1\"> <li> <p data-renderer-start-pos=\"660\">Design and develop robust AI agents using Python</p> </li> <li> <p data-renderer-start-pos=\"714\">Integrate AI solutions with existing enterprise systems</p> </li> <li> <p data-renderer-start-pos=\"775\">Understand the landscape of 3rd party models, their strengths and weaknesses</p> </li> <li> <p data-renderer-start-pos=\"857\">Collaborate with cross-functional teams to understand user needs and deliver effective agents</p> </li> <li> <p data-renderer-start-pos=\"956\">Maintain a platform for the evaluation of agents</p> </li> <li> <p data-renderer-start-pos=\"1010\"><span data-renderer-mark=\"true\" data-text-custom-color=\"#36b37e\">Produce high-quality, unit-tested code and uphold consistent style and documentation through code reviews and CI/CD practices</span></p> </li> <li> <p data-renderer-start-pos=\"1140\">Troubleshoot and debug AI systems to ensure optimal performance</p> </li> </ul> <p><strong>WHO YOU ARE</strong></p> <p> </p> <ul data-indent-level=\"1\"> <li> <p data-renderer-start-pos=\"1228\">Bachelorʼs degree in Computer Science, AI, or related field</p> </li> <li> <p data-renderer-start-pos=\"1292\">Minimum of <span data-renderer-mark=\"true\" data-text-custom-color=\"#36b37e\">6</span> years professional experience in developing python applications</p> </li> <li> <p data-renderer-start-pos=\"1374\"><span data-renderer-mark=\"true\" data-text-custom-color=\"#36b37e\">Deep familiarity with Python 3.x, including advanced features (asyncio, type hints, context managers)</span></p> </li> <li> <p data-renderer-start-pos=\"1480\"><span data-renderer-mark=\"true\" data-text-custom-color=\"#36b37e\">Solid understanding of software design patterns, object‐oriented design, and modular architecture</span></p> </li> <li> <p data-renderer-start-pos=\"1582\">Excellent knowledge of Python, common AI/ML libraries and integration with 3rd party services</p> </li> <li> <p data-renderer-start-pos=\"1681\">Some commercial or open source experience in developing AI agents with any of the well-known services</p> </li> <li> <p data-renderer-start-pos=\"1860\">Strong problem-solving skills and ability to work in a dynamic environment</p> </li> </ul> <p> </p> <p><strong>WHO WE ARE</strong></p> <p>At Optiver, our mission is to constantly improve the market by injecting liquidity, providing accurate pricing, increasing transparency and acting as a stabilizing force no matter the market conditions. With a focus on continuous improvement, we participate in the safeguarding of healthy and efficient markets for everyone who participates. As one of the largest market making institutions, we are a trusted partner of 70+ exchanges across the globe.</p> <p><strong>WHAT YOU’LL GET</strong></p> <p data-renderer-start-pos=\"197\">You’ll join a culture of collaboration and excellence, where you’ll be surrounded by curious thinkers and creative problem solvers. Motivated by a passion for continuous improvement, you’ll thrive in a supportive, high-performing environment alongside talented colleagues, working collectively to tackle the toughest problems in the financial markets.</p> <p data-renderer-start-pos=\"550\">In addition, you’ll receive:</p> <ul class=\"ak-ul\" data-indent-level=\"1\"> <li> <p data-renderer-start-pos=\"582\">A performance-based bonus structure, enabling all of our employees to benefit from our global profit pool</p> </li> <li> <p data-renderer-start-pos=\"582\">The opportunity to work alongside best-in-class professionals from over 50 different countries</p> </li> <li> <p data-renderer-start-pos=\"791\">25 paid vacation days in your first year, increasing to 30 from your second year onwards</p> </li> <li> <p data-renderer-start-pos=\"884\">Training opportunities, discounts on health insurance, and fully paid first-class commuting expenses</p> </li> <li> <p data-renderer-start-pos=\"989\">Extensive office perks, including breakfast, lunch and dinner, world-class barista coffee, in-house physio and chair massages, organized sports and leisure activities, and Friday afternoon drinks</p> </li> <li> <p data-renderer-start-pos=\"1189\">Training and continuous learning opportunities, including access to conferences and tech events</p> </li> <li> <p data-renderer-start-pos=\"1289\">Competitive relocation packages and visa sponsorship where necessary for expats</p> </li> </ul> <p> </p> <p> </p> <p><strong>HOW TO APPLY</strong></p> <p> </p> <p data-renderer-start-pos=\"7055\"><span class=\"fabric-background-color-mark\" data-renderer-mark=\"true\" data-background-custom-color=\"#fedec8\">Are you interested in furthering your career on one of the most dynamic and exciting trading floors in Europe?</span></p> <p data-renderer-start-pos=\"7055\">Apply directly via the form below. If you have any questions feel free to contact our Recruitment team via our <a href=\"https://optiver.com/contact-eu-recruitment/\">recruitment inquiry form.</a></p> <p data-renderer-start-pos=\"7326\">Please note:</p> <ul class=\"ak-ul\" data-indent-level=\"1\"> <li> <p data-renderer-start-pos=\"7342\">We do not require any assistance from third-parties including agencies in the recruitment of this role</p> </li> <li> <p data-renderer-start-pos=\"7448\">We cannot accept applications via email’</p> </li> </ul> <p><strong>DIVERSITY STATEMENT</strong></p> <p>Optiver is committed to <a href=\"https://optiver.com/diversity-statement/?_gl=1*bh82o8*_up*MQ..&gclid=EAIaIQobChMItNH9v-THiQMVyJZQBh1Kbw3YEAAYASABEgI0z_D_BwE\">diversity and inclusion</a>.</p> <p> </p> Find more English Speaking Jobs in Netherlands on Arbeitnow",
+  "skills": [
+   "Technology"
+  ],
+  "employment_type": "",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 28.9,
+  "matched_skills": [
+   "code review",
+   "ci/cd",
+   "design patterns",
+   "english"
+  ],
+  "missing_skills": [
+   "artificial intelligence",
+   "python",
+   "prototyping",
+   "ai agents",
+   "machine learning"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "e1abe4355854",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "yes",
+    "evidence": "…including access to conferences and tech events</p> </li> <li> <p data-renderer-start-pos=\"1289\">Competitive relocation packages and visa sponsorship where necessary for expats</p> </li> </ul> <p> </p> <p> </p> <p><strong>HOW TO APPLY</strong></p> <p> </p> <p…"
+   },
+   "semantic": 0.277,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong experience with Python, AI/ML libraries, and AI agent development, plus proven ability to integrate AI solutions with enterprise systems.",
+    "gaps": "Limited hands-on experience with AI agents, machine learning, and prototyping compared to the role's requirements."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Amsterdam%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Amsterdam%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Amsterdam%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Senior%20engineer%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Senior%20engineer%22%29%20%22Amsterdam%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Quantitative Developer - Pricing Data",
+  "company": "Optiverus",
+  "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/quantitative-developer-pricing-data-amsterdam-406073",
+  "country": "DE",
+  "location": "Amsterdam",
+  "remote": false,
+  "posted": "2026-12-01",
+  "posted_at": "2026-12-01T18:55:29+00:00",
+  "posted_raw": 1796151329,
+  "salary": "",
+  "snippet": "<p> </p> <p data-local-id=\"337108f74de0\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\" data-pm-slice=\"1 1 [\"expand\",{\"title\":\"Pricing JD\",\"__expanded\":true,\"localId\":\"19c81698-a538-40af-b694-de0906ff2b8a\"}]\">Optiver is looking for a Quantitative Developer to join our Pricing Data Group (PDG) in Amsterdam. Pricing Data Group builds an",
+  "description": "<p> </p> <p data-local-id=\"337108f74de0\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\" data-pm-slice=\"1 1 [\"expand\",{\"title\":\"Pricing JD\",\"__expanded\":true,\"localId\":\"19c81698-a538-40af-b694-de0906ff2b8a\"}]\">Optiver is looking for a Quantitative Developer to join our Pricing Data Group (PDG) in Amsterdam. Pricing Data Group builds and runs the systems that produce the pricing data the trading floor and systematic research desks across the firm depend on, both live and over many years of history. PDG sits at the intersection of pricing automation, quantitative research and data platform engineering. Rather than building infrastructure for others to consume, we build the pricing data products that researchers and traders use directly to develop and deploy new trading strategies. Researchers across the firm build real alpha-generating work on top of what we ship, extending Optiver's trading reach beyond the high-frequency market making the firm is built on, into systematic and longer-horizon strategies.</p> <p data-local-id=\"337108f74de0\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\" data-pm-slice=\"1 1 [\"expand\",{\"title\":\"Pricing JD\",\"__expanded\":true,\"localId\":\"19c81698-a538-40af-b694-de0906ff2b8a\"}]\"> </p> <div class=\"fabric-editor-breakout-mark\" data-mode=\"wide\" data-width=\"1800\" data-prosemirror-content-type=\"mark\" data-prosemirror-mark-name=\"breakout\" data-pm-slice=\"2 4 []\"> <div data-node-type=\"expand\" data-title=\"Pricing JD\" data-expanded=\"true\" data-local-id=\"19c81698-a538-40af-b694-de0906ff2b8a\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"expand\" data-prosemirror-node-block=\"true\"> <p data-local-id=\"53b77dea9039\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\"> </p> <p data-local-id=\"53b77dea9039\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\"><strong data-prosemirror-content-type=\"mark\" data-prosemirror-mark-name=\"strong\">What you'll do:</strong></p> <ul> <li>You'll see the engineering decisions you make - about data shape, replay performance, external coverage - land directly in what kinds of research the firm attempts next;</li> <li data-local-id=\"53b77dea9039\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\">You'll work closely with traders, researchers and platform teams to build and run the pricing data systems the firm trades and prices off - both live and across many years of history;</li> <li data-local-id=\"53b77dea9039\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\">PDG owns the production pipelines that compute and serve our core pricing data. This includes:</li> </ul> <ul class=\"ak-ul\" data-local-id=\"6093a9d09630\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"bulletList\" data-prosemirror-node-block=\"true\"> <li> <ul class=\"ak-ul\" data-local-id=\"6093a9d09630\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"bulletList\" data-prosemirror-node-block=\"true\"> <li data-local-id=\"10255265c399\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"listItem\" data-prosemirror-node-block=\"true\">Build and optimize live pricing systems that run continuously throughout the trading day </li> <li data-local-id=\"10255265c399\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"listItem\" data-prosemirror-node-block=\"true\">Develop replay frameworks that reproduce production pricing calculations over years of historical market data </li> <li data-local-id=\"10255265c399\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"listItem\" data-prosemirror-node-block=\"true\">Integrate new external datasets into Optiver's pricing ecosystem to expand research capabilities </li> </ul> </li> <li> <p data-local-id=\"38378f25d2ec\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\" data-pm-slice=\"1 1 [\"expand\",{\"title\":\"Pricing JD\",\"__expanded\":true,\"localId\":\"19c81698-a538-40af-b694-de0906ff2b8a\"},\"bulletList\",{\"localId\":\"6093a9d09630\"},\"listItem\",{\"localId\":\"4ba35ce47b32\"}]\">You'll join a small, multidisciplinary group that ships across the C++/Python boundary daily, with a direct line to the trading and research consumers of your work;</p> </li> </ul> <p> </p> <div class=\"fabric-editor-breakout-mark\" data-mode=\"wide\" data-width=\"1800\" data-prosemirror-content-type=\"mark\" data-prosemirror-mark-name=\"breakout\" data-pm-slice=\"2 4 []\"> <div data-node-type=\"expand\" data-title=\"Pricing JD\" data-expanded=\"true\" data-local-id=\"19c81698-a538-40af-b694-de0906ff2b8a\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"expand\" data-prosemirror-node-block=\"true\"> <p data-local-id=\"960cb1ab641d\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\"> </p> <p data-local-id=\"960cb1ab641d\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\"><strong data-prosemirror-content-type=\"mark\" data-prosemirror-mark-name=\"strong\">Who you are:</strong></p> <ul> <li data-local-id=\"f3de814f39ac\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\">Strong engineering instincts and a solid grounding in computer-science fundamentals;</li> <li data-local-id=\"f3de814f39ac\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\">Productive in either C++ or Python, comfortable working in the other, and able to move fluidly between systems-level code and orchestration / ETL code;</li> <li data-local-id=\"f3de814f39ac\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\">Comfortable designing distributed data systems and understanding trade-offs around throughput, schema evolution and historical replay;</li> <li data-local-id=\"f3de814f39ac\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\">Experience with data platforms (e.g. Delta Lake), cloud infrastructure or large-scale data engineering is a plus;</li> <li data-local-id=\"f3de814f39ac\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\">Pragmatic about delivery: able to spot the \"good enough\" path through a complex domain while keeping a clear-eyed view of where the right long-term investment is;</li> <li data-local-id=\"f3de814f39ac\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\">Operational mindset - you reach for monitoring, validation, and data-quality checks instinctively rather than treating them as someone else's problem;</li> <li data-local-id=\"f3de814f39ac\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\">A collaborator who can work with traders, researchers, and other engineering teams to turn ambiguous requirements into production systems;</li> <li data-local-id=\"f3de814f39ac\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\">Interest in systematic trading, derivatives pricing, or quantitative finance more broadly is a strong plus - but not a hard requirement; we will teach you what you need to know.</li> </ul> <p> </p> <div class=\"fabric-editor-breakout-mark\" data-mode=\"wide\" data-width=\"1800\" data-prosemirror-content-type=\"mark\" data-prosemirror-mark-name=\"breakout\" data-pm-slice=\"2 1 []\"> <div data-node-type=\"expand\" data-title=\"Pricing JD\" data-expanded=\"true\" data-local-id=\"19c81698-a538-40af-b694-de0906ff2b8a\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"expand\" data-prosemirror-node-block=\"true\"> <p data-local-id=\"e2433ecb9018\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\"> </p> <p data-local-id=\"e2433ecb9018\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\"><strong data-prosemirror-content-type=\"mark\" data-prosemirror-mark-name=\"strong\">Who we are:</strong></p> <p data-local-id=\"78c884bd52e7\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\">At Optiver, our mission is to constantly improve the market by injecting liquidity, providing accurate pricing, increasing transparency and acting as a stabilizing force no matter the market conditions. With a focus on continuous improvement, we participate in safeguarding healthy and efficient markets for everyone who participates. As one of the largest market making institutions, we are a trusted partner of 70+ exchanges across the globe.</p> <p data-local-id=\"691e7fcec24e\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\"> </p> <p data-local-id=\"691e7fcec24e\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\"><strong data-prosemirror-content-type=\"mark\" data-prosemirror-mark-name=\"strong\">What you'll get:</strong></p> <p data-local-id=\"bd1db3574a56\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\">You'll join a culture of collaboration and excellence, where you'll be surrounded by curious thinkers and creative problem solvers. Motivated by a passion for continuous improvement, you'll thrive in a supportive, high-performing environment alongside talented colleagues, working collectively to tackle the toughest problems in the financial markets.</p> <p data-local-id=\"c5a8bf37f093\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\"> </p> <p data-renderer-start-pos=\"553\">In addition, you’ll receive:</p> <ul class=\"ak-ul\" data-indent-level=\"1\"> <li> <p data-renderer-start-pos=\"585\">A performance-based bonus structure unmatched anywhere in the industry. We combine our profits across desks, teams and offices into a global profit pool.</p> </li> <li> <p data-renderer-start-pos=\"742\">The opportunity to work alongside best-in-class professionals from over 40 different countries.</p> </li> <li> <p data-renderer-start-pos=\"841\">25 paid vacation days and fully paid first-class commuting expenses.</p> </li> <li> <p data-renderer-start-pos=\"913\">Training opportunities and discounts on health insurance.</p> </li> <li> <p data-renderer-start-pos=\"974\">Extensive office perks, including breakfast and lunch, world-class barista coffee, sports and leisure activities, Friday afternoon drinks, and weekly in-house chair massages.</p> </li> <li> <p data-renderer-start-pos=\"1152\">Competitive relocation packages and visa sponsorship where necessary for expats.</p> </li> </ul> <p data-local-id=\"c5a8bf37f093\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\"> </p> <p data-local-id=\"647ef338c8dc\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\"> </p> <p data-local-id=\"647ef338c8dc\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\"><strong data-prosemirror-content-type=\"mark\" data-prosemirror-mark-name=\"strong\">How to apply:</strong> </p> <p data-local-id=\"647ef338c8dc\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\"> </p> <p><strong>Are you interested in furthering your career on one of the most dynamic and exciting trading floors in Europe?</strong></p> <p>Apply directly via the form below for the position of Quantitative Developer. If you are selected from your application to proceed to the next round for the position of Core Software Engineer, you will be required to take an online assessment. If you have any questions feel free to contact our Recruitment team via our <a class=\"group inline-flex w-fit cursor-pointer items-center justify-center text-label-s font-medium outline-none focus-visible:default-focus-visible-outline hover:underline focus-visible:underline focus-visible:outline-2 focus-visible:outline-offset-6 focus-visible:outline-primary data-disabled:text-primary-disabled data-disabled:hover:no-underline min-h-0 overflow-visible rounded-sm p-0 text-content-mid underline transition-colors duration-300 hover:text-content-high\" href=\"https://www.optiver.com/contact-eu-recruitment/\" target=\"_blank\">recruitment inquiry form.</a></p> <p data-local-id=\"647ef338c8dc\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\">Please note:</p> <ul> <li>We cannot accept applications via email for data protection reasons.</li> <li>We do not require any assistance from third-parties including agencies in the recruitment of this role.</li> </ul> <p data-local-id=\"647ef338c8dc\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\"> </p> <p data-local-id=\"953c74dffee7\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\"> </p> <p data-local-id=\"953c74dffee7\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\"><strong data-prosemirror-content-type=\"mark\" data-prosemirror-mark-name=\"strong\">Diversity Statement:</strong></p> <p data-local-id=\"953c74dffee7\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\">Optiver is committed to <a href=\"https://optiver.com/diversity-statement/?_gl=1*bh82o8*_up*MQ..&gclid=EAIaIQobChMItNH9v-THiQMVyJZQBh1Kbw3YEAAYASABEgI0z_D_BwE\">diversity and inclusion</a>.</p> </div> </div> </div> </div> <p> </p> </div> </div> <p data-local-id=\"337108f74de0\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\" data-pm-slice=\"1 1 [\"expand\",{\"title\":\"Pricing JD\",\"__expanded\":true,\"localId\":\"19c81698-a538-40af-b694-de0906ff2b8a\"}]\"> </p> <p data-local-id=\"337108f74de0\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\" data-pm-slice=\"1 1 [\"expand\",{\"title\":\"Pricing JD\",\"__expanded\":true,\"localId\":\"19c81698-a538-40af-b694-de0906ff2b8a\"}]\"> </p> <p> </p> Find Jobs in Netherlands on Arbeitnow",
+  "skills": [
+   "Software"
+  ],
+  "employment_type": "",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 15.0,
+  "matched_skills": [],
+  "missing_skills": [
+   "node.js",
+   "c++",
+   "python",
+   "platform engineering",
+   "etl",
+   "monitoring"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "0efe79898d93",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "yes",
+    "evidence": "…afternoon drinks, and weekly in-house chair massages.</p> </li> <li> <p data-renderer-start-pos=\"1152\">Competitive relocation packages and visa sponsorship where necessary for expats.</p> </li> </ul> <p data-local-id=\"c5a8bf37f093\" data-prosemirror-content-type=\"node\"…"
+   },
+   "semantic": 0.379,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong background in high-throughput data processing with Kafka, TimescaleDB, and PostgreSQL, directly applicable to building robust pricing data pipelines.",
+    "gaps": "Limited experience in Python and platform engineering; candidate lacks direct exposure to Optiver's specific data replay and external coverage requirements."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Amsterdam%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Amsterdam%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Amsterdam%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Optiverus%22%20%28%22Senior%20engineer%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Optiverus%22%20%28%22Senior%20engineer%22%29%20%22Amsterdam%22"
+     }
+    }
+   }
+  }
+ }
+]
