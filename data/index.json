@@ -1,6 +1,72 @@
 {
- "updated": "2026-11-30T16:56:39Z",
+ "updated": "2026-12-01T08:33:35Z",
  "items": [
+  {
+   "id": "naukri-20261201-083335-naukri-openings-2026-12-01-run-3",
+   "kind": "naukri",
+   "title": "Naukri openings 2026-12-01 run 3",
+   "when": "2026-12-01T08:33:35Z",
+   "file": "data/naukri/naukri-20261201-083335-naukri-openings-2026-12-01-run-3.html",
+   "bytes": 90806,
+   "meta": {
+    "jobs_file": "data/naukri/naukri-20261201-083335-naukri-openings-2026-12-01-run-3.jobs.json"
+   }
+  },
+  {
+   "id": "accuracy-20261201-083335-accuracy-learning",
+   "kind": "accuracy",
+   "title": "Accuracy & learning",
+   "when": "2026-12-01T08:33:35Z",
+   "file": "data/accuracy/accuracy-20261201-083335-accuracy-learning.html",
+   "bytes": 23428,
+   "meta": {}
+  },
+  {
+   "id": "naukri-20261201-083334-naukri-openings-2026-12-01-run-1-last-24",
+   "kind": "naukri",
+   "title": "Naukri openings 2026-12-01 run 1 - Last 24h",
+   "when": "2026-12-01T08:33:34Z",
+   "file": "data/naukri/naukri-20261201-083334-naukri-openings-2026-12-01-run-1-last-24.html",
+   "bytes": 124159,
+   "meta": {
+    "jobs_file": "data/naukri/naukri-20261201-083334-naukri-openings-2026-12-01-run-1-last-24.jobs.json"
+   }
+  },
+  {
+   "id": "naukri-20261201-083334-naukri-openings-2026-12-01-run-2-early",
+   "kind": "naukri",
+   "title": "Naukri openings 2026-12-01 run 2 - Early",
+   "when": "2026-12-01T08:33:34Z",
+   "file": "data/naukri/naukri-20261201-083334-naukri-openings-2026-12-01-run-2-early.html",
+   "bytes": 33060,
+   "meta": {
+    "jobs_file": "data/naukri/naukri-20261201-083334-naukri-openings-2026-12-01-run-2-early.jobs.json"
+   }
+  },
+  {
+   "id": "naukri-20261201-083306-naukri-openings-2026-12-01-run-1-last-24",
+   "kind": "naukri",
+   "title": "Job Openings 2026-12-01 r1 - Last 24h",
+   "when": "2026-12-01T08:33:06Z",
+   "file": "data/naukri/naukri-20261201-083306-naukri-openings-2026-12-01-run-1-last-24.html",
+   "bytes": 124159,
+   "meta": {
+    "jobs_file": "data/naukri/naukri-20261201-083306-naukri-openings-2026-12-01-run-1-last-24.jobs.json",
+    "jobs": "86"
+   }
+  },
+  {
+   "id": "naukri-20261201-083306-naukri-openings-2026-12-01-run-2-early",
+   "kind": "naukri",
+   "title": "Job Openings 2026-12-01 r2 - Early",
+   "when": "2026-12-01T08:33:06Z",
+   "file": "data/naukri/naukri-20261201-083306-naukri-openings-2026-12-01-run-2-early.html",
+   "bytes": 33060,
+   "meta": {
+    "jobs_file": "data/naukri/naukri-20261201-083306-naukri-openings-2026-12-01-run-2-early.jobs.json",
+    "jobs": "86"
+   }
+  },
   {
    "id": "careers-20261130-165639-engineer-senior-software-developer-sse-s",
    "kind": "careers",
@@ -157,15 +223,6 @@
     "list_sha": "ec840ae28566",
     "list_count": "9110"
    }
-  },
-  {
-   "id": "accuracy-20261129-093411-accuracy-learning",
-   "kind": "accuracy",
-   "title": "Accuracy & learning",
-   "when": "2026-11-29T09:34:11Z",
-   "file": "data/accuracy/accuracy-20261129-093411-accuracy-learning.html",
-   "bytes": 23481,
-   "meta": {}
   },
   {
    "id": "naukri-20261129-093410-naukri-openings-2026-11-29-run-4",
@@ -1813,17 +1870,6 @@
    }
   },
   {
-   "id": "naukri-20261117-080551-naukri-openings-2026-11-17-run-3",
-   "kind": "naukri",
-   "title": "Naukri openings 2026-11-17 run 3",
-   "when": "2026-11-17T08:05:51Z",
-   "file": "data/naukri/naukri-20261117-080551-naukri-openings-2026-11-17-run-3.html",
-   "bytes": 92040,
-   "meta": {
-    "jobs_file": "data/naukri/naukri-20261117-080551-naukri-openings-2026-11-17-run-3.jobs.json"
-   }
-  },
-  {
    "id": "careers-20261116-141336-engineer-senior-software-developer-sse-s",
    "kind": "careers",
    "title": "engineer, senior software developer, SSE, SDE II, SDE 2, senior software engineer, software engineer II, software engineer 2, software engineer, software developer, backend engineer, backend developer, full stack engineer, full stack developer, frontend engineer, frontend developer, java developer, SWE, SDE, senior backend engineer, .NET developer, C# developer, spring boot developer, API developer",
@@ -1866,39 +1912,6 @@
    }
   },
   {
-   "id": "naukri-20261116-113308-naukri-openings-2026-11-16-run-3",
-   "kind": "naukri",
-   "title": "Naukri openings 2026-11-16 run 3",
-   "when": "2026-11-16T11:33:08Z",
-   "file": "data/naukri/naukri-20261116-113308-naukri-openings-2026-11-16-run-3.html",
-   "bytes": 101550,
-   "meta": {
-    "jobs_file": "data/naukri/naukri-20261116-113308-naukri-openings-2026-11-16-run-3.jobs.json"
-   }
-  },
-  {
-   "id": "naukri-20261116-113307-naukri-openings-2026-11-16-run-2-early",
-   "kind": "naukri",
-   "title": "Naukri openings 2026-11-16 run 2 - Early",
-   "when": "2026-11-16T11:33:07Z",
-   "file": "data/naukri/naukri-20261116-113307-naukri-openings-2026-11-16-run-2-early.html",
-   "bytes": 71185,
-   "meta": {
-    "jobs_file": "data/naukri/naukri-20261116-113307-naukri-openings-2026-11-16-run-2-early.jobs.json"
-   }
-  },
-  {
-   "id": "naukri-20261116-113305-naukri-openings-2026-11-16-run-1-last-24",
-   "kind": "naukri",
-   "title": "Naukri openings 2026-11-16 run 1 - Last 24h",
-   "when": "2026-11-16T11:33:05Z",
-   "file": "data/naukri/naukri-20261116-113305-naukri-openings-2026-11-16-run-1-last-24.html",
-   "bytes": 70120,
-   "meta": {
-    "jobs_file": "data/naukri/naukri-20261116-113305-naukri-openings-2026-11-16-run-1-last-24.jobs.json"
-   }
-  },
-  {
    "id": "careers-20261116-092203-engineer-senior-software-developer-sse-s",
    "kind": "careers",
    "title": "engineer, senior software developer, SSE, SDE II, SDE 2, senior software engineer, software engineer II, software engineer 2, software engineer, software developer, backend engineer, backend developer, full stack engineer, full stack developer, frontend engineer, frontend developer, java developer, SWE, SDE, senior backend engineer, .NET developer, C# developer, spring boot developer, API developer",
@@ -1916,18 +1929,6 @@
     "min_salary": "12 LPA",
     "list_sha": "ec840ae28566",
     "list_count": "9110"
-   }
-  },
-  {
-   "id": "naukri-20261116-091446-naukri-openings-2026-11-16-run-1-last-24",
-   "kind": "naukri",
-   "title": "Job Openings 2026-11-16 r1 - Last 24h",
-   "when": "2026-11-16T09:14:46Z",
-   "file": "data/naukri/naukri-20261116-091446-naukri-openings-2026-11-16-run-1-last-24.html",
-   "bytes": 70070,
-   "meta": {
-    "jobs_file": "data/naukri/naukri-20261116-091446-naukri-openings-2026-11-16-run-1-last-24.jobs.json",
-    "jobs": "100"
    }
   },
   {
