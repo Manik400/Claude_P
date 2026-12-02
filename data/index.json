@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-02T00:05:00Z",
+ "updated": "2026-12-02T07:17:11Z",
  "items": [
+  {
+   "id": "applications-20261202-071711-applications-sent",
+   "kind": "applications",
+   "title": "Applications sent",
+   "when": "2026-12-02T07:17:11Z",
+   "file": "data/applications/applications-20261202-071711-applications-sent.html",
+   "bytes": 27562891,
+   "meta": {}
+  },
+  {
+   "id": "naukri-20261202-071709-naukri-openings-2026-12-02-run-1-last-24",
+   "kind": "naukri",
+   "title": "Naukri openings 2026-12-02 run 1 - Last 24h",
+   "when": "2026-12-02T07:17:09Z",
+   "file": "data/naukri/naukri-20261202-071709-naukri-openings-2026-12-02-run-1-last-24.html",
+   "bytes": 127969,
+   "meta": {
+    "jobs_file": "data/naukri/naukri-20261202-071709-naukri-openings-2026-12-02-run-1-last-24.jobs.json"
+   }
+  },
   {
    "id": "careers-20261202-000500-engineer-senior-software-developer-sse-s",
    "kind": "careers",
@@ -429,15 +449,6 @@
     "jobs_file": "data/naukri/naukri-20261128-200404-naukri-openings-2026-11-29-run-1-early.jobs.json",
     "jobs": "3"
    }
-  },
-  {
-   "id": "applications-20261128-180302-applications-sent",
-   "kind": "applications",
-   "title": "Applications sent",
-   "when": "2026-11-28T18:03:02Z",
-   "file": "data/applications/applications-20261128-180302-applications-sent.html",
-   "bytes": 26284066,
-   "meta": {}
   },
   {
    "id": "naukri-20261128-180300-naukri-openings-2026-11-28-run-1-last-24",
@@ -1856,17 +1867,6 @@
    "bytes": 136284,
    "meta": {
     "jobs_file": "data/naukri/naukri-20261118-073358-naukri-openings-2026-11-18-run-1-last-24.jobs.json"
-   }
-  },
-  {
-   "id": "naukri-20261118-073358-naukri-openings-2026-11-18-run-2-early",
-   "kind": "naukri",
-   "title": "Naukri openings 2026-11-18 run 2 - Early",
-   "when": "2026-11-18T07:33:58Z",
-   "file": "data/naukri/naukri-20261118-073358-naukri-openings-2026-11-18-run-2-early.html",
-   "bytes": 39590,
-   "meta": {
-    "jobs_file": "data/naukri/naukri-20261118-073358-naukri-openings-2026-11-18-run-2-early.jobs.json"
    }
   },
   {
