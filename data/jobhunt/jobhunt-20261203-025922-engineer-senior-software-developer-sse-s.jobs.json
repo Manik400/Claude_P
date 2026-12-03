@@ -1,0 +1,822 @@
+[
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Platform Engineer",
+  "company": "Refractal",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/refractal/platform-engineer-london-413400",
+  "country": "DE",
+  "location": "London",
+  "remote": false,
+  "posted": "2026-12-03",
+  "posted_at": "2026-12-03T00:40:25+00:00",
+  "posted_raw": 1796258425,
+  "salary": "al Talent applications. Compensation: £60K – £115K • Offers Equity • £60K – £115K • Offers Equity Find mor",
+  "snippet": "About Refractal Refractal is an AI security company building the infrastructure organisations need to defend against autonomous AI threats. 2026 has shown that generally capable intelligence is here. The challenge now is modernising security to stop AI-enabled threats, whether they come from internal agents going rogue or from attackers using AI to become more dangerous. Refractal was founded on c",
+  "description": "About Refractal Refractal is an AI security company building the infrastructure organisations need to defend against autonomous AI threats. 2026 has shown that generally capable intelligence is here. The challenge now is modernising security to stop AI-enabled threats, whether they come from internal agents going rogue or from attackers using AI to become more dangerous. Refractal was founded on cybersecurity and AI expertise from MIT, Microsoft, NASA and the U.S. Navy. Our product lets organisations detect AI-enabled threats at low cost without sacrificing detection quality. We take a practical approach to AI risk, combining proven cybersecurity methods with frontier AI security research. Today, we work with governments and organisations that can't afford to get security wrong. We're backed by leading deep-tech and cybersecurity investors and are growing the team to deliver on this mission. The role Own the core product platform from its external interfaces through the service and data layers. You will build the APIs and SDKs that connect Refractal to customer systems, along with the services, identity controls, and event contracts behind them. Work directly with the founders and early customers to turn operational security needs into simple, reliable platform interfaces and operator tools. What you'll work on Own stable, versioned platform APIs and SDKs, including client interfaces, compatibility rules, documentation, and examples. Build FastAPI services for enforcement decisions, evidence, policies, and red-team results. Design authentication, sessions, API keys, authorisation, and rigorous multi-tenant isolation. Build data and event interfaces, real-time streams, and a tamper-evident audit ledger. Create customer onboarding, policy integration, and operator dashboard workflows. Own testing and deployment across API compatibility, browser smoke tests, Cloud Run, and Cloud SQL. What we're looking for A product-minded platform engineer who makes complex systems clear and predictable and takes ownership from the data model to the customer integration. Strong backend experience with HTTP APIs; Python and FastAPI experience is preferred. Experience with observability, tracing, relational databases, and database migrations. Sound judgement around API design, versioning, SDKs, and compatibility. A strong understanding of authentication, authorisation, API keys, and multi-tenant access control. Good JavaScript and React skills for building operator-facing product surfaces. The ability to work independently and own technically uncertain customer problems. Our values Radical transparency. We believe the best work happens when everyone feels able to give and receive honest, constructive feedback. Public service. We see AI security as a form of public service. Getting the AI transition right means putting the right infrastructure in place to manage the threats that come with it, and our work helps protect the institutions and services society depends on. Fail fast. We test ideas early, seek feedback and learn quickly. We experiment rapidly and change course when something isn't working, without compromising on security. Pragmatism, not dogmatism. We choose approaches based on how well they solve the problem. That means combining established cybersecurity methods with frontier AI research, questioning our assumptions, and changing our minds when the evidence changes. What we offer Competitive salary, meaningful equity, and a performance-linked bonus. Direct influence over the product, architecture, engineering standards, and company direction. Real, high-consequence AI deployments rather than purely synthetic environments. London-based, in-person work, with UK Skilled Worker visa sponsorship and support for Global Talent applications. Compensation: £60K – £115K • Offers Equity • £60K – £115K • Offers Equity Find more English Speaking Jobs in United Kingdom on Arbeitnow",
+  "skills": [
+   "Engineering"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 55.8,
+  "matched_skills": [
+   "sql",
+   "observability",
+   "api design",
+   "javascript",
+   "react",
+   "english"
+  ],
+  "missing_skills": [
+   "artificial intelligence",
+   "cybersecurity",
+   "fastapi",
+   "cloud run",
+   "python"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "5af70bf3a66e",
+  "extra": {
+   "salary_stated": true,
+   "salary_inr": 12420000,
+   "salary_lpa": 124.2,
+   "salary_text": "al Talent applications. Compensation: £60K – £115K • Offers Equity • £60K – £115K • Offers Equity Find mor",
+   "reloc": {
+    "label": "visa",
+    "relocation": "unknown",
+    "visa": "yes",
+    "evidence": "…London-based, in-person work, with UK Skilled Worker visa sponsorship and support for Global Talent applications.…"
+   },
+   "semantic": 0.301,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Manik has 2 years of production experience with strong API design, observability, and database optimization skills, aligning well with the core platform engineering requirements.",
+    "gaps": "Lacks specific experience with FastAPI, Python, and Cloud Run, which are preferred for this AI security platform role."
+   },
+   "is_mnc": false,
+   "lpa": 124.2,
+   "lpa_kind": "stated",
+   "lpa_source": "the posting",
+   "pay_bonus": 8.0,
+   "contacts": {
+    "domain": "refractal.com",
+    "site": "",
+    "emails": [
+     "pattern: {f}{last}@refractal.com"
+    ],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Senior%20engineer%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Senior%20engineer%22%29%20%22London%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Systems Engineer",
+  "company": "Refractal",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/refractal/systems-engineer-london-465774",
+  "country": "DE",
+  "location": "London",
+  "remote": false,
+  "posted": "2026-12-03",
+  "posted_at": "2026-12-03T00:40:25+00:00",
+  "posted_raw": 1796258425,
+  "salary": "al Talent applications. Compensation: £60K – £115K • Offers Equity • £60K – £115K • Offers Equity Find mor",
+  "snippet": "About Refractal Refractal is an AI security company building the infrastructure organisations need to defend against autonomous AI threats. 2026 has shown that generally capable intelligence is here. The challenge now is modernising security to stop AI-enabled threats, whether they come from internal agents going rogue or from attackers using AI to become more dangerous. Refractal was founded on c",
+  "description": "About Refractal Refractal is an AI security company building the infrastructure organisations need to defend against autonomous AI threats. 2026 has shown that generally capable intelligence is here. The challenge now is modernising security to stop AI-enabled threats, whether they come from internal agents going rogue or from attackers using AI to become more dangerous. Refractal was founded on cybersecurity and AI expertise from MIT, Microsoft, NASA and the U.S. Navy. Our product lets organisations detect AI-enabled threats at low cost without sacrificing detection quality. We take a practical approach to AI risk, combining proven cybersecurity methods with frontier AI security research. Today, we work with governments and organisations that can't afford to get security wrong. We're backed by leading deep-tech and cybersecurity investors and are growing the team to deliver on this mission. The role Own the services and infrastructure that keep Refractal secure and reliable in production. You will work across the enforcement runtime, data integrity, tenant isolation, agent tracing, model services, and cloud infrastructure. Build systems that connect activity across agents, services, and tools, evaluate risk, apply decisions, and preserve the evidence behind them. What you'll work on Build and operate a low-latency runtime enforcement pipeline with predictable failure behaviour. Own observability and tracing across agent actions, tool calls, model calls, and enforcement decisions. Build tamper-evident evidence storage and enforce multi-tenant isolation throughout every data path. Create reliable event and streaming services with safe handling for load, retries, backpressure, and disconnections. Build infrastructure for red-team jobs, evaluation workloads, and model-serving services. Own cloud infrastructure, continuous delivery, secrets, artefact verification, and production trust boundaries. What we're looking for A systems engineer who reasons carefully about latency, failure, isolation, integrity, and cost, and uses measurements rather than assumptions. Strong experience with backend, distributed, or infrastructure systems; Python experience is preferred. Production observability and distributed tracing experience, ideally with OpenTelemetry or similar tooling. Experience building responsive services under load with correct timeout, retry, and backpressure behaviour. Experience with Postgres, Row-Level Security, migrations, and multi-tenant access-control testing. Hands-on experience with containers, cloud infrastructure, continuous delivery, and operational security. The ability to work independently and own technically ambiguous production problems. Our values Radical transparency. We believe the best work happens when everyone feels able to give and receive honest, constructive feedback. Public service. We see AI security as a form of public service. Getting the AI transition right means putting the right infrastructure in place to manage the threats that come with it, and our work helps protect the institutions and services society depends on. Fail fast. We test ideas early, seek feedback and learn quickly. We experiment rapidly and change course when something isn't working, without compromising on security. Pragmatism, not dogmatism. We choose approaches based on how well they solve the problem. That means combining established cybersecurity methods with frontier AI research, questioning our assumptions, and changing our minds when the evidence changes. What we offer Competitive salary, meaningful equity, and a performance-linked bonus. Direct influence over the product, architecture, engineering standards, and company direction. A clear path to technical leadership as the engineering team grows. London-based, in-person work, with UK Skilled Worker visa sponsorship and support for Global Talent applications. Compensation: £60K – £115K • Offers Equity • £60K – £115K • Offers Equity Find more English Speaking Jobs in United Kingdom on Arbeitnow",
+  "skills": [
+   "Engineering"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 51.8,
+  "matched_skills": [
+   "observability",
+   "ci/cd",
+   "postgresql",
+   "english"
+  ],
+  "missing_skills": [
+   "artificial intelligence",
+   "cybersecurity",
+   "python",
+   "opentelemetry",
+   "team leadership"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "6e187abc8f22",
+  "extra": {
+   "salary_stated": true,
+   "salary_inr": 12420000,
+   "salary_lpa": 124.2,
+   "salary_text": "al Talent applications. Compensation: £60K – £115K • Offers Equity • £60K – £115K • Offers Equity Find mor",
+   "reloc": {
+    "label": "visa",
+    "relocation": "unknown",
+    "visa": "yes",
+    "evidence": "…London-based, in-person work, with UK Skilled Worker visa sponsorship and support for Global Talent applications.…"
+   },
+   "semantic": 0.215,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong backend experience with Kafka, PostgreSQL, and AWS aligns with the systems engineering focus on observability, tracing, and cloud infrastructure.",
+    "gaps": "Lacks direct AI security and Python experience required for the AI threat detection and runtime enforcement tasks."
+   },
+   "is_mnc": false,
+   "lpa": 124.2,
+   "lpa_kind": "stated",
+   "lpa_source": "the posting",
+   "pay_bonus": 8.0,
+   "contacts": {
+    "domain": "refractal.com",
+    "site": "",
+    "emails": [
+     "pattern: {f}{last}@refractal.com"
+    ],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Senior%20engineer%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Senior%20engineer%22%29%20%22London%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Software Engineer",
+  "company": "Refractal",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/refractal/software-engineer-london-36870",
+  "country": "DE",
+  "location": "London",
+  "remote": false,
+  "posted": "2026-12-03",
+  "posted_at": "2026-12-03T00:40:25+00:00",
+  "posted_raw": 1796258425,
+  "salary": "n the evidence changes. Compensation and benefits Salary: £60,000–£115,000 Competitive equity to share in",
+  "snippet": "About Refractal Refractal is an AI security company building the infrastructure organisations need to defend against autonomous AI threats. 2026 has shown that generally capable intelligence is here. The challenge now is modernising security to stop AI-enabled threats, whether they come from internal agents going rogue or from attackers using AI to become more dangerous. Refractal was founded on c",
+  "description": "About Refractal Refractal is an AI security company building the infrastructure organisations need to defend against autonomous AI threats. 2026 has shown that generally capable intelligence is here. The challenge now is modernising security to stop AI-enabled threats, whether they come from internal agents going rogue or from attackers using AI to become more dangerous. Refractal was founded on cybersecurity and AI expertise from MIT, Microsoft, NASA and the U.S. Navy. Our product lets organisations detect AI-enabled threats at low cost without sacrificing detection quality. We take a practical approach to AI risk, combining proven cybersecurity methods with frontier AI security research. Today, we work with governments and organisations that can't afford to get security wrong. We're backed by leading deep-tech and cybersecurity investors and are growing the team to deliver on this mission. The role You'll connect Refractal to the security systems our customers already use, building the integrations and data pipelines that make their security data usable. You'll work closely with our security engineers and with customers to understand their environments and turn their requirements into reliable software. What you'll do Build and maintain integrations with security and observability tools, including platforms such as Splunk. Develop pipelines to ingest, validate and transform security data, accounting for inconsistent formats, incomplete records and changing source systems. Design clear interfaces between integrations and the wider product, working with platform engineers to keep responsibilities well defined. Make integrations reliable in production through testing, monitoring, useful error messages and safe handling of credentials and sensitive data. Investigate customer integration issues and turn recurring problems into product improvements, documentation and reusable implementation patterns. Success in your first six months You've shipped and supported priority integrations that customers can use with clear setup guidance. The data flows you own handle common failures predictably and make problems straightforward to diagnose. You've established reusable patterns that make the next integration easier to build and maintain. About you: essential Experience building and maintaining software, with a clear approach to testing, debugging and code review. Familiarity with data engineering concepts, including ingestion, transformation, data quality and pipeline reliability. Experience working with APIs and external systems, including authentication, pagination, rate limits and error handling. Ability to investigate unfamiliar systems and turn incomplete requirements into a practical implementation. Clear communication and a willingness to own work through deployment and ongoing support. Nice to have Experience integrating with Splunk or other SIEM and observability platforms. Familiarity with security telemetry, event schemas or detection workflows. Experience with high-volume data processing or customer-facing integration projects. Our values Radical transparency. We believe the best work happens when everyone feels able to give and receive honest, constructive feedback. Public service. We see AI security as a form of public service. Getting the AI transition right means putting the right infrastructure in place to manage the threats that come with it, and our work helps protect the institutions and services society depends on. Fail fast. We test ideas early, seek feedback and learn quickly. We experiment rapidly and change course when something isn't working, without compromising on security. Pragmatism, not dogmatism. We choose approaches based on how well they solve the problem. That means combining established cybersecurity methods with frontier AI research, questioning our assumptions, and changing our minds when the evidence changes. Compensation and benefits Salary: £60,000–£115,000 Competitive equity to share in Refractal's growth Pension contribution Private medical and dental cover Visa and relocation support Compensation: £60K – £115K • Offers Equity • £60K – £115K • Offers Equity Find more English Speaking Jobs in United Kingdom on Arbeitnow",
+  "skills": [
+   "Engineering"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 48.0,
+  "matched_skills": [
+   "observability",
+   "code review",
+   "english"
+  ],
+  "missing_skills": [
+   "artificial intelligence",
+   "cybersecurity",
+   "splunk",
+   "data pipelines",
+   "monitoring",
+   "siem"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "2f9cf419e082",
+  "extra": {
+   "salary_stated": true,
+   "salary_inr": 12420000,
+   "salary_lpa": 124.2,
+   "salary_text": "n the evidence changes. Compensation and benefits Salary: £60,000–£115,000 Competitive equity to share in",
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…£60,000–£115,000 Competitive equity to share in Refractal's growth Pension contribution Private medical and dental cover Visa and relocation support Compensation: £60K – £115K • Offers Equity • £60K – £115K • Offers Equity Find more English Speaking Jobs in United Kingdom on Arbeitnow"
+   },
+   "semantic": 0.224,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong Java/Python backend experience with Kafka, PostgreSQL, and AWS aligns with the data pipeline and observability requirements. Proven ability to optimize data ingestion and transform pipelines matches the core responsibilities.",
+    "gaps": "Lacks direct experience with Splunk, SIEM, or AI-specific security data processing, though strong in general data engineering and observability."
+   },
+   "is_mnc": false,
+   "lpa": 124.2,
+   "lpa_kind": "stated",
+   "lpa_source": "the posting",
+   "pay_bonus": 8.0,
+   "contacts": {
+    "domain": "refractal.com",
+    "site": "",
+    "emails": [
+     "pattern: {f}{last}@refractal.com"
+    ],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Senior%20engineer%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Senior%20engineer%22%29%20%22London%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Senior Product Designer",
+  "company": "Refractal",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/refractal/senior-product-designer-london-74704",
+  "country": "DE",
+  "location": "London",
+  "remote": false,
+  "posted": "2026-12-03",
+  "posted_at": "2026-12-03T00:40:25+00:00",
+  "posted_raw": 1796258425,
+  "salary": "n the evidence changes. Compensation and benefits Salary: £65,000–£110,000 Competitive equity to share in",
+  "snippet": "About Refractal Refractal is an AI security company building the infrastructure organisations need to defend against autonomous AI threats. 2026 has shown that generally capable intelligence is here. The challenge now is modernising security to stop AI-enabled threats, whether they come from internal agents going rogue or from attackers using AI to become more dangerous. Refractal was founded on c",
+  "description": "About Refractal Refractal is an AI security company building the infrastructure organisations need to defend against autonomous AI threats. 2026 has shown that generally capable intelligence is here. The challenge now is modernising security to stop AI-enabled threats, whether they come from internal agents going rogue or from attackers using AI to become more dangerous. Refractal was founded on cybersecurity and AI expertise from MIT, Microsoft, NASA and the U.S. Navy. Our product lets organisations detect AI-enabled threats at low cost without sacrificing detection quality. We take a practical approach to AI risk, combining proven cybersecurity methods with frontier AI security research. Today, we work with governments and organisations that can't afford to get security wrong. We're backed by leading deep-tech and cybersecurity investors and are growing the team to deliver on this mission. The role You'll lead product design at Refractal, covering the operator console, policy authoring, investigation and audit views, and the design system behind them. Your work will shape how security, risk and compliance teams find and respond to AI threats. What you'll do Design core workflows, including policy authoring, real-time triage, investigations and audit reporting. Turn dense technical data, such as agent activity, detections and evidence, into clear, fast interfaces. Build and maintain our design system in Figma, and work with engineers to ship it in React. Run research with security analysts, compliance leads and engineers at customer organisations. Shape our brand and website visuals with our content and marketing lead. Success in your first six months Core console workflows have been redesigned, shipped and measurably improved for analysts. A design system is in use across the product, with engineers building from it directly. Customer research is a regular input to product decisions. About you: essential 5+ years of product design for B2B or technical products, with a portfolio of shipped work linked in your application. Strong interaction and visual design, with expert Figma skills in components, variants and prototyping. Experience designing data-heavy tools such as dashboards, consoles, and developer or security products. Comfort working directly with engineers, with a good grasp of front-end constraints. Confident use of AI tools in your own design workflow. Nice to have Design experience on security, observability or compliance products. Front-end prototyping in code. Our values Radical transparency. We believe the best work happens when everyone feels able to give and receive honest, constructive feedback. Public service. We see AI security as a form of public service. Getting the AI transition right means putting the right infrastructure in place to manage the threats that come with it, and our work helps protect the institutions and services society depends on. Fail fast. We test ideas early, seek feedback and learn quickly. We experiment rapidly and change course when something isn't working, without compromising on security. Pragmatism, not dogmatism. We choose approaches based on how well they solve the problem. That means combining established cybersecurity methods with frontier AI research, questioning our assumptions, and changing our minds when the evidence changes. Compensation and benefits Salary: £65,000–£110,000 Competitive equity to share in Refractal's growth Pension contribution Private medical and dental cover Visa and relocation support Compensation: £65K – £110K • Offers Equity • £65K – £110K • Offers Equity Find more English Speaking Jobs in United Kingdom on Arbeitnow",
+  "skills": [
+   "Design and marketing"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "senior",
+  "fit": "stretch",
+  "exp_class": "C",
+  "exp_class_label": "STRETCH OPPORTUNITY",
+  "freshness": "Very fresh",
+  "relevance": 0.7,
+  "score": 35.1,
+  "matched_skills": [
+   "react",
+   "observability",
+   "english"
+  ],
+  "missing_skills": [
+   "artificial intelligence",
+   "cybersecurity",
+   "figma",
+   "prototyping"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "fbbfe00947b0",
+  "extra": {
+   "salary_stated": true,
+   "salary_inr": 11880000,
+   "salary_lpa": 118.8,
+   "salary_text": "n the evidence changes. Compensation and benefits Salary: £65,000–£110,000 Competitive equity to share in",
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…£65,000–£110,000 Competitive equity to share in Refractal's growth Pension contribution Private medical and dental cover Visa and relocation support Compensation: £65K – £110K • Offers Equity • £65K – £110K • Offers Equity Find more English Speaking Jobs in United Kingdom on Arbeitnow"
+   },
+   "semantic": 0.239,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong React and Figma skills with 5+ years of experience in B2B technical products. Proven ability to design data-heavy interfaces and build design systems.",
+    "gaps": "Lacks direct experience in AI security, cybersecurity, or Figma prototyping."
+   },
+   "is_mnc": false,
+   "lpa": 118.8,
+   "lpa_kind": "stated",
+   "lpa_source": "the posting",
+   "pay_bonus": 8.0,
+   "contacts": {
+    "domain": "refractal.com",
+    "site": "",
+    "emails": [
+     "pattern: {f}{last}@refractal.com"
+    ],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Senior%20engineer%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Senior%20engineer%22%29%20%22London%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Security Engineer (AI Red Team)",
+  "company": "Refractal",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/refractal/security-engineer-ai-red-team-london-493066",
+  "country": "DE",
+  "location": "London",
+  "remote": false,
+  "posted": "2026-12-03",
+  "posted_at": "2026-12-03T00:40:25+00:00",
+  "posted_raw": 1796258425,
+  "salary": "n the evidence changes. Compensation and benefits Salary: £65,000–£125,000 Competitive equity to share in",
+  "snippet": "About Refractal Refractal is an AI security company building the infrastructure organisations need to defend against autonomous AI threats. 2026 has shown that generally capable intelligence is here. The challenge now is modernising security to stop AI-enabled threats, whether they come from internal agents going rogue or from attackers using AI to become more dangerous. Refractal was founded on c",
+  "description": "About Refractal Refractal is an AI security company building the infrastructure organisations need to defend against autonomous AI threats. 2026 has shown that generally capable intelligence is here. The challenge now is modernising security to stop AI-enabled threats, whether they come from internal agents going rogue or from attackers using AI to become more dangerous. Refractal was founded on cybersecurity and AI expertise from MIT, Microsoft, NASA and the U.S. Navy. Our product lets organisations detect AI-enabled threats at low cost without sacrificing detection quality. We take a practical approach to AI risk, combining proven cybersecurity methods with frontier AI security research. Today, we work with governments and organisations that can't afford to get security wrong. We're backed by leading deep-tech and cybersecurity investors and are growing the team to deliver on this mission. The role You'll test how deployed AI systems and agents fail under adversarial pressure. You'll run authorised, controlled security assessments, show what each finding means in practice, and work with our engineering and research teams to turn findings into stronger defences and repeatable tests. What you'll do Design and execute assessments of AI applications and agents, grounded in realistic attacker goals and clearly defined test scope. Test realistic threats such as indirect prompt injection, misuse of connected tools, sensitive data exposure and attempts to cross permission boundaries. Build reproducible test cases and small testing tools that demonstrate security impact and distinguish reliable failures from one-off outputs. Analyse how model behaviour, application design, identity and permissions combine to create vulnerabilities. Document findings, recommend practical mitigations and retest fixes with the engineers responsible for the affected systems. Success in your first six months You've established a repeatable assessment approach that connects realistic adversaries, test scenarios and security outcomes. You've produced actionable findings with reproducible evidence and helped validate the resulting fixes. You've built a growing set of regression tests that captures recurring failure modes and checks whether fixes hold. About you: essential Hands-on experience in offensive security, application security testing or adversarial testing of AI systems. A solid understanding of web applications, APIs, authentication, authorisation and common security failure modes. An understanding of how AI applications use prompts, retrieved information, memory and connected tools, and where trust boundaries arise. The ability to write code that automates testing, reproduces findings and inspects application behaviour. Good judgement around test scope and sensitive data, and the ability to explain technical findings in terms of practical impact. Nice to have Experience assessing LLM applications, agent workflows or systems that retrieve external content. Experience building security evaluation suites or testing proposed mitigations systematically. Experience combining application testing with cloud, identity or infrastructure security assessment. Our values Radical transparency. We believe the best work happens when everyone feels able to give and receive honest, constructive feedback. Public service. We see AI security as a form of public service. Getting the AI transition right means putting the right infrastructure in place to manage the threats that come with it, and our work helps protect the institutions and services society depends on. Fail fast. We test ideas early, seek feedback and learn quickly. We experiment rapidly and change course when something isn't working, without compromising on security. Pragmatism, not dogmatism. We choose approaches based on how well they solve the problem. That means combining established cybersecurity methods with frontier AI research, questioning our assumptions, and changing our minds when the evidence changes. Compensation and benefits Salary: £65,000–£125,000 Competitive equity to share in Refractal's growth Pension contribution Private medical and dental cover Visa and relocation support Compensation: £65K – £125K • Offers Equity • £65K – £125K • Offers Equity Find more English Speaking Jobs in United Kingdom on Arbeitnow",
+  "skills": [
+   "Research and security"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 26.3,
+  "matched_skills": [
+   "english"
+  ],
+  "missing_skills": [
+   "artificial intelligence",
+   "cybersecurity",
+   "application security",
+   "llm"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "02cfaa72012b",
+  "extra": {
+   "salary_stated": true,
+   "salary_inr": 13500000,
+   "salary_lpa": 135.0,
+   "salary_text": "n the evidence changes. Compensation and benefits Salary: £65,000–£125,000 Competitive equity to share in",
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…£65,000–£125,000 Competitive equity to share in Refractal's growth Pension contribution Private medical and dental cover Visa and relocation support Compensation: £65K – £125K • Offers Equity • £65K – £125K • Offers Equity Find more English Speaking Jobs in United Kingdom on Arbeitnow"
+   },
+   "semantic": 0.217,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong Java/Python backend experience with Kafka, PostgreSQL, and AWS aligns with the security engineer's need for robust infrastructure testing. Experience with API security, authentication, and system design supports the role's focus on w",
+    "gaps": "Lacks direct offensive security or AI red teaming experience; primarily a defensive backend engineer."
+   },
+   "is_mnc": false,
+   "lpa": 135.0,
+   "lpa_kind": "stated",
+   "lpa_source": "the posting",
+   "pay_bonus": 8.0,
+   "contacts": {
+    "domain": "refractal.com",
+    "site": "",
+    "emails": [
+     "pattern: {f}{last}@refractal.com"
+    ],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Senior%20engineer%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Senior%20engineer%22%29%20%22London%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Solutions Engineer",
+  "company": "Refractal",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/refractal/solutions-engineer-london-181994",
+  "country": "DE",
+  "location": "London",
+  "remote": false,
+  "posted": "2026-12-03",
+  "posted_at": "2026-12-03T00:40:25+00:00",
+  "posted_raw": 1796258425,
+  "salary": "n the evidence changes. Compensation and benefits Salary: £65,000–£120,000 Competitive equity to share in",
+  "snippet": "About Refractal Refractal is an AI security company building the infrastructure organisations need to defend against autonomous AI threats. 2026 has shown that generally capable intelligence is here. The challenge now is modernising security to stop AI-enabled threats, whether they come from internal agents going rogue or from attackers using AI to become more dangerous. Refractal was founded on c",
+  "description": "About Refractal Refractal is an AI security company building the infrastructure organisations need to defend against autonomous AI threats. 2026 has shown that generally capable intelligence is here. The challenge now is modernising security to stop AI-enabled threats, whether they come from internal agents going rogue or from attackers using AI to become more dangerous. Refractal was founded on cybersecurity and AI expertise from MIT, Microsoft, NASA and the U.S. Navy. Our product lets organisations detect AI-enabled threats at low cost without sacrificing detection quality. We take a practical approach to AI risk, combining proven cybersecurity methods with frontier AI security research. Today, we work with governments and organisations that can't afford to get security wrong. We're backed by leading deep-tech and cybersecurity investors and are growing the team to deliver on this mission. The role You'll help prospective customers understand where Refractal fits in their security environment and show them its value. You'll lead technical discovery and evaluations, answer integration questions and hand customers over smoothly into deployment, working with our sales, security and engineering teams. What you'll do Lead technical discovery to understand customers' security priorities, existing tools, data availability and deployment constraints. Deliver product demonstrations tailored to the customer's use cases and the questions they need answered. Design and run proofs of value with agreed success criteria, realistic scope and a clear account of the results. Assess integration readiness, help troubleshoot evaluation issues and coordinate with engineers when deeper product work is needed. Support technical due diligence and handovers, documenting requirements, commitments and open questions while bringing customer feedback into product discussions. Success in your first six months You can independently lead technical discovery and demonstrate Refractal clearly to security and engineering audiences. You've helped customers complete focused evaluations that provide evidence for a buying decision. You've created reusable demonstration materials and handover guidance that improve the customer experience. About you: essential Experience explaining technical products to customers or working with external stakeholders to solve technical problems. Understanding of security operations and how tools, telemetry and workflows fit together in a customer environment. Practical ability to work with APIs, inspect data and write scripts to support demonstrations, integrations and troubleshooting. Ability to translate a broad customer problem into testable requirements and communicate the outcome clearly. Sound judgement about product capabilities, with the confidence to surface limitations, manage expectations and involve the right colleagues. Nice to have Experience in solutions engineering, technical consulting or customer-facing security delivery. Familiarity with SIEM platforms such as Splunk and enterprise security evaluations. Experience presenting AI or security technology to both technical and business audiences. Our values Radical transparency. We believe the best work happens when everyone feels able to give and receive honest, constructive feedback. Public service. We see AI security as a form of public service. Getting the AI transition right means putting the right infrastructure in place to manage the threats that come with it, and our work helps protect the institutions and services society depends on. Fail fast. We test ideas early, seek feedback and learn quickly. We experiment rapidly and change course when something isn't working, without compromising on security. Pragmatism, not dogmatism. We choose approaches based on how well they solve the problem. That means combining established cybersecurity methods with frontier AI research, questioning our assumptions, and changing our minds when the evidence changes. Compensation and benefits Salary: £65,000–£120,000 Competitive equity to share in Refractal's growth Pension contribution Private medical and dental cover Visa and relocation support Compensation: £65K – £120K • Offers Equity • £65K – £120K • Offers Equity Find more English Speaking Jobs in United Kingdom on Arbeitnow",
+  "skills": [
+   "Customer and sales"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 26.0,
+  "matched_skills": [
+   "english"
+  ],
+  "missing_skills": [
+   "artificial intelligence",
+   "cybersecurity",
+   "siem",
+   "splunk"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "b978a9ab812c",
+  "extra": {
+   "salary_stated": true,
+   "salary_inr": 12960000,
+   "salary_lpa": 129.6,
+   "salary_text": "n the evidence changes. Compensation and benefits Salary: £65,000–£120,000 Competitive equity to share in",
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…£65,000–£120,000 Competitive equity to share in Refractal's growth Pension contribution Private medical and dental cover Visa and relocation support Compensation: £65K – £120K • Offers Equity • £65K – £120K • Offers Equity Find more English Speaking Jobs in United Kingdom on Arbeitnow"
+   },
+   "semantic": 0.209,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong backend engineering background with proven performance optimization and system design skills, though lacks direct AI security product experience.",
+    "gaps": "Missing direct experience in AI security products and cybersecurity operations tools."
+   },
+   "is_mnc": false,
+   "lpa": 129.6,
+   "lpa_kind": "stated",
+   "lpa_source": "the posting",
+   "pay_bonus": 8.0,
+   "contacts": {
+    "domain": "refractal.com",
+    "site": "",
+    "emails": [
+     "pattern: {f}{last}@refractal.com"
+    ],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Senior%20engineer%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Senior%20engineer%22%29%20%22London%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Security Engineer (Detection & Response)",
+  "company": "Refractal",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/refractal/security-engineer-detection-response-london-436004",
+  "country": "DE",
+  "location": "London",
+  "remote": false,
+  "posted": "2026-12-03",
+  "posted_at": "2026-12-03T00:40:25+00:00",
+  "posted_raw": 1796258425,
+  "salary": "n the evidence changes. Compensation and benefits Salary: £60,000–£115,000 Competitive equity to share in",
+  "snippet": "About Refractal Refractal is an AI security company building the infrastructure organisations need to defend against autonomous AI threats. 2026 has shown that generally capable intelligence is here. The challenge now is modernising security to stop AI-enabled threats, whether they come from internal agents going rogue or from attackers using AI to become more dangerous. Refractal was founded on c",
+  "description": "About Refractal Refractal is an AI security company building the infrastructure organisations need to defend against autonomous AI threats. 2026 has shown that generally capable intelligence is here. The challenge now is modernising security to stop AI-enabled threats, whether they come from internal agents going rogue or from attackers using AI to become more dangerous. Refractal was founded on cybersecurity and AI expertise from MIT, Microsoft, NASA and the U.S. Navy. Our product lets organisations detect AI-enabled threats at low cost without sacrificing detection quality. We take a practical approach to AI risk, combining proven cybersecurity methods with frontier AI security research. Today, we work with governments and organisations that can't afford to get security wrong. We're backed by leading deep-tech and cybersecurity investors and are growing the team to deliver on this mission. The role You'll bring hands-on detection and response experience into Refractal's product. Working with our software and research engineers, you'll draw on your experience writing detection rules, using SIEMs and investigating threats to shape what we build. What you'll do Translate detection and investigation workflows into product requirements, helping engineers understand what security teams need and why. Use your experience with detection rules and SIEMs such as Splunk and Datadog to guide product design and integration priorities. Build realistic examples and test cases that capture attacker behaviour, benign activity and common sources of false positives. Evaluate product outputs for detection quality, useful context and the effort required for an analyst to reach a decision. Work with customers and colleagues to identify gaps, prioritise improvements and check that changes address practical security needs. Success in your first six months You've translated important detection and response needs into clear product requirements and helped deliver improvements. You've built representative test cases that help the team assess detection quality and investigation usefulness. You've established a feedback loop that brings practitioner experience into engineering and research decisions. About you: essential Hands-on experience writing and tuning detection rules, with examples of how you assessed whether they worked. Practical experience using SIEM platforms, including Splunk or Datadog, to query security data and investigate activity. Experience in detection and response, with a clear understanding of analyst workflows, false positives and gaps in security telemetry. The ability to explain security problems to software engineers and translate your experience into requirements and test cases. An interest in building products and a willingness to challenge assumptions using evidence from practical security work. Nice to have Experience contributing to a security product or working closely with software and research engineers. Scripting skills for preparing data, prototyping ideas or creating repeatable security tests. An interest in how AI changes attacker behaviour and the security of autonomous agents. Our values Radical transparency. We believe the best work happens when everyone feels able to give and receive honest, constructive feedback. Public service. We see AI security as a form of public service. Getting the AI transition right means putting the right infrastructure in place to manage the threats that come with it, and our work helps protect the institutions and services society depends on. Fail fast. We test ideas early, seek feedback and learn quickly. We experiment rapidly and change course when something isn't working, without compromising on security. Pragmatism, not dogmatism. We choose approaches based on how well they solve the problem. That means combining established cybersecurity methods with frontier AI research, questioning our assumptions, and changing our minds when the evidence changes. Compensation and benefits Salary: £60,000–£115,000 Competitive equity to share in Refractal's growth Pension contribution Private medical and dental cover Visa and relocation support Compensation: £60K – £115K • Offers Equity • £60K – £115K • Offers Equity Find more English Speaking Jobs in United Kingdom on Arbeitnow",
+  "skills": [
+   "Research and security"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 24.4,
+  "matched_skills": [
+   "english"
+  ],
+  "missing_skills": [
+   "artificial intelligence",
+   "cybersecurity",
+   "splunk",
+   "datadog",
+   "siem",
+   "prototyping"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "a8f4bccf901b",
+  "extra": {
+   "salary_stated": true,
+   "salary_inr": 12420000,
+   "salary_lpa": 124.2,
+   "salary_text": "n the evidence changes. Compensation and benefits Salary: £60,000–£115,000 Competitive equity to share in",
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…£60,000–£115,000 Competitive equity to share in Refractal's growth Pension contribution Private medical and dental cover Visa and relocation support Compensation: £60K – £115K • Offers Equity • £60K – £115K • Offers Equity Find more English Speaking Jobs in United Kingdom on Arbeitnow"
+   },
+   "semantic": 0.196,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong backend experience with Kafka, PostgreSQL, and AWS aligns with Refractal's AI security infrastructure needs. Proven ability to optimize systems and build scalable detection rules.",
+    "gaps": "Lacks direct SIEM/Splunk experience and hands-on AI security detection rule tuning."
+   },
+   "is_mnc": false,
+   "lpa": 124.2,
+   "lpa_kind": "stated",
+   "lpa_source": "the posting",
+   "pay_bonus": 8.0,
+   "contacts": {
+    "domain": "refractal.com",
+    "site": "",
+    "emails": [
+     "pattern: {f}{last}@refractal.com"
+    ],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Senior%20engineer%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Senior%20engineer%22%29%20%22London%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Senior Data Scientist",
+  "company": "Refractal",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/refractal/senior-data-scientist-london-2931",
+  "country": "DE",
+  "location": "London",
+  "remote": false,
+  "posted": "2026-12-03",
+  "posted_at": "2026-12-03T00:40:25+00:00",
+  "posted_raw": 1796258425,
+  "salary": "n the evidence changes. Compensation and benefits Salary: £85,000–£145,000 Competitive equity to share in",
+  "snippet": "About Refractal Refractal is an AI security company building the infrastructure organisations need to defend against autonomous AI threats. 2026 has shown that generally capable intelligence is here. The challenge now is modernising security to stop AI-enabled threats, whether they come from internal agents going rogue or from attackers using AI to become more dangerous. Refractal was founded on c",
+  "description": "About Refractal Refractal is an AI security company building the infrastructure organisations need to defend against autonomous AI threats. 2026 has shown that generally capable intelligence is here. The challenge now is modernising security to stop AI-enabled threats, whether they come from internal agents going rogue or from attackers using AI to become more dangerous. Refractal was founded on cybersecurity and AI expertise from MIT, Microsoft, NASA and the U.S. Navy. Our product lets organisations detect AI-enabled threats at low cost without sacrificing detection quality. We take a practical approach to AI risk, combining proven cybersecurity methods with frontier AI security research. Today, we work with governments and organisations that can't afford to get security wrong. We're backed by leading deep-tech and cybersecurity investors and are growing the team to deliver on this mission. The role You'll own the machine-learning models behind Refractal's detections in production, which decide in milliseconds whether an action is safe, and the analysis that shows how well they perform for each customer. What you'll do Train, tune and ship classifiers for prompt injection, data exfiltration, policy violations and other risky AI activity. Design low-latency models, including distilled and small models and rules-plus-ML ensembles. Analyse production telemetry for drift, blind spots, false-positive cost and new attack patterns. Build evaluations and benchmarks for our detection models, and work with security engineers to turn new attacks into training data. Turn company policies and regulatory requirements into measurable controls. Success in your first six months Detection models you own are in production, with quality metrics tracked per customer. You've reduced false positives or latency measurably without losing detection quality. Production data feeds a regular cycle of model improvements. About you: essential 5+ years in applied ML or data science, with models shipped to production. Strong Python, PyTorch or similar, and solid statistics for evaluation. Hands-on NLP and LLM work: fine-tuning, embeddings, classification and LLM-as-judge. Experience measuring fuzzy problems, including labelling, agreement and drift. Clear communication of trade-offs to engineers and customers. Nice to have Experience with adversarial ML, safety or content-moderation models. Published work on evaluations or AI security. Our values Radical transparency. We believe the best work happens when everyone feels able to give and receive honest, constructive feedback. Public service. We see AI security as a form of public service. Getting the AI transition right means putting the right infrastructure in place to manage the threats that come with it, and our work helps protect the institutions and services society depends on. Fail fast. We test ideas early, seek feedback and learn quickly. We experiment rapidly and change course when something isn't working, without compromising on security. Pragmatism, not dogmatism. We choose approaches based on how well they solve the problem. That means combining established cybersecurity methods with frontier AI research, questioning our assumptions, and changing our minds when the evidence changes. Compensation and benefits Salary: £85,000–£145,000 Competitive equity to share in Refractal's growth Pension contribution Private medical and dental cover Visa and relocation support Compensation: £85K – £145K • Offers Equity • £85K – £145K • Offers Equity Find Jobs in United Kingdom on Arbeitnow",
+  "skills": [
+   "Research and security"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "senior",
+  "fit": "stretch",
+  "exp_class": "C",
+  "exp_class_label": "STRETCH OPPORTUNITY",
+  "freshness": "Very fresh",
+  "relevance": 0.7,
+  "score": 23.6,
+  "matched_skills": [],
+  "missing_skills": [
+   "artificial intelligence",
+   "cybersecurity",
+   "machine learning",
+   "llm",
+   "data science",
+   "python",
+   "pytorch",
+   "statistics"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "b45943235f30",
+  "extra": {
+   "salary_stated": true,
+   "salary_inr": 15660000,
+   "salary_lpa": 156.6,
+   "salary_text": "n the evidence changes. Compensation and benefits Salary: £85,000–£145,000 Competitive equity to share in",
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…£85,000–£145,000 Competitive equity to share in Refractal's growth Pension contribution Private medical and dental cover Visa and relocation support Compensation: £85K – £145K • Offers Equity • £85K – £145K • Offers Equity Find Jobs in United Kingdom on Arbeitnow"
+   },
+   "semantic": 0.327,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Candidate has 2 years of backend experience with Kafka, PostgreSQL, and AWS, but lacks the required 5+ years of applied ML, Python, PyTorch, and LLM expertise for production AI security models.",
+    "gaps": "Missing critical ML/AI skills: Python, PyTorch, LLMs, and statistics."
+   },
+   "is_mnc": false,
+   "lpa": 156.6,
+   "lpa_kind": "stated",
+   "lpa_source": "the posting",
+   "pay_bonus": 8.0,
+   "contacts": {
+    "domain": "refractal.com",
+    "site": "",
+    "emails": [
+     "pattern: {f}{last}@refractal.com"
+    ],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Refractal%22%20%28%22Senior%20engineer%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Refractal%22%20%28%22Senior%20engineer%22%29%20%22London%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "seek",
+  "source_name": "Seek",
+  "title": "Sales Applications Engineer",
+  "company": "You Solved",
+  "url": "https://www.seek.com.au/job/96250875",
+  "country": "AU",
+  "location": "Adelaide SA",
+  "remote": null,
+  "posted": "2026-12-02",
+  "posted_at": "2026-12-02T07:08:18+00:00",
+  "posted_raw": "2026-12-02T07:08:18Z",
+  "salary": "$100,000 – $140,000 per year",
+  "snippet": "Started on the tools? Take the next step: use your mechanical know-how to find the right engineered solution. Visa sponsorship available.",
+  "description": "",
+  "skills": [],
+  "employment_type": "Full time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 19.9,
+  "matched_skills": [],
+  "missing_skills": [],
+  "also_on": [],
+  "query": "engineer",
+  "id": "9b3236ed9813",
+  "extra": {
+   "category": "Mechanical Engineering",
+   "salary_stated": true,
+   "salary_inr": 11760000,
+   "salary_lpa": 117.6,
+   "salary_text": "$100,000 – $140,000 per year",
+   "reloc": {
+    "label": "visa",
+    "relocation": "unknown",
+    "visa": "yes",
+    "evidence": "…Visa sponsorship available."
+   },
+   "semantic": 0.0,
+   "score_confidence": "low",
+   "ai_summary": {
+    "why": "Candidate has extensive backend experience with Kafka, PostgreSQL, and AWS, aligning with the engineering role's technical requirements.",
+    "gaps": "No direct sales or application engineering experience; candidate lacks product sales background."
+   },
+   "is_mnc": false,
+   "lpa": 117.6,
+   "lpa_kind": "stated",
+   "lpa_source": "the posting",
+   "pay_bonus": 8.0,
+   "contacts": {
+    "domain": "yousolved.com.au",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22You%20Solved%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Adelaide%20SA%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22You%20Solved%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Adelaide%20SA%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22You%20Solved%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Adelaide%20SA%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22You%20Solved%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Adelaide%20SA%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22You%20Solved%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Adelaide%20SA%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22You%20Solved%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Adelaide%20SA%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22You%20Solved%22%20%28%22Senior%20engineer%22%29%20%22Adelaide%20SA%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22You%20Solved%22%20%28%22Senior%20engineer%22%29%20%22Adelaide%20SA%22"
+     }
+    }
+   }
+  }
+ }
+]
