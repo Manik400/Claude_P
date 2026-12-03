@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-03T05:13:55Z",
+ "updated": "2026-12-03T07:14:40Z",
  "items": [
+  {
+   "id": "naukri-20261203-071440-naukri-openings-2026-12-03-run-2-early",
+   "kind": "naukri",
+   "title": "Naukri openings 2026-12-03 run 2 - Early",
+   "when": "2026-12-03T07:14:40Z",
+   "file": "data/naukri/naukri-20261203-071440-naukri-openings-2026-12-03-run-2-early.html",
+   "bytes": 40722,
+   "meta": {
+    "jobs_file": "data/naukri/naukri-20261203-071440-naukri-openings-2026-12-03-run-2-early.jobs.json"
+   }
+  },
+  {
+   "id": "naukri-20261203-071440-naukri-openings-2026-12-03-run-3",
+   "kind": "naukri",
+   "title": "Naukri openings 2026-12-03 run 3",
+   "when": "2026-12-03T07:14:40Z",
+   "file": "data/naukri/naukri-20261203-071440-naukri-openings-2026-12-03-run-3.html",
+   "bytes": 75536,
+   "meta": {
+    "jobs_file": "data/naukri/naukri-20261203-071440-naukri-openings-2026-12-03-run-3.jobs.json"
+   }
+  },
+  {
+   "id": "accuracy-20261203-071440-accuracy-learning",
+   "kind": "accuracy",
+   "title": "Accuracy & learning",
+   "when": "2026-12-03T07:14:40Z",
+   "file": "data/accuracy/accuracy-20261203-071440-accuracy-learning.html",
+   "bytes": 23507,
+   "meta": {}
+  },
+  {
+   "id": "naukri-20261203-071439-naukri-openings-2026-11-19-run-3",
+   "kind": "naukri",
+   "title": "Naukri openings 2026-11-19 run 3",
+   "when": "2026-12-03T07:14:39Z",
+   "file": "data/naukri/naukri-20261203-071439-naukri-openings-2026-11-19-run-3.html",
+   "bytes": 97180,
+   "meta": {
+    "jobs_file": "data/naukri/naukri-20261203-071439-naukri-openings-2026-11-19-run-3.jobs.json"
+   }
+  },
+  {
+   "id": "naukri-20261203-071439-naukri-openings-2026-12-03-run-1-last-24",
+   "kind": "naukri",
+   "title": "Naukri openings 2026-12-03 run 1 - Last 24h",
+   "when": "2026-12-03T07:14:39Z",
+   "file": "data/naukri/naukri-20261203-071439-naukri-openings-2026-12-03-run-1-last-24.html",
+   "bytes": 135649,
+   "meta": {
+    "jobs_file": "data/naukri/naukri-20261203-071439-naukri-openings-2026-12-03-run-1-last-24.jobs.json"
+   }
+  },
+  {
+   "id": "naukri-20261203-071403-naukri-openings-2026-12-03-run-1-last-24",
+   "kind": "naukri",
+   "title": "Job Openings 2026-12-03 r1 - Last 24h",
+   "when": "2026-12-03T07:14:03Z",
+   "file": "data/naukri/naukri-20261203-071403-naukri-openings-2026-12-03-run-1-last-24.html",
+   "bytes": 135599,
+   "meta": {
+    "jobs_file": "data/naukri/naukri-20261203-071403-naukri-openings-2026-12-03-run-1-last-24.jobs.json",
+    "jobs": "17"
+   }
+  },
+  {
+   "id": "naukri-20261203-071403-naukri-openings-2026-12-03-run-2-early",
+   "kind": "naukri",
+   "title": "Job Openings 2026-12-03 r2 - Early",
+   "when": "2026-12-03T07:14:03Z",
+   "file": "data/naukri/naukri-20261203-071403-naukri-openings-2026-12-03-run-2-early.html",
+   "bytes": 40672,
+   "meta": {
+    "jobs_file": "data/naukri/naukri-20261203-071403-naukri-openings-2026-12-03-run-2-early.jobs.json",
+    "jobs": "17"
+   }
+  },
   {
    "id": "careers-20261203-051355-engineer-senior-software-developer-sse-s",
    "kind": "careers",
@@ -115,15 +192,6 @@
    "meta": {
     "jobs_file": "data/naukri/naukri-20261202-075712-naukri-openings-2026-12-02-run-3.jobs.json"
    }
-  },
-  {
-   "id": "accuracy-20261202-075712-accuracy-learning",
-   "kind": "accuracy",
-   "title": "Accuracy & learning",
-   "when": "2026-12-02T07:57:12Z",
-   "file": "data/accuracy/accuracy-20261202-075712-accuracy-learning.html",
-   "bytes": 23503,
-   "meta": {}
   },
   {
    "id": "naukri-20261202-075711-naukri-openings-2026-12-02-run-1-last-24",
@@ -1636,17 +1704,6 @@
    }
   },
   {
-   "id": "naukri-20261121-065442-naukri-openings-2026-11-21-run-3",
-   "kind": "naukri",
-   "title": "Naukri openings 2026-11-21 run 3",
-   "when": "2026-11-21T06:54:42Z",
-   "file": "data/naukri/naukri-20261121-065442-naukri-openings-2026-11-21-run-3.html",
-   "bytes": 81531,
-   "meta": {
-    "jobs_file": "data/naukri/naukri-20261121-065442-naukri-openings-2026-11-21-run-3.jobs.json"
-   }
-  },
-  {
    "id": "careers-20261120-142914-engineer-senior-software-developer-sse-s",
    "kind": "careers",
    "title": "engineer, senior software developer, SSE, SDE II, SDE 2, senior software engineer, software engineer II, software engineer 2, software engineer, software developer, backend engineer, backend developer, full stack engineer, full stack developer, frontend engineer, frontend developer, java developer, SWE, SDE, senior backend engineer, .NET developer, C# developer, spring boot developer, API developer",
@@ -1731,39 +1788,6 @@
    }
   },
   {
-   "id": "naukri-20261120-071346-naukri-openings-2026-11-20-run-2-early",
-   "kind": "naukri",
-   "title": "Naukri openings 2026-11-20 run 2 - Early",
-   "when": "2026-11-20T07:13:46Z",
-   "file": "data/naukri/naukri-20261120-071346-naukri-openings-2026-11-20-run-2-early.html",
-   "bytes": 38690,
-   "meta": {
-    "jobs_file": "data/naukri/naukri-20261120-071346-naukri-openings-2026-11-20-run-2-early.jobs.json"
-   }
-  },
-  {
-   "id": "naukri-20261120-071346-naukri-openings-2026-11-20-run-3",
-   "kind": "naukri",
-   "title": "Naukri openings 2026-11-20 run 3",
-   "when": "2026-11-20T07:13:46Z",
-   "file": "data/naukri/naukri-20261120-071346-naukri-openings-2026-11-20-run-3.html",
-   "bytes": 94986,
-   "meta": {
-    "jobs_file": "data/naukri/naukri-20261120-071346-naukri-openings-2026-11-20-run-3.jobs.json"
-   }
-  },
-  {
-   "id": "naukri-20261120-071345-naukri-openings-2026-11-20-run-1-last-24",
-   "kind": "naukri",
-   "title": "Naukri openings 2026-11-20 run 1 - Last 24h",
-   "when": "2026-11-20T07:13:45Z",
-   "file": "data/naukri/naukri-20261120-071345-naukri-openings-2026-11-20-run-1-last-24.html",
-   "bytes": 137617,
-   "meta": {
-    "jobs_file": "data/naukri/naukri-20261120-071345-naukri-openings-2026-11-20-run-1-last-24.jobs.json"
-   }
-  },
-  {
    "id": "careers-20261119-144834-engineer-senior-software-developer-sse-s",
    "kind": "careers",
    "title": "engineer, senior software developer, SSE, SDE II, SDE 2, senior software engineer, software engineer II, software engineer 2, software engineer, software developer, backend engineer, backend developer, full stack engineer, full stack developer, frontend engineer, frontend developer, java developer, SWE, SDE, senior backend engineer, .NET developer, C# developer, spring boot developer, API developer",
@@ -1845,28 +1869,6 @@
     "worldwide": "",
     "dates_checked": "80",
     "jobs_file": "data/jobhunt/jobhunt-20261119-075508-engineer-senior-software-developer-sse-s.jobs.json"
-   }
-  },
-  {
-   "id": "naukri-20261119-073304-naukri-openings-2026-11-19-run-3",
-   "kind": "naukri",
-   "title": "Naukri openings 2026-11-19 run 3",
-   "when": "2026-11-19T07:33:04Z",
-   "file": "data/naukri/naukri-20261119-073304-naukri-openings-2026-11-19-run-3.html",
-   "bytes": 97180,
-   "meta": {
-    "jobs_file": "data/naukri/naukri-20261119-073304-naukri-openings-2026-11-19-run-3.jobs.json"
-   }
-  },
-  {
-   "id": "naukri-20261119-073303-naukri-openings-2026-11-19-run-1-last-24",
-   "kind": "naukri",
-   "title": "Naukri openings 2026-11-19 run 1 - Last 24h",
-   "when": "2026-11-19T07:33:03Z",
-   "file": "data/naukri/naukri-20261119-073303-naukri-openings-2026-11-19-run-1-last-24.html",
-   "bytes": 141023,
-   "meta": {
-    "jobs_file": "data/naukri/naukri-20261119-073303-naukri-openings-2026-11-19-run-1-last-24.jobs.json"
    }
   },
   {
