@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-04T07:44:39Z",
+ "updated": "2026-12-04T08:40:26Z",
  "items": [
+  {
+   "id": "accuracy-20261204-084026-accuracy-learning",
+   "kind": "accuracy",
+   "title": "Accuracy & learning",
+   "when": "2026-12-04T08:40:26Z",
+   "file": "data/accuracy/accuracy-20261204-084026-accuracy-learning.html",
+   "bytes": 23559,
+   "meta": {}
+  },
+  {
+   "id": "naukri-20261204-084025-naukri-openings-2026-12-04-run-3",
+   "kind": "naukri",
+   "title": "Naukri openings 2026-12-04 run 3",
+   "when": "2026-12-04T08:40:25Z",
+   "file": "data/naukri/naukri-20261204-084025-naukri-openings-2026-12-04-run-3.html",
+   "bytes": 62372,
+   "meta": {
+    "jobs_file": "data/naukri/naukri-20261204-084025-naukri-openings-2026-12-04-run-3.jobs.json"
+   }
+  },
+  {
+   "id": "naukri-20261204-084024-naukri-openings-2026-12-04-run-2-early",
+   "kind": "naukri",
+   "title": "Naukri openings 2026-12-04 run 2 - Early",
+   "when": "2026-12-04T08:40:24Z",
+   "file": "data/naukri/naukri-20261204-084024-naukri-openings-2026-12-04-run-2-early.html",
+   "bytes": 34888,
+   "meta": {
+    "jobs_file": "data/naukri/naukri-20261204-084024-naukri-openings-2026-12-04-run-2-early.jobs.json"
+   }
+  },
+  {
+   "id": "naukri-20261204-084023-naukri-openings-2026-12-04-run-1-last-24",
+   "kind": "naukri",
+   "title": "Naukri openings 2026-12-04 run 1 - Last 24h",
+   "when": "2026-12-04T08:40:23Z",
+   "file": "data/naukri/naukri-20261204-084023-naukri-openings-2026-12-04-run-1-last-24.html",
+   "bytes": 136359,
+   "meta": {
+    "jobs_file": "data/naukri/naukri-20261204-084023-naukri-openings-2026-12-04-run-1-last-24.jobs.json"
+   }
+  },
   {
    "id": "applications-20261204-074439-applications-sent",
    "kind": "applications",
@@ -9,28 +51,6 @@
    "file": "data/applications/applications-20261204-074439-applications-sent.html",
    "bytes": 28607971,
    "meta": {}
-  },
-  {
-   "id": "naukri-20261204-074437-naukri-openings-2026-12-04-run-1-last-24",
-   "kind": "naukri",
-   "title": "Naukri openings 2026-12-04 run 1 - Last 24h",
-   "when": "2026-12-04T07:44:37Z",
-   "file": "data/naukri/naukri-20261204-074437-naukri-openings-2026-12-04-run-1-last-24.html",
-   "bytes": 136309,
-   "meta": {
-    "jobs_file": "data/naukri/naukri-20261204-074437-naukri-openings-2026-12-04-run-1-last-24.jobs.json"
-   }
-  },
-  {
-   "id": "naukri-20261204-074437-naukri-openings-2026-12-04-run-2-early",
-   "kind": "naukri",
-   "title": "Naukri openings 2026-12-04 run 2 - Early",
-   "when": "2026-12-04T07:44:37Z",
-   "file": "data/naukri/naukri-20261204-074437-naukri-openings-2026-12-04-run-2-early.html",
-   "bytes": 34838,
-   "meta": {
-    "jobs_file": "data/naukri/naukri-20261204-074437-naukri-openings-2026-12-04-run-2-early.jobs.json"
-   }
   },
   {
    "id": "careers-20261204-063926-engineer-senior-software-developer-sse-s",
@@ -126,15 +146,6 @@
    "meta": {
     "jobs_file": "data/naukri/naukri-20261203-093308-naukri-openings-2026-12-03-run-3.jobs.json"
    }
-  },
-  {
-   "id": "accuracy-20261203-093308-accuracy-learning",
-   "kind": "accuracy",
-   "title": "Accuracy & learning",
-   "when": "2026-12-03T09:33:08Z",
-   "file": "data/accuracy/accuracy-20261203-093308-accuracy-learning.html",
-   "bytes": 23507,
-   "meta": {}
   },
   {
    "id": "naukri-20261203-093307-naukri-openings-2026-12-03-run-1-last-24",
@@ -1646,17 +1657,6 @@
    "bytes": 30359,
    "meta": {
     "jobs_file": "data/naukri/naukri-20261122-100307-naukri-openings-2026-11-22-run-2-early.jobs.json"
-   }
-  },
-  {
-   "id": "naukri-20261122-100307-naukri-openings-2026-11-22-run-3",
-   "kind": "naukri",
-   "title": "Naukri openings 2026-11-22 run 3",
-   "when": "2026-11-22T10:03:07Z",
-   "file": "data/naukri/naukri-20261122-100307-naukri-openings-2026-11-22-run-3.html",
-   "bytes": 72542,
-   "meta": {
-    "jobs_file": "data/naukri/naukri-20261122-100307-naukri-openings-2026-11-22-run-3.jobs.json"
    }
   },
   {
