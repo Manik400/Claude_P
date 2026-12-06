@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-06T08:08:25Z",
+ "updated": "2026-12-06T10:14:58Z",
  "items": [
+  {
+   "id": "careers-20261206-101458-engineer-senior-software-developer-sse-s",
+   "kind": "careers",
+   "title": "engineer, senior software developer, SSE, SDE II, SDE 2, senior software engineer, software engineer II, software engineer 2, software engineer, software developer, backend engineer, backend developer, full stack engineer, full stack developer, frontend engineer, frontend developer, java developer, SWE, SDE, senior backend engineer, .NET developer, C# developer, spring boot developer, API developer",
+   "when": "2026-12-06T10:14:58Z",
+   "file": "data/careers/careers-20261206-101458-engineer-senior-software-developer-sse-s.json",
+   "bytes": 2917981,
+   "meta": {
+    "jobs": "136",
+    "relocation": "1",
+    "countries": "IN",
+    "experience": "0-3",
+    "reloc_mode": "any",
+    "days": "2",
+    "hours": "",
+    "min_salary": "12 LPA",
+    "list_sha": "ec840ae28566",
+    "list_count": "9110"
+   }
+  },
   {
    "id": "jobhunt-20261206-080825-engineer-senior-software-developer-sse-s",
    "kind": "jobhunt",
@@ -1931,26 +1951,6 @@
     "worldwide": "",
     "dates_checked": "80",
     "jobs_file": "data/jobhunt/jobhunt-20261120-120534-engineer-senior-software-developer-sse-s.jobs.json"
-   }
-  },
-  {
-   "id": "careers-20261120-095010-engineer-senior-software-developer-sse-s",
-   "kind": "careers",
-   "title": "engineer, senior software developer, SSE, SDE II, SDE 2, senior software engineer, software engineer II, software engineer 2, software engineer, software developer, backend engineer, backend developer, full stack engineer, full stack developer, frontend engineer, frontend developer, java developer, SWE, SDE, senior backend engineer, .NET developer, C# developer, spring boot developer, API developer",
-   "when": "2026-11-20T09:50:10Z",
-   "file": "data/careers/careers-20261120-095010-engineer-senior-software-developer-sse-s.json",
-   "bytes": 3044405,
-   "meta": {
-    "jobs": "301",
-    "relocation": "6",
-    "countries": "IN",
-    "experience": "0-3",
-    "reloc_mode": "any",
-    "days": "2",
-    "hours": "",
-    "min_salary": "12 LPA",
-    "list_sha": "ec840ae28566",
-    "list_count": "9110"
    }
   },
   {
