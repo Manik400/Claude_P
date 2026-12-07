@@ -1,0 +1,519 @@
+[
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "DevOps Engineer IAM (Ping AM/DS/IDM)",
+  "company": "Swisscom",
+  "url": "https://www.arbeitnow.nl/jobs/companies/swisscom/devops-engineer-iam-ping-am-ds-idm-rotterdam-28111",
+  "country": "DE",
+  "location": "Rotterdam, Zuid-Holland, Netherlands",
+  "remote": false,
+  "posted": "2026-12-06",
+  "posted_at": "2026-12-06T21:31:25+00:00",
+  "posted_raw": 1796592685,
+  "salary": "ce, and language course Salary range: 60,000 to 70,000 euros gross per year including holiday allowa",
+  "snippet": "DevOps Engineer IAM (Ping AM/DS/IDM) You'll shape our IAM for the future with Ping Identity platforms. With deep technical expertise and a sense of architecture, you'll shape Swisscom's security promise to our customers. You'll also contribute hands-on to engineering. What impact will you have? The department is organized according to agile principles in a SAFe value stream. The value stream curre",
+  "description": "DevOps Engineer IAM (Ping AM/DS/IDM) You'll shape our IAM for the future with Ping Identity platforms. With deep technical expertise and a sense of architecture, you'll shape Swisscom's security promise to our customers. You'll also contribute hands-on to engineering. What impact will you have? The department is organized according to agile principles in a SAFe value stream. The value stream currently consists of three ARTs, each with experts of different backgrounds and levels of maturity. We cultivate a culture of curiosity with transparent communication and flat hierarchies. You will be a reliable point of contact for technical questions regarding the Ping Identity Platform in the value stream. Must-haves: Experience with Ping/ForgeRock Identity Management Solutions (AM/DS/IDM) Proficiency with cloud-native technologies (containerization with Docker, orchestration with Kubernetes, Linux/Unix) Experience with programming on the JVM (Java, Groovy or any other languages) Strong sense of ownership, accountability, and responsibility Reliable, Self-Motivated and solution-oriented mindset Eager to learn and share experience with team members Nice-to-haves: CI/CD automation experience (GitLab or similar) Familiarity with modern monitoring, observability, and security frameworks Understanding of working in an agile environment and delivering incremental value Want to know more about us? We are serving the Swiss market as Switzerland’s leading IT & Telecom company. Thus, we are actively driving digitalization and networking, and tapping new paths for our customers and our employees. Our values are spark passion, aim high and stand true. Since 2019, we have been building up the coolest DevOps Center with a wonderful office at the World Trade Center in the heart of Rotterdam. We are currently recruiting IT passionate professionals who are keen on developing high-quality software, have an agile mindset and appreciate the collaboration with motivated colleagues from all over the world. What's in it for you? Work environment Agile way of working, multi-cultural work environment promoting work-life balance Autonomy, flexibility, opportunity and growth Cool office space in the World Trade Center Rotterdam! Are you coming to the office by bike or car? You can park right here at the office Be a part of our events to build a stronger Swisscom community - for example, culture lunches, fun quizzes, game nights and a lot more! Allowances Full relocation support (Housing, settling in, etc.) for you and your family 200 euros per month Telephone/internet allowance 275 euros per month contribution to health insurance 5 Paid training days and access to Swisscom learning platforms Travel allowance reimbursement 500 euros home office allowance Gym subscription, Tax advice, and language course Salary range: 60,000 to 70,000 euros gross per year including holiday allowance Leaves policy Work from abroad possibility for one month per year Care, bereavement, maternity and paternity leaves 25 days paid vacation days plus Dutch national holidays Contract terms To begin with you will receive a fixed term contract (one year), after 6 months of your employment with us, after a feedback meeting with the team, there is a possibility of extending the contract The salary ranges mentioned in our Job Descriptions are base annual gross salaries including the 8% holiday allowance Find Jobs in Netherlands on Arbeitnow",
+  "skills": [
+   "IAM - Identix"
+  ],
+  "employment_type": "Mid, fulltime fixed term",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 47.5,
+  "matched_skills": [
+   "agile",
+   "devops",
+   "docker",
+   "linux",
+   "java",
+   "ci/cd",
+   "observability"
+  ],
+  "missing_skills": [
+   "iam",
+   "kubernetes",
+   "groovy",
+   "gitlab ci",
+   "monitoring",
+   "telecommunications",
+   "spark",
+   "dutch"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "1e8ce68f8042",
+  "extra": {
+   "salary_stated": true,
+   "salary_inr": 6440000,
+   "salary_lpa": 64.4,
+   "salary_text": "ce, and language course Salary range: 60,000 to 70,000 euros gross per year including holiday allowa",
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…a stronger Swisscom community - for example, culture lunches, fun quizzes, game nights and a lot more! Allowances Full relocation support (Housing, settling in, etc.) for you and your family 200 euros per month Telephone/internet allowance 275 euros per month contribution to health insurance 5…"
+   },
+   "semantic": 0.369,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong Java and DevOps background with cloud-native skills (Docker, Kubernetes) and experience in observability, aligning with the core technical requirements.",
+    "gaps": "Lacks specific experience with Ping Identity IAM solutions, Groovy scripting, GitLab CI, and telecommunications context."
+   },
+   "is_mnc": false,
+   "lpa": 64.4,
+   "lpa_kind": "stated",
+   "lpa_source": "the posting",
+   "pay_bonus": 8.0,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Swisscom%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Rotterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Swisscom%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Rotterdam%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Swisscom%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Rotterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Swisscom%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Rotterdam%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Swisscom%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Rotterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Swisscom%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Rotterdam%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Swisscom%22%20%28%22Senior%20engineer%22%29%20%22Rotterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Swisscom%22%20%28%22Senior%20engineer%22%29%20%22Rotterdam%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "linkedin",
+  "source_name": "LinkedIn",
+  "title": "(Junior) iOS Engineer",
+  "company": "Scalable Capital",
+  "url": "https://www.linkedin.com/jobs/view/4483537784",
+  "country": "DE",
+  "location": "Munich, Bavaria, Germany",
+  "remote": null,
+  "posted": "2026-12-07",
+  "posted_at": "2026-12-07T10:56:17.287241+00:00",
+  "posted_raw": "3 hours ago",
+  "salary": "ady entrusted more than €50 billion to the platform. Founded in 2014, Scalable Capital now empl",
+  "snippet": "Scalable Capital is a leading digital investment and banking platform with a full banking licence, empowering people across Europe to shape their own finances. Scalable Broker makes it easy and affordable for clients to invest professionally in stocks, ETFs, cryptocurrencies, and derivatives, as well as set up savings plans. Scalable Wealth, the digital wealth management service, offers clients pr",
+  "description": "Scalable Capital is a leading digital investment and banking platform with a full banking licence, empowering people across Europe to shape their own finances. Scalable Broker makes it easy and affordable for clients to invest professionally in stocks, ETFs, cryptocurrencies, and derivatives, as well as set up savings plans. Scalable Wealth, the digital wealth management service, offers clients professional investment in ETF portfolios, and is also adopted as a white-label solution by banks and other B2B partners. The company’s offerings are rounded off by attractive interest rates, loans, and private equity. With the European Investor Exchange, Scalable Capital offers an exchange specifically for retail investors. Over one million clients have already entrusted more than €50 billion to the platform. Founded in 2014, Scalable Capital now employs over 700 people across Munich, Berlin, Vienna, Milan, and London. Together with the founding and management team, including Erik Podzuweit and Florian Prucker, they are working on a new generation of financial services. Visit our finance blog or check out our Social Media channels to find out what our Expert Teams have to say. Our Company Values guide us every day in how we work and collaborate. To learn more about them, you can find our values here (English). Job Description Work alongside a highly motivated team of software engineers and academics to help build products that make complex topics like investing more accessible to our users Contribute to the design and implementation of user interfaces and features on iOS Learn to take ownership of parts of the app and gradually grow responsibility across the full development lifecycle Collaborate closely with engineers, product managers, and designers to deliver high-quality user experiences Experiment with iOS technologies and best practices, supported by experienced team members Write clean, testable, and well-documented code, with a strong focus on quality and security Continuously improve your technical skills and stay curious about developments in the iOS ecosystem Qualifications A University degree in a relevant field of study (e.g. computer science, engineering, natural sciences, etc.) or a comparable qualification Hands-on experience in iOS development, including initial experience in a professional setting (such as internships or working student roles), in addition to academic or personal projects.) Familiarity with Swift and the iOS SDK, and basic experience with UIKit and Auto Layout Motivation to learn modern iOS development practices and deepen your understanding of the platform Solid analytical thinking and an interest in understanding both technical and product-related problems Interest in building great user experiences and learning how to implement custom UI components Good communication skills and an openness to ask questions, give feedback, and learn from others Fluent in English, both in writing and reading, German is a plus Ability and motivation to quickly pick up new concepts and adapt to changes in the iOS ecosystem Curiosity about other technology stacks and platforms beyond iOS Prior Fintech experience is not required, but interest in investing or digital finance is a plus. Ideally, you are curious about or already a customer of Scalable Capital Additional Information Be part of one of the fastest-growing and most visible Fintech startups in Europe, creating innovative services that have a substantial impact on the lives of our customers Work with an international, diverse, inclusive, and ever-growing team that loves creating the best products for our clients Be productive with the latest hardware and tools Learn and grow by joining our in-house knowledge sharing or career development sessions and spending your individual Education Budget Learn and experience German culture first hand by joining our free German language classes International relocation support is provided if required Opportunity to work from abroad Benefit from an attractive compensation package and from the company pension scheme Monthly contribution of 50% for the ‘Deutschland Jobticket’ Say goodbye to order commissions and say hello to your complimentary subscription of Scalable Capital's PRIME+ Broker Enjoy flexible and discounted sports activities with Urban Sports Club",
+  "skills": [],
+  "employment_type": "Full-time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "junior",
+  "fit": "fit",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 43.5,
+  "matched_skills": [
+   "german",
+   "english"
+  ],
+  "missing_skills": [
+   "ios",
+   "fintech",
+   "swift",
+   "uikit"
+  ],
+  "also_on": [],
+  "query": "engineer",
+  "id": "li4483537784",
+  "extra": {
+   "linkedin_id": "4483537784",
+   "seniority_level": "Entry level",
+   "details_fetched": true,
+   "salary_stated": true,
+   "salary_inr": 9568000,
+   "salary_lpa": 95.7,
+   "salary_text": "ady entrusted more than €50 billion to the platform. Founded in 2014, Scalable Capital now empl",
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…Budget Learn and experience German culture first hand by joining our free German language classes International relocation support is provided if required Opportunity to work from abroad Benefit from an attractive compensation package and from the company pension scheme Monthly…"
+   },
+   "semantic": 0.315,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong backend experience with Kafka, PostgreSQL, and AWS aligns well with the technical skills required for iOS development.",
+    "gaps": "Lacks specific iOS/Swift experience and fintech background."
+   },
+   "is_mnc": false,
+   "lpa": 95.7,
+   "lpa_kind": "stated",
+   "lpa_source": "the posting",
+   "pay_bonus": 8.0,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Scalable%20Capital%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Munich%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Scalable%20Capital%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Munich%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Scalable%20Capital%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Munich%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Scalable%20Capital%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Munich%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Scalable%20Capital%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Munich%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Scalable%20Capital%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Munich%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Scalable%20Capital%22%20%28%22Senior%20engineer%22%29%20%22Munich%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Scalable%20Capital%22%20%28%22Senior%20engineer%22%29%20%22Munich%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Propulsion Engineer - Components",
+  "company": "The Exploration Company",
+  "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/propulsion-engineer-components-bordeaux-420192",
+  "country": "DE",
+  "location": "Bordeaux, France",
+  "remote": false,
+  "posted": "2026-12-06",
+  "posted_at": "2026-12-06T18:40:24+00:00",
+  "posted_raw": 1796582424,
+  "salary": "",
+  "snippet": "Here at The Exploration Company, we are building spacecraft for humanity. As a Propulsion Engineer - Components , you will own the technical follow-up of suppliers and manufacturing partners providing assigned secondary components for a cryogenic rocket engine. These components may include sensors, valves, actuators, mechanisms, or instrumentation hardware supporting the engine. You will be respon",
+  "description": "Here at The Exploration Company, we are building spacecraft for humanity. As a Propulsion Engineer - Components , you will own the technical follow-up of suppliers and manufacturing partners providing assigned secondary components for a cryogenic rocket engine. These components may include sensors, valves, actuators, mechanisms, or instrumentation hardware supporting the engine. You will be responsible for ensuring that assigned components are technically mature, tested, qualified, delivered, integrated, and ready to support engine's development and operations. You will work closely with systems engineering, subsystems (pumps, thrust chamber, engine controller), avionics, program management, procurement, quality, PA, supplier quality, AIT/MAIT, test, materials and processes, safety, operations, and the relevant suppliers or manufacturing partners. Key Responsibilities Own the technical follow-up of assigned components during the whole steps from concept to qualification Provide hands-on technical support for component design and industrialization, including trade-offs, interface definition, CAD and drawing reviews, design-for-manufacture and assembly, and resolution of technical issues during build and integration. Define and maintain the technical baseline for each component, including requirements, interfaces, standards, verification approach, acceptance criteria, configuration, and open technical points. Maintain a system-level view of component interfaces and constraints , including mechanical, fluidic, thermal, electrical, command, sensing, cleanliness, materials compatibility, safety, operations, and integration aspects. Define and drive development, qualification, acceptance, and integration test strategies , including test objectives, setups, instrumentation, procedures, readiness reviews, execution, data analysis, and closure of findings. Review test results and supplier evidence to confirm performance, robustness, lifetime, environmental, interface, safety, production-repeatability, and other applicable requirements are met. Define and review relevant test campaigns , including functional performance, leakage, pressure and flow behavior, response time, actuation, thermal and vibration environments, EMC, cleanliness, lifecycle performance, fault conditions, and production repeatability. Lead the technical interface with suppliers, manufacturing partners, special-process providers, and test houses , including review of deliverables, drawings, analyses, procedures, inspection evidence, deviations, non-conformances, and test packages. Identify, communicate, and manage technical risks, anomalies, and corrective actions , including performance shortfalls, leakage, response issues, cleanliness and materials concerns, lifetime limitations, weak evidence, production variability, delivery risks, and integration constraints. Support Engine MAIT/AIT, integration, testing, and operations preparation , including readiness reviews, setup and instrumentation reviews, procedure reviews, test execution, troubleshooting, data assessment, recovery or retest decisions, and the capture of component limitations, monitoring needs, failure responses, and operational constraints. What We Would Love To See From You Engineering background in aerospace, mechanical, propulsion, fluids, electrical, instrumentation, or a related discipline, with experience in spacecraft, launch vehicles, industrial systems, or other safety-critical hardware. Experience designing and developing hardware, including CAD, drawings, design reviews, manufacturing, assembly, integration, materials, tolerances, and applicable standards. Experience managing the technical follow-up of suppliers and manufacturing partners through development, testing, qualification, delivery, integration, and anomaly resolution. Practical knowledge of component requirements, interfaces, verification, qualification, acceptance testing, failure modes, root-cause investigation, and component- or system-level test campaigns. Experience supporting AIT or equivalent integration and test activities, and the ability to assess the robustness of designs, manufacturing processes, test approaches, and supplier evidence. Familiarity with applicable component standards, design practices, drawings, tolerances, materials, manufacturing processes, and aerospace or industrial standards. Ability to work across disciplines, maintain ownership of technical topics, and communicate effectively with engineering, procurement, quality, MAIT/AIT, test, program, suppliers, manufacturing partners, and operations. Fluency in English; French and/or German are advantageous. Skills and Behaviors You keep the technical position clear even when ownership, supplier evidence, schedule, or integration constraints are messy. You judge component decisions by their spacecraft mission, safety, integration, cost, and schedule impact. You make assumptions, evidence gaps, weak test results, open points, deviations, and emerging risks visible early. You use testing and objective evidence to drive decisions, while remaining pragmatic about development speed and available resources. You balance fast development with configuration, manufacturing, cleanliness, verification, qualification, and safety discipline. You are comfortable going into the detail of a component, its interfaces, its test data, and its failure modes while keeping sight of the overall vehicle. You build trust with suppliers, partners, engineers, and leadership through facts, clear decisions, and follow-through. Why you should join us! What makes us special here at The Exploration Company and why we think you will enjoy working here is: We’re Agile - we make decisions fast whilst keeping our goals and systems in mind We’re Open and Collaborative - we are transparent about risks and obstacles, so that we can cooperate to overcome them We have a lot of Fun - we refuel our energy knowing we are democratising space. It’s a wonderful and rare opportunity, are YOU up for the challenge? We'd love to hear from you if you wish to be a part of our journey. Please submit your CV now for immediate consideration and we will be in touch shortly. The Exploration Company is an equal opportunity employer and values diversity. We do not discriminate based on race, religion, colour, national origin, gender, sexual orientation, age, marital status or disability status. Relocation assistance is provided for those willing to relocate including visa sponsorship where applicable. All offers are contingent upon the successful completion of a background check, which will be subject to the country, role, and project you applied for. By submitting your application, you acknowledge and agree that any offer of employment may be conditional upon successful condition of this check. The Exploration Company partners with Zinc Work Limited located in the UK (Zinc), a third-party provider, to ensure this process as efficient and transparent as possible. If applicable, you will receive an email from Zinc upon acceptance of your offer with a link to a secure portal where you can provide the required information to Zinc. Find Jobs in France on Arbeitnow",
+  "skills": [
+   "US & Future Programs"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 29.4,
+  "matched_skills": [
+   "english",
+   "german",
+   "agile"
+  ],
+  "missing_skills": [
+   "data analysis",
+   "monitoring",
+   "french",
+   "team leadership"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "40bf683bd6c9",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "yes",
+    "evidence": "…Relocation assistance is provided for those willing to relocate including visa sponsorship where applicable.…"
+   },
+   "semantic": 0.009,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong backend experience with Kafka, PostgreSQL, and AWS aligns with the technical requirements for spacecraft components. However, the candidate lacks direct experience in cryogenic environments, manufacturing, or aerospace testing, which",
+    "gaps": "Missing direct experience in cryogenic environments, manufacturing, and aerospace testing."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22The%20Exploration%20Company%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Bordeaux%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22The%20Exploration%20Company%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Bordeaux%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22The%20Exploration%20Company%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Bordeaux%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22The%20Exploration%20Company%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Bordeaux%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22The%20Exploration%20Company%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Bordeaux%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22The%20Exploration%20Company%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Bordeaux%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22The%20Exploration%20Company%22%20%28%22Senior%20engineer%22%29%20%22Bordeaux%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22The%20Exploration%20Company%22%20%28%22Senior%20engineer%22%29%20%22Bordeaux%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "HIL Engineer — Huracan Rocket Engine",
+  "company": "The Exploration Company",
+  "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/hil-engineer-huracan-rocket-engine-bordeaux-61372",
+  "country": "DE",
+  "location": "Bordeaux, France",
+  "remote": false,
+  "posted": "2026-12-06",
+  "posted_at": "2026-12-06T18:40:24+00:00",
+  "posted_raw": 1796582424,
+  "salary": "",
+  "snippet": "Here at The Exploration Company, we are building spacecraft for humanity. About the role The Exploration Company is developing Huracan, a cryogenic rocket engine. The engine integrates e-pumps, power electronics, valves, embedded software, and control systems. We are seeking a Hardware-in-the-Loop Engineer to develop and operate HIL platforms for verifying the ECU, PDU, Valve Controller, inverter,",
+  "description": "Here at The Exploration Company, we are building spacecraft for humanity. About the role The Exploration Company is developing Huracan, a cryogenic rocket engine. The engine integrates e-pumps, power electronics, valves, embedded software, and control systems. We are seeking a Hardware-in-the-Loop Engineer to develop and operate HIL platforms for verifying the ECU, PDU, Valve Controller, inverter, electric pumps, and associated software. You will connect real hardware to real-time simulations, automate testing and data analysis, and develop emulator hardware for sensors, actuators, interfaces, and subsystem behaviour. You will verify nominal and fault conditions while ensuring test repeatability, traceability, and early fault detection. You will work closely with propulsion, embedded-software, power-electronics, control-systems, and hardware engineers to validate Huracan from simulation through laboratory testing. Key responsibilities Design, build, and maintain the HIL test environment for our engine propulsion system, from engine controller board level up to the integrated propulsion subsystem Define and implement the hardware and software architecture of the propulsion HIL bench, including signal conditioning, load and fault-insertion hardware, and real-time targets Integrate real-time plant models (e.g., feed system, valves, pumps and motors, combustion chamber, thermal behaviour) into NI VeriStand and close the loop with the engine control unit Emulate and simulate the sensors the controller depends on (e.g., pressure transducers, thermocouples and RTDs, flow meters, position and speed feedback) with flight-representative electrical characteristics Emulate or integrate actuators and power electronics, such as valve drivers, motor inverters, igniters, and their control units, as real hardware, electrical loads, or models Develop LabVIEW-based applications for desktop and real-time platforms (e.g., PXI, cRIO), including custom devices and bus interfaces (e.g., CAN, RS-422/485, Ethernet) Implement fault injection at the electrical and model level to verify engine start-up, shutdown, and abort sequences as well as FDIR behaviour Support test execution, data acquisition, logging, and automated reporting during verification campaigns Validate and correlate simulation models against component-level and engine test data together with the propulsion team Create and maintain technical documentation, including architecture specifications, interface definitions, model and code documentation, and user guides Debug and troubleshoot across the bench, the models, and the unit under test, and continuously improve the test platform You will be in charge of Delivering a robust and scalable HIL platform whose models, I/O configuration, and test sequences can be reused across engine configurations and projects Running control loops and plant models deterministically at the rates the engine controller requires, using NI hardware, LabVIEW RT, and FPGA where timing demands it Defining test automation workflows using NI TestStand and integrating them into the propulsion and system-level verification process Coordinating closely with propulsion, avionics, and flight software engineers to ensure requirements traceability and test coverage Keeping models, bench hardware, and test software under configuration control so that every test run is reproducible Contributing to the continuous evolution of our HiL infrastructure, with an emphasis on performance, reliability, and maintainability Ensuring all solutions meet space-grade quality and safety standards, aligned with project requirements Must-Have Skills and Qualifications Bachelor’s or Master’s degree in Electrical Engineering, Aerospace Engineering, Control Engineering, Computer Science, or a related field Hands-on experience building and operating HIL test benches for closed-loop control systems (e.g., engine, motor, or actuator controllers) Proficiency in LabVIEW, including desktop and real-time application development Hands-on experience with NI VeriStand in real-time test environments, including integration of simulation models (e.g., Simulink, FMU, or C/C++) Experience emulating sensors and actuators at the electrical level (e.g., analog, thermocouple/RTD, frequency and PWM, discrete I/O) and working with motor drives or inverters Familiarity with NI TestStand for test automation and execution management Solid understanding of test platform architectures, hardware/software integration, and real-time systems Strong debugging and troubleshooting skills, with a structured and methodical approach Ability to write and integrate Python scripts to extend test workflows or support automation tasks Nice-to-Have Experience with LabVIEW FPGA, for example for high-speed sensor emulation or motor and inverter simulation Background in liquid rocket propulsion or in fluid and thermal system modelling Experience with fault-insertion hardware and FDIR verification Familiarity with ECSS standards or equivalent aerospace standards such as DO-178C Experience supporting engine or integrated system test campaigns Why you should join us! What makes us special here at The Exploration Company and why we think you will enjoy working here is: We’re Agile - we make decisions fast whilst keeping our goals and systems in mind We’re Open and Collaborative - we are transparent about risks and obstacles, so that we can cooperate to overcome them We have a lot of Fun - we refuel our energy knowing we are democratising space. It’s a wonderful and rare opportunity, are YOU up for the challenge? We'd love to hear from you if you wish to be a part of our journey. Please submit your CV now for immediate consideration and we will be in touch shortly. The Exploration Company is an equal opportunity employer and values diversity. We do not discriminate based on race, religion, colour, national origin, gender, sexual orientation, age, marital status or disability status. Relocation assistance is provided for those willing to relocate including visa sponsorship where applicable. All offers are contingent upon the successful completion of a background check, which will be subject to the country, role, and project you applied for. By submitting your application, you acknowledge and agree that any offer of employment may be conditional upon successful condition of this check. The Exploration Company partners with Zinc Work Limited located in the UK (Zinc), a third-party provider, to ensure this process as efficient and transparent as possible. If applicable, you will receive an email from Zinc upon acceptance of your offer with a link to a secure portal where you can provide the required information to Zinc. Find Jobs in France on Arbeitnow",
+  "skills": [
+   "US & Future Programs"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 22.8,
+  "matched_skills": [
+   "test automation",
+   "agile"
+  ],
+  "missing_skills": [
+   "embedded",
+   "fpga",
+   "data analysis",
+   "logging",
+   "technical documentation",
+   "c++",
+   "python"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "4839266c48a1",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "yes",
+    "evidence": "…Relocation assistance is provided for those willing to relocate including visa sponsorship where applicable.…"
+   },
+   "semantic": 0.168,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong background in distributed systems, real-time data processing, and embedded software verification using Kafka, PostgreSQL, and AWS. Experience with HIL platforms and fault injection aligns well with the role's focus on simulation and ",
+    "gaps": "Lacks direct experience with FPGA, embedded C++, Python, or technical documentation required for this specific rocket engine HIL role."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22The%20Exploration%20Company%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Bordeaux%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22The%20Exploration%20Company%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Bordeaux%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22The%20Exploration%20Company%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Bordeaux%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22The%20Exploration%20Company%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Bordeaux%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22The%20Exploration%20Company%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Bordeaux%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22The%20Exploration%20Company%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Bordeaux%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22The%20Exploration%20Company%22%20%28%22Senior%20engineer%22%29%20%22Bordeaux%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22The%20Exploration%20Company%22%20%28%22Senior%20engineer%22%29%20%22Bordeaux%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Senior Accounts Payable Coordinator",
+  "company": "Karl Lagerfeld",
+  "url": "https://www.arbeitnow.nl/jobs/companies/karl-lagerfeld/senior-accounts-payable-coordinator-amsterdam-hq-north-holland-376068",
+  "country": "DE",
+  "location": "Amsterdam (HQ), North Holland",
+  "remote": false,
+  "posted": "2026-12-07",
+  "posted_at": "2026-12-07T03:07:10+00:00",
+  "posted_raw": 1796612830,
+  "salary": "",
+  "snippet": "ABOUT THE BRAND At Karl Lagerfeld, we are driven by Karl’s mantra: “Embrace the present and invent the future.” Always contemporary and forward-looking, the House of KARL LAGERFELD shares the creative vision and design aesthetic of its iconic founder, Karl Lagerfeld. We are the only fashion house that carries Karl’s name on its door and we strive to live up to this responsibility in everything we",
+  "description": "ABOUT THE BRAND At Karl Lagerfeld, we are driven by Karl’s mantra: “Embrace the present and invent the future.” Always contemporary and forward-looking, the House of KARL LAGERFELD shares the creative vision and design aesthetic of its iconic founder, Karl Lagerfeld. We are the only fashion house that carries Karl’s name on its door and we strive to live up to this responsibility in everything we do, every day, with the utmost joy and passion. Our headquarters in Paris and in Amsterdam are home to a highly diverse and driven team of KARL family members that hail from over 35 countries. Together, we aim to create meaningful stories and product concepts that connect to Karl’s world and iconic attributes. Women’s & Men's ready-to-wear, bags, small leather goods, swimwear and underwear are managed directly from our Amsterdam headquarters, while other categories, including footwear, fragrances, eyewear and more, are developed with best-in-class licensing partners. We connect with our consumers on multiple levels, ensuring that our online and offline approach goes hand in hand. We thrive to maximize consumer engagement via more than 200 KL stores worldwide, our premium wholesale partners, and our strong digital footprint, spearheaded by our karllagerfeld.com and 35 countries. Our digital channels currently represent more than 30% of our overall full-price business. We are a dynamic, fast-growing and inclusive company built on professionalism and strong values. At KARL LAGERFELD we’re committed to working toward the highest standards of sustainability and integrity across all areas of our business,. In 2019, KARL LAGERFELD joined as a founding member of the Fashion Pact, a global sustainability initiative seeking to transform the fashion industry through objectives in three areas: climate, biodiversity and ocean protection. THE ROLE Are you looking to join a dynamic, fast-growing international fashion and retail company? We are seeking an experienced and detail-oriented Senior Accounts Payable Coordinator to support our Finance team. This role is responsible for managing the end-to-end accounts payable process, ensuring timely and accurate invoice processing, payment execution, vendor management, and compliance with internal controls. The ideal candidate has experience working with Finance ERP, Medius AP Automation, and possesses a solid understanding of the Purchase Order (PO) lifecycle within a retail environment. You will thrive in a fast-paced international setting, demonstrate strong organizational skills, and maintain a high level of accuracy and professionalism. Reporting directly to the Accounts Payable Team Lead, you will play a key role in supporting the financial operations of the business. KEY RESPONSIBILITIES: Invoice Processing & Vendor Management • Process supplier invoices accurately and efficiently through Medius and M3, ensuring compliance with company policies and procedures. • Perform thorough validation of invoice documentation and coding, allocating costs to the correct financial dimensions, entities, and cost center. • Monitor and manage invoice workflows, ensuring timely approvals and resolution of exceptions. • Maintain vendor master data, including the creation, modification, and validation of supplier records. • Develop and maintain strong relationships with external vendors and internal stakeholders. Purchase Order Management • Review and validate invoices against approved Purchase Orders and Goods Receipts. • Investigate and resolve PO-related discrepancies, including price variances, quantity mismatches, and missing receipts. • Work closely with Procurement, Retail Operations, and business stakeholders to ensure adherence to the Purchase-to-Pay (P2P) process. • Support continuous improvement of PO compliance and invoice automation processes. Payments & Cash Management • Prepare and process weekly payment runs, including both batch and manual payments, ensuring adherence to agreed payment terms. • Respond promptly to supplier inquiries regarding payment status and account reconciliations. • Record and reconcile bank transactions accurately within the accounting system. Reconciliations & Controls • Perform regular supplier statement reconciliations and proactively resolve discrepancies. • Monitor AP aging balances and follow up on outstanding items to ensure timely resolution. • Support month-end and year-end closing activities related to accounts payable. • Ensure compliance with internal controls, financial policies, and audit requirements. • Assist with internal and external audits by providing supporting documentation and responding to audit requests. Team & Administrative Support • Manage shared Accounts Payable mailboxes, ensuring effective communication and timely handling of requests. • Process employee expense claims in accordance with company policies and approval procedures. • Contribute to the continuous improvement of Accounts Payable processes and finance operations. • Support day-to-day Finance department activities as required. THE PROFILE: Experience & Knowledge • Minimum 3-4 years of Accounts Payable experience, preferably within an international retail, fashion, or consumer goods environment. • Hands-on experience with M3 ERP and Medius AP Automation is highly preferred. • Strong understanding of the Purchase-to-Pay (P2P) process, including Purchase Orders, Goods Receipts, and invoice matching. • Good knowledge of European VAT regulations and invoice compliance requirements. • Experience with vendor reconciliations, payment processing, and month-end activities. Education • Bachelor's degree in Finance, Accounting, Business Administration, or a related field. • Relevant accounting or Accounts Payable certifications are considered an advantage. Skills & Competencies • Strong analytical skills with exceptional attention to detail and accuracy. • Ability to prioritize workload effectively and meet deadlines in a fast-paced environment. • Excellent communication and stakeholder management skills. • Strong problem-solving capabilities and proactive mindset. • Professional integrity with a commitment to confidentiality and compliance. • Proficient in Microsoft Office applications, particularly Excel. • Fluent in English, both written and spoken; Spanish is a plus. What We Offer • The opportunity to work for globally recognized fashion and lifestyle brand. • A collaborative and international working environment. • Career development opportunities within a growing organization. • Exposure to end-to-end finance operations and continuous process improvement initiatives. Please note that due to the high volume of applications, only candidates selected for further consideration will be contacted. If your application is successful, our Talent Acquisition team will contact you within three weeks. Why #TEAMKARL? (HQ) · Learning and development courses/training · Opportunity to make an impact · Remote working arrangements · Relocation allowance · Bonus holidays · Working in the heart of Amsterdam · Brand discounts · And exclusive sample sales only for #TEAMKARL JOIN #TEAMKARL The collective vision of KARL LAGERFELD is to be the most connected global designer brand, inspiring consumers through luxury collections and immersing them in the World of KARL. If you are interested in joining #TEAMKARL, we invite you to submit your application today. At #TEAMKARL, everyone can give their opinion, grow in their career, and be part of a genuinely caring and inclusive team. We welcome people from all backgrounds, with different perspectives, ideas, and experiences to work with us. IMPORTANT NOTICE REGARDING JOB POSTINGS Please be advised that all legitimate job opportunities at KARL LAGERFELD are published exclusively on our official careers page and on selected partner platforms that redirect directly to our career site. We strongly recommend that applicants only apply through our verified channels and remain vigilant against unofficial job offers. KARL LAGERFELD will never request any form of payment during the recruitment process. If you come across suspicious job postings or receive unexpected communication about a position, please contact us immediately at ----- Find Jobs in Netherlands on Arbeitnow",
+  "skills": [
+   "Finance"
+  ],
+  "employment_type": "Full-Time",
+  "exp_min": 3.0,
+  "exp_max": 4.0,
+  "seniority": "senior",
+  "fit": "stretch",
+  "exp_class": "C",
+  "exp_class_label": "STRETCH OPPORTUNITY",
+  "freshness": "Very fresh",
+  "relevance": 0.7,
+  "score": 21.4,
+  "matched_skills": [
+   "english"
+  ],
+  "missing_skills": [
+   "payments",
+   "stakeholder management",
+   "spanish"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "a7baaf1a8987",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…(HQ) · Learning and development courses/training · Opportunity to make an impact · Remote working arrangements · Relocation allowance · Bonus holidays · Working in the heart of Amsterdam · Brand discounts · And exclusive sample sales only for #TEAMKARL JOIN #TEAMKARL The collective vision of…"
+   },
+   "semantic": 0.0,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong Java/Cloud experience and technical skills align with the role's focus on ERP systems and financial compliance.",
+    "gaps": "Lacks direct AP/Finance ERP experience and payment processing knowledge."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Karl%20Lagerfeld%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Amsterdam%20%28HQ%29%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Karl%20Lagerfeld%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Amsterdam%20%28HQ%29%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Karl%20Lagerfeld%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Amsterdam%20%28HQ%29%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Karl%20Lagerfeld%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Amsterdam%20%28HQ%29%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Karl%20Lagerfeld%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Amsterdam%20%28HQ%29%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Karl%20Lagerfeld%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Amsterdam%20%28HQ%29%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Karl%20Lagerfeld%22%20%28%22Senior%20engineer%22%29%20%22Amsterdam%20%28HQ%29%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Karl%20Lagerfeld%22%20%28%22Senior%20engineer%22%29%20%22Amsterdam%20%28HQ%29%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "ML Research Engineer (Audio)",
+  "company": "ai-coustics",
+  "url": "https://www.arbeitnow.com/jobs/companies/ai-coustics/ml-research-engineer-audio-berlin-186673",
+  "country": "DE",
+  "location": "Berlin",
+  "remote": false,
+  "posted": "2026-12-07",
+  "posted_at": "2026-12-07T13:00:57+00:00",
+  "posted_raw": 1796648457,
+  "salary": "",
+  "snippet": "Voice is becoming the primary interface for technology. For the first time in history, we can use natural language to control and interact with our devices, services, and applications, and we're only at the beginning of the adoption of Voice and Physical AI across industries. Current voice interactions, however, still lack a fundamental human skill: nuanced understanding of audio scenes and enviro",
+  "description": "Voice is becoming the primary interface for technology. For the first time in history, we can use natural language to control and interact with our devices, services, and applications, and we're only at the beginning of the adoption of Voice and Physical AI across industries. Current voice interactions, however, still lack a fundamental human skill: nuanced understanding of audio scenes and environments. Navigating complex auditory scenes, distinguishing between multiple voices, or focusing on a main speaker are all part of the challenge of \"teaching machines to hear like human beings.\" At ai-coustics, we're building the audio intelligence layer and developer tooling to enable more robust and intelligent voice agents and Physical AI applications. Today, Voice AI companies like PolyAI, LiveKit, Telnyx, AssemblyAI or Telli use our SDK to prepare their agents for real-world acoustic challenges. Our models power thousands of agents worldwide and process millions of hours each month. We are backed by leading early-stage investors including Connect Ventures, Partech, Inovia Capital, as well as angel investors from Hugging Face, DeepMind and Amazon with deep expertise in AI and developer infrastructure. These partners share our vision and are helping us build a world-class team operating with high levels of responsibility and velocity. We look for people who take ownership, think systemically, and want to solve challenging real-world problems in close collaboration with our customers. Role overview As an ML Research Engineer , you will own key parts of our model stack from research through production. You will design, train, evaluate and deploy models that run in real time and at scale. This is applied research for our customers' products: the goal is models that hold up in the real world, not only on public benchmarks. This is an on-site role in our Berlin office. The role End-to-end model development: Design, train and iterate on audio and speech models, including the last-mile R&D that turns a promising model into one customers can rely on. Data: Design data pipelines, create and curate training datasets, and check their quality and whether they fit the problem you're solving. Evaluation and benchmarking: Design metrics and evaluation datasets, together with our data team, that go far beyond standard benchmarks and reflect the real-world conditions our customers operate in. Deployment: Work with our engineering team to integrate models into our SDK, and make the trade-offs between quality, latency and compute that a real production setting demands. What we're looking for Turning needs into models: You can take a customer need, an observed failure mode or a new capability and turn it into a machine learning task: a model change, a tweaked training data pipeline or a new evaluation set. You don't stop at the borders of one ML discipline, and you keep asking whether we're working on the right thing. Audio ML expertise: You understand the audio modality and signal processing, and you have worked on at least one of speaker diarization, speaker recognition, source separation, target speaker extraction, speech enhancement, audio encoders, speech recognition, speech-to-speech or a related field. Hands-on experience: You bring several years of experience developing model architectures, creating custom training datasets, building novel evaluation pipelines and taking models to production. Research judgment: You keep up with the literature, read and implement papers quickly, and judge critically whether an idea is worth trying and how it fits the bigger picture. A PhD or publications are a plus, not a requirement. Modern ML engineering: You have a solid foundation in Python and PyTorch and have experience with cloud training, handling large datasets and modern experiment tracking. You use coding agents to supercharge your work and to build and improve tooling, while keeping codebases structured, experiments reproducible and documentation thorough. High ownership: You are driven, ambitious, curious and humble. You take full ownership of your work and move it forward without waiting for a detailed spec. Experience in a startup environment is a plus. Benefits Work on real-time audio infrastructure used by voice AI companies worldwide, at a rapidly growing startup backed by top investors. Competitive package with stock options, so you take part in the company's success. Small team, direct access to the founders and full ownership of your area. On-site in our Berlin office, with relocation support, and the trust to ship fast. World-class team of engineers and researchers with ample room for professional growth. Find Jobs in Germany on Arbeitnow",
+  "skills": [
+   "Data Scientist"
+  ],
+  "employment_type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 12.6,
+  "matched_skills": [],
+  "missing_skills": [
+   "artificial intelligence",
+   "machine learning",
+   "data pipelines",
+   "hugging face",
+   "python",
+   "pytorch"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "8f1834edb5e0",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…On-site in our Berlin office, with relocation support, and the trust to ship fast.…"
+   },
+   "semantic": 0.193,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Candidate has 2 years of backend experience with Kafka, PostgreSQL, and AWS, aligning with the ML Research Engineer's need for robust data pipelines and model deployment infrastructure.",
+    "gaps": "Lacks direct ML research experience, Python, PyTorch, and Hugging Face, which are critical for the role's focus on audio models and data pipelines."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22ai-coustics%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Berlin%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22ai-coustics%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Berlin%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22ai-coustics%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Berlin%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22ai-coustics%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Berlin%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22ai-coustics%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Berlin%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22ai-coustics%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Berlin%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22ai-coustics%22%20%28%22Senior%20engineer%22%29%20%22Berlin%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22ai-coustics%22%20%28%22Senior%20engineer%22%29%20%22Berlin%22"
+     }
+    }
+   }
+  }
+ }
+]
