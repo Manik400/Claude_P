@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-09T17:15:49Z",
+ "updated": "2026-12-09T19:21:45Z",
  "items": [
+  {
+   "id": "careers-20261209-192145-engineer-senior-software-developer-sse-s",
+   "kind": "careers",
+   "title": "engineer, senior software developer, SSE, SDE II, SDE 2, senior software engineer, software engineer II, software engineer 2, software engineer, software developer, backend engineer, backend developer, full stack engineer, full stack developer, frontend engineer, frontend developer, java developer, SWE, SDE, senior backend engineer, .NET developer, C# developer, spring boot developer, API developer",
+   "when": "2026-12-09T19:21:45Z",
+   "file": "data/careers/careers-20261209-192145-engineer-senior-software-developer-sse-s.json",
+   "bytes": 2812002,
+   "meta": {
+    "jobs": "4",
+    "relocation": "4",
+    "countries": "DE,AU",
+    "experience": "0-3",
+    "reloc_mode": "visa",
+    "days": "2",
+    "hours": "",
+    "min_salary": "12 LPA",
+    "list_sha": "ec840ae28566",
+    "list_count": "9110"
+   }
+  },
   {
    "id": "jobhunt-20261209-171549-engineer-senior-software-developer-sse-s",
    "kind": "jobhunt",
@@ -1920,26 +1940,6 @@
    "meta": {
     "jobs_file": "data/naukri/naukri-20261124-083405-naukri-openings-2026-11-24-run-2-early.jobs.json",
     "jobs": "77"
-   }
-  },
-  {
-   "id": "careers-20261123-162214-engineer-senior-software-developer-sse-s",
-   "kind": "careers",
-   "title": "engineer, senior software developer, SSE, SDE II, SDE 2, senior software engineer, software engineer II, software engineer 2, software engineer, software developer, backend engineer, backend developer, full stack engineer, full stack developer, frontend engineer, frontend developer, java developer, SWE, SDE, senior backend engineer, .NET developer, C# developer, spring boot developer, API developer",
-   "when": "2026-11-23T16:22:14Z",
-   "file": "data/careers/careers-20261123-162214-engineer-senior-software-developer-sse-s.json",
-   "bytes": 2811555,
-   "meta": {
-    "jobs": "5",
-    "relocation": "4",
-    "countries": "DE,AU",
-    "experience": "0-3",
-    "reloc_mode": "visa",
-    "days": "2",
-    "hours": "",
-    "min_salary": "12 LPA",
-    "list_sha": "ec840ae28566",
-    "list_count": "9110"
    }
   },
   {
