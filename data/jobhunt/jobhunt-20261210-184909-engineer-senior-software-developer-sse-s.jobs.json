@@ -1,0 +1,503 @@
+[
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Software Engineer - Forward Deployed Engineering",
+  "company": "Kaluza",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/kaluza/software-engineer-forward-deployed-engineering-bristol-429323",
+  "country": "DE",
+  "location": "Bristol, UK",
+  "remote": false,
+  "posted": "2026-12-10",
+  "posted_at": "2026-12-10T12:40:25+00:00",
+  "posted_raw": 1796906425,
+  "salary": "",
+  "snippet": "Software Engineer - Forward Deployed Engineering Location: Bristol (hybrid, two days a week in the office) Level: Engineer I – Engineer II Team: Engineering Contract: Permanent Reporting To: Software Engineering Manager Please note: This role requires an existing right to work in the UK. We can’t offer visa sponsorship, but we review sponsorship role by role, so keep an eye on our careers site for",
+  "description": "Software Engineer - Forward Deployed Engineering Location: Bristol (hybrid, two days a week in the office) Level: Engineer I – Engineer II Team: Engineering Contract: Permanent Reporting To: Software Engineering Manager Please note: This role requires an existing right to work in the UK. We can’t offer visa sponsorship, but we review sponsorship role by role, so keep an eye on our careers site for future opportunities. About Kaluza Kaluza is the Energy Intelligence Platform, turning energy complexity into seamless coordination. We help energy companies overcome today’s challenges while accelerating the shift to a clean, electrified future. Our platform orchestrates millions of real-time decisions across homes, devices, markets and grids. By combining predictive algorithms with human-centred design, Kaluza makes clean energy dependable, affordable and adaptive to everyday life. With teams across Europe, Asia and Australia, and a joint venture with Mitsubishi Corporation in Japan, we power leading companies including OVO, AGL and ENGIE, as well as innovators like Volvo and Volkswagen. The role You’ll join the Kaluza Technology community: a large team of product-focused and data-led Product and Platform Engineers working at serious scale. This role is in Forward Deployed Engineering, in FDE the client's problem is your problem, and you ship the solution alongside them, with a keen eye on making their day to day lives easier. Our ecosystem is diverse depending on the team, spanning TypeScript on AWS, Kotlin, and Scala, so we care more about how you think through a problem than which language you learned it in. As a Software Engineer you’ll work in a product team on real features from your first weeks: shaping them with product and design, building them, shipping them, and learning to run them in production, with support at every step. Engineers at Kaluza build with AI, and we mean that practically. From day one you’ll have paid access to Claude Code, with a budget we don’t ration, and we’ll teach you how we use it: planning work for agents, reviewing what they produce, and understanding every line that lands with your name on it. We care more about your judgement than your typing speed, and we’ll help you build both. What you’ll do Build real product features from your first weeks : pick up well-shaped work in a product team, grow into shaping it yourself, and see it through to production. Work across the stack over time : depending on the team you’ll work across the interface people use, the services behind it, and the APIs between them, in whatever stack your team runs. Build with AI coding agents, and understand what they produce : break work down so an agent can take it, review the result as carefully as a colleague’s PR, and be able to explain every line you merge. We’ll teach you our way of working with them. Learn the systems you run : instrument what you ship, watch how it behaves in production, and shadow the on-call rota before you join it. Stay close to the people who use what you build : a supplier’s operations team, a customer plugging in a car at night. Ask why, and bring what you learn back to the team. Improve how the team works : tests, checks, docs and shared context that make the next person’s job easier, including the agents’. What you’ll bring These are the foundations and habits we see in engineers who do well here. Nobody arrives with all of them, and the junior end of this role exists so people can grow into them. If you’re excited by the role and can see yourself here, apply. Essential Criteria Solid foundations in one part of a modern stack : TypeScript, JavaScript, Scala, Python or similar, from work, study or things you’ve built yourself, and an appetite to learn the rest. Curiosity about how systems fail : you’d rather find out why a service fell over than restart it, and you want to learn how to design for that. Comfort with code you didn’t write : you can read it, test it and explain what it does before you change it, whether a person or an agent wrote it. An interest in the people who use the product : you ask who it’s for and how you’ll know it worked. Clear writing : a PR description or a short note that a teammate (or an agent) could act on without asking you. The habit of learning out loud : you ask questions early, share what you learn, and give and take feedback well. Nice to have: Some experience with AI coding tools like Claude Code, Cursor, Copilot or similar but don’t worry if not, we’ll teach you our way of working with them over time. Our Values Five values guide how we work at Kaluza: Play to win : Collective pride in decarbonising energy at scale. Solve the real problem : Cutting through complexity to focus on real-world outcomes. Build trust every day : Consistency, transparency and doing what we say. Own the outcome : Full accountability, wins and setbacks, without ego. Go further together : Collaboration, respect and different perspectives. Our Perks Time off and family: 26 days’ holiday, plus 26 weeks’ full pay for new parents with no qualifying service period Health and security: Private medical insurance with virtual GP, life assurance, pension scheme, free mortgage advice and eye tests Pay and flexibility: Discretionary bonus, a Flex Fund of 5% [of salary] to spend on the benefits you want most, retail discounts through Perks at Work Growth and setup: Personal learning budget, home office budget Climate: Furthr, our climate action app Come as you are We want to meet people from all walks of life. The more inclusive we are, the better our work will be, and we recognise talent on merit and potential. If you’re excited about the role but don’t tick every box, we’d still love to hear from you. Find out more on our careers page and LinkedIn. Our Applicant Data Protection Policy is here. Find out more about working in Kaluza on our careers page and LinkedIn . Find more English Speaking Jobs in United Kingdom on Arbeitnow",
+  "skills": [
+   "Engineering"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 41.0,
+  "matched_skills": [
+   "typescript",
+   "data structures",
+   "aws",
+   "javascript",
+   "english"
+  ],
+  "missing_skills": [
+   "artificial intelligence",
+   "scala",
+   "kotlin",
+   "python"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "c06459bf8e16",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "visa",
+    "relocation": "unknown",
+    "visa": "yes",
+    "evidence": "…We can’t offer visa sponsorship, but we review sponsorship role by role, so keep an eye on our careers site for future opportunities.…"
+   },
+   "semantic": 0.269,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Candidate has strong AWS, TypeScript, and Java experience matching Kaluza's tech stack. Proven track record of shipping high-throughput features in production.",
+    "gaps": "Lacks specific AI/ML background and experience with Scala/Kotlin, which are core to Kaluza's mission."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Kaluza%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Bristol%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Kaluza%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Bristol%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Kaluza%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Bristol%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Kaluza%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Bristol%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Kaluza%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Bristol%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Kaluza%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Bristol%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Kaluza%22%20%28%22Senior%20engineer%22%29%20%22Bristol%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Kaluza%22%20%28%22Senior%20engineer%22%29%20%22Bristol%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Senior Engineer - Forward Deployed Engineering",
+  "company": "Kaluza",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/kaluza/senior-engineer-forward-deployed-engineering-london-247407",
+  "country": "DE",
+  "location": "London, UK",
+  "remote": false,
+  "posted": "2026-12-10",
+  "posted_at": "2026-12-10T12:40:25+00:00",
+  "posted_raw": 1796906425,
+  "salary": "",
+  "snippet": "Senior Engineer - Forward Deployed Engineering Location: Bristol, London or Edinburgh (hybrid, three days a week in the office) Level: Senior Engineer I - Senior Engineer II Team: Engineering Contract: Permanent Reporting To: Software Engineering Manager Please note: This role requires an existing right to work in the UK. We can’t offer visa sponsorship, but we review sponsorship role by role, so",
+  "description": "Senior Engineer - Forward Deployed Engineering Location: Bristol, London or Edinburgh (hybrid, three days a week in the office) Level: Senior Engineer I - Senior Engineer II Team: Engineering Contract: Permanent Reporting To: Software Engineering Manager Please note: This role requires an existing right to work in the UK. We can’t offer visa sponsorship, but we review sponsorship role by role, so keep an eye on our careers site for future opportunities. About Kaluza Kaluza is the Energy Intelligence Platform, turning energy complexity into seamless coordination. We help energy companies overcome today’s challenges while accelerating the shift to a clean, electrified future. Our platform orchestrates millions of real-time decisions across homes, devices, markets and grids. By combining predictive algorithms with human-centred design, Kaluza makes clean energy dependable, affordable and adaptive to everyday life. With teams across Europe, Asia and Australia, and a joint venture with Mitsubishi Corporation in Japan, we power leading companies including OVO, AGL and ENGIE, as well as innovators like Volvo and Volkswagen. The role You’ll join the Kaluza Technology community: a large team of product-focused and data-led Product and Platform Engineers working at serious scale. This role is in Forward Deployed Engineering, in FDE the client's problem is your problem, and you ship the solution alongside them, with a keen eye on making their day to day lives easier. Our ecosystem is diverse, spanning TypeScript on AWS, Kotlin, and Scala, so we index on product-minded problem solving over language purity. As a Senior Engineer you’ll own a slice of the product end-to-end, from the first design conversation to running it in production, and you’ll build it with AI coding agents as your default. We’re looking for someone whose judgement is worth more than their typing speed. Engineers at Kaluza build with AI, and we mean that practically. From your first day you’ll have paid access to Claude Code, with a budget we don’t ration, and MCP access to the systems you need. Our tooling and conventions are evolving quickly, and you’ll have a heavy hand in defining how we build moving forward. What you’ll do Own a slice of the product end to end: shape the problem with product and design, build the interface and the services behind it, ship it, and run it in production. Build across the stack: React/TypeScript front ends, TypeScript and Node.js services in a microservices architecture, GraphQL and REST APIs, all on AWS. Build with AI coding agents as your default : break work down so agents can execute it, direct them, review what they produce as carefully as a colleague’s PR, and maintain the tests and guardrails that let agent-written code merge safely. Stay close to the people who use what you build, a supplier’s operations team, a customer plugging in a car at night. Instrument what you ship so you can see how it’s used, and turn what you learn into shipped changes. Make good work the default: shape the codebase, conventions and automated checks so that agents and new teammates produce the right thing without anyone catching it in review. Mentor , review, and share what you know. What you’ll bring These are the practices and behaviours we see most in our top engineers and value deeply, but we don't expect everyone to tick every single box. If you're excited by the role and can see yourself thriving here, we’d love to hear from you. Ideally, you’ll have: Experience shipping production software : You bring real depth to either the front or back end of a modern stack, and an openness to stretch across both as you navigate our diverse ecosystem. A daily agentic development practice: You build with tools like Cursor or Claude Code, can walk us through work you’ve shipped this way, and review AI output as rigorously as a colleague’s PR. Able to navigate a complex, high-stakes domain: You keep complex energy logic legible across microservices, knowing exactly when to use REST/GraphQL versus decoupling with Kafka/SQS to prevent cascading failures. Cloud and operational ownership: You're comfortable deploying on major cloud platforms using shared tooling. You fully own your software in production, which includes participating in an out-of-hours on-call rota. Strong product sense: You relentlessly ask \"why\" before building, and can point to times when direct user feedback or metrics materially changed what you ultimately shipped. Clear written communication: You write specs, PR descriptions, and post-mortems with enough clarity and context that either a human teammate or an AI agent can immediately act on them. A multiplier for your team: You mentor peers and proactively shape how the team works; introducing conventions, checks, or shared context that makes everyone else’s output consistently better. Nice to have: you’ve built tooling around coding agents (MCP servers, skills, CI checks); experience in energy or another real-time, regulated domain. Our Values Five values guide how we work at Kaluza: Play to win: Collective pride in decarbonising energy at scale. Solve the real problem: Cutting through complexity to focus on real-world outcomes. Build trust every day: Consistency, transparency and doing what we say. Own the outcome: Full accountability, wins and setbacks, without ego. Go further together: Collaboration, respect and different perspectives. Our Perks Time off and family: 26 days’ holiday, plus 26 weeks’ full pay for new parents with no qualifying service period Health and security: Private medical insurance with virtual GP, life assurance, pension scheme, free mortgage advice and eye tests Pay and flexibility: Discretionary bonus, a Flex Fund of 5% [of salary] to spend on the benefits you want most, retail discounts through Perks at Work Growth and setup: Personal learning budget, home office budget Climate: Furthr, our climate action app Come as you are We want to meet people from all walks of life. The more inclusive we are, the better our work will be, and we recognise talent on merit and potential. If you’re excited about the role but don’t tick every box, we’d still love to hear from you. Find out more about working in Kaluza on our careers page and LinkedIn . Find more English Speaking Jobs in United Kingdom on Arbeitnow",
+  "skills": [
+   "Engineering"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "senior",
+  "fit": "stretch",
+  "exp_class": "C",
+  "exp_class_label": "STRETCH OPPORTUNITY",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 40.2,
+  "matched_skills": [
+   "typescript",
+   "aws",
+   "microservices",
+   "data structures",
+   "react",
+   "rest api",
+   "kafka",
+   "english"
+  ],
+  "missing_skills": [
+   "artificial intelligence",
+   "graphql",
+   "ai agents",
+   "kotlin",
+   "scala",
+   "node.js"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "fe3d915c4d95",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "visa",
+    "relocation": "unknown",
+    "visa": "yes",
+    "evidence": "…We can’t offer visa sponsorship, but we review sponsorship role by role, so keep an eye on our careers site for future opportunities.…"
+   },
+   "semantic": 0.218,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Candidate has 2 years of experience with Kafka, PostgreSQL, and AWS, matching the core stack. Strong focus on microservices, REST APIs, and React/TypeScript aligns with Kaluza's requirements.",
+    "gaps": "Lacks direct experience with AI agents, Kotlin, or Scala, which are critical for Kaluza's AI-driven engineering culture."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Kaluza%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Bristol%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Kaluza%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Bristol%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Kaluza%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Bristol%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Kaluza%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Bristol%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Kaluza%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Bristol%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Kaluza%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Bristol%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Kaluza%22%20%28%22Senior%20engineer%22%29%20%22Bristol%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Kaluza%22%20%28%22Senior%20engineer%22%29%20%22Bristol%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Senior Security Engineer",
+  "company": "Manychat",
+  "url": "https://www.arbeitnow.nl/jobs/companies/manychat/senior-security-engineer-amsterdam-netherlands-392062",
+  "country": "DE",
+  "location": "Amsterdam, Netherlands",
+  "remote": false,
+  "posted": "2026-12-10",
+  "posted_at": "2026-12-10T09:40:22+00:00",
+  "posted_raw": 1796895622,
+  "salary": "",
+  "snippet": "WHO WE ARE 🌍 Creating content that resonates is great — turning that attention into growth is even better. That's what Manychat does. Our AI-powered automations help creators and brands engage with audiences across Instagram, Messenger, WhatsApp, and TikTok — at the right moment, with the right message, minus the manual work. We're 400+ people across three continents behind the leading platform fo",
+  "description": "WHO WE ARE 🌍 Creating content that resonates is great — turning that attention into growth is even better. That's what Manychat does. Our AI-powered automations help creators and brands engage with audiences across Instagram, Messenger, WhatsApp, and TikTok — at the right moment, with the right message, minus the manual work. We're 400+ people across three continents behind the leading platform for conversational growth, with AI skills shaping how we build, how we work, and how we grow. WHO WE’RE LOOKING FOR 🌟 We’re looking for a Senior Security Engineer (Application Security) who builds protection into how Manychat is made. Your goal is to help engineering and product teams turn ambitious ideas into secure applications and keep them secure as they evolve. You work across engineering teams to shape security decisions throughout the product lifecycle. You help teams understand risks and build effective protections. You combine security reviews of product changes, technical designs, and help to code with reusable safeguards that make secure development part of everyday engineering. You’ll help secure our AI technologies built into manychat products. You'll build and orchestrate deterministic and AI-based security pipelines that turn product context into useful, validated feedback. You’re comfortable reading PHP and Python, reasoning about microservices and trust boundaries, and turning recurring findings into secure defaults, automated checks, and practical tools. Your work will also cover AI tools engineers use to build applications. You’ll combine deterministic checks, evaluated AI tools, and human judgment to give teams useful, pragmatic validated feedback. If you want your work to make every engineer’s next change safer, keep reading. WHAT YOU’LL DO 🚀 Lead security reviews and threat modelling. Work with product and engineering teams for important product and platform changes. Look at authentication, authorization, trust boundaries, sensitive data flows and business logic, and turn risks into practical controls with clear owners. Vulnerability Management: Build and drive a consistent approach to managing vulnerabilities across the organisation. Assess and prioritise findings, work with engineering teams to track fixes through verification, make risk acceptance decisions visible, and communicate the overall security posture to relevant stakeholders. Strengthen access controls. Improve authentication, authorization, roles and permissions, API security, service-to-service trust and tenant boundaries. Build safeguards that scale. Work with engineering teams to implement secure defaults, reusable patterns, tests and checks that prevent recurring classes of weaknesses. Follow improvements through adoption and verification. Make security review predictable. Define risk-based intake and clear criteria, go hands-on with complex or high-impact changes, and automate the routine ones. Build security into our SDLC. Improve GitHub and CI/CD security controls covering permissions, secrets, dependencies and artifact integrity. Build security for AI tools and applications. Secure the AI capabilities in our product and the AI tools our engineers use every day, like coding assistants, agents and MCP servers. Focus on data access, identity, tool permissions, untrusted inputs and generated outputs. Build and orchestrate security pipelines. Implement security pipelines that combine deterministic (Semgrep, GitHub Advanced Security (GHAS)) and AI-based checks with product context, triage and human review. Measure their quality and keep improving it. YOUR FUTURE TEAMMATES 👋 You’ll join Security team and work closely with product, platform and infrastructure engineers. We approach security as a way to enable business growth: understand the risk, offer a practical path forward, and help engineering teams build effective remediations. You’ll bring senior technical ownership while collaborating with colleagues who already work across application, infrastructure and corporate security. This is a cross-product engineering role, rather than a permanent assignment to one product team or a dedicated review queue. WHAT SUCCESS LOOKS LIKE 🎯 Product teams make informed security decisions early, with clear next steps and owners. Key access-control and trust-boundary rules live in reusable designs and tests, not only in review comments. Recurring vulnerabilities go down, and so does avoidable manual work. Security reviews scale. Engineers get clear, proportionate actions, and routine changes don’t wait for a manual review. AI tools and AI features have clear trust boundaries and proportionate access, with key abuse cases tested. Security pipelines give useful, validated feedback, and their quality improves over time. TO SHINE IN THIS ROLE 💥 You’ll need: Senior-level experience in application or product security at a cloud-native or SaaS company. Hands-on experience with security reviews across application, platform and product, including design reviews, threat modelling and code reviews. Strong knowledge of web applications and APIs, authentication and authorization, access models, tenant isolation and frontend–backend trust boundaries. Real engineering skills. You can read application code (we use PHP and Python), write maintainable code or automation, and work with engineers on fixes and tests. Experience building and running automated security checks with tools like Semgrep, GitHub Advanced Security (GHAS) or Snyk. Experience with vulnerability management: triaging findings and security reports, prioritizing them, and tracking fixes. Practical knowledge of source control and CI/CD security: permissions, workflow trust boundaries, secrets and supply-chain risks. An understanding of security risks in AI tools and AI-enabled applications, and of where AI-based scanners help and where they fall short. Good judgment on risk and delivery. You prioritize, say what’s uncertain, and don’t turn every recommendation into a release blocker. Clear communication and ownership across teams, even when responsibilities are still taking shape. It would be great if you have: Experience with cloud-native microservices and Kubernetes security. Built reusable authorization controls, security libraries or developer tooling. Shipped safeguards for AI coding tools, agents or MCP servers, or run AI-based security pipelines with measurable quality. Written custom static analysis rules and improved automated checks through feedback loops. Offensive security experience, such as pentesting, security research, bug bounties or open-source security work. It helps you write better rules and checks. A track record of helping engineers adopt security practices through docs, coaching or tooling. WHAT WE OFFER 🤗 We care deeply about your growth, well-being, and comfort: 🌍 Hybrid onboarding to start work remotely and relocation support for you and your family. 💙 Comprehensive health insurance for both you and your family. 📚 Professional development budget for conference tickets, online courses, and other relevant resources to help you grow. 🫶 Flexible benefits package: no one-size-fits-all perks here. You get a budget and you decide where it goes, from health and wellbeing to family and setting up your home office. 🪴 Hybrid work and generous, flexible time off — planned with your team, not rationed by a rigid quota. 🍽️ In-office perks, including free meals and snacks. 🤝 Company-funded sport activities, annual offsites and team-building events. 🤖 AI isn’t a perk here — it’s how we work. Claude, OpenAI, and more are on by default from day one, and we back teams in adopting whatever makes them faster. Manychat is an Equal Opportunity Employer. We’re committed to building a diverse and inclusive team. We do not discriminate against qualified employees or applicants because of race, color, religion, gender identity, sex, sexual preference, sexual identity, pregnancy, national origin, ancestry, citizenship, age, marital status, physical disability, mental disability, medical condition, military status, or any other characteristic protected by local law or ordinance. This commitment is also reflected through our candidate experience. If you have individual needs that may require an accommodation during the interview process, please indicate this in your application. We will do our best to provide assistance throughout your interview process to ensure you’re set up for success. By submitting my application I acknowledge that I have read and understood the company’s Candidate Privacy Statement available at Candidate Privacy Statement Find more English Speaking Jobs in Netherlands on Arbeitnow",
+  "skills": [
+   "Technology"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "senior",
+  "fit": "stretch",
+  "exp_class": "C",
+  "exp_class_label": "STRETCH OPPORTUNITY",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 29.8,
+  "matched_skills": [
+   "microservices",
+   "ci/cd",
+   "code review",
+   "english"
+  ],
+  "missing_skills": [
+   "artificial intelligence",
+   "php",
+   "python",
+   "application security",
+   "kubernetes",
+   "penetration testing",
+   "openai"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "cdc6b932fbd4",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…WE OFFER 🤗 We care deeply about your growth, well-being, and comfort: 🌍 Hybrid onboarding to start work remotely and relocation support for you and your family.…"
+   },
+   "semantic": 0.347,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong match in microservices, CI/CD, code review, and English communication. Stronger fit for backend security than AI/Python skills.",
+    "gaps": "Missing critical application security, AI/Python, and Kubernetes skills."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Manychat%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Manychat%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Amsterdam%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Manychat%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Manychat%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Amsterdam%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Manychat%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Manychat%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Amsterdam%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Manychat%22%20%28%22Senior%20engineer%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Manychat%22%20%28%22Senior%20engineer%22%29%20%22Amsterdam%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Senior Quality Engineer",
+  "company": "SKYTREE",
+  "url": "https://www.arbeitnow.nl/jobs/companies/skytree/senior-quality-engineer-amsterdam-497868",
+  "country": "DE",
+  "location": "Amsterdam, Noord-Holland, Netherlands",
+  "remote": false,
+  "posted": "2026-12-10",
+  "posted_at": "2026-12-10T15:31:16+00:00",
+  "posted_raw": 1796916676,
+  "salary": "",
+  "snippet": "We are Skytree Skytree enables a transition to a world with cleaner Air for everyone. We do this by developing and deploying smart technology that captures atmospheric carbon dioxide, enabling its use or storage to combat climate change and aid society and businesses around the world. Born out of the European Space Agency (ESA), we are a global team of highly talented scientists, engineers and bus",
+  "description": "We are Skytree Skytree enables a transition to a world with cleaner Air for everyone. We do this by developing and deploying smart technology that captures atmospheric carbon dioxide, enabling its use or storage to combat climate change and aid society and businesses around the world. Born out of the European Space Agency (ESA), we are a global team of highly talented scientists, engineers and business professionals, supported by an experienced management team. Our working culture is based on a dynamic and smart approach to business with an open and understanding attitude to others and a desire to expand the boundaries of what is possible. As we enter a new phase of growth, we are looking for a Senior Quality Engineer! Your role As Senior Quality Engineer you will be responsible for the quality process to control our product from the design, through production, logistics, final assembly and to final acceptance by the customer. You are the first point of contact for internal and external technical quality issues, whether they arise during product development, in production at our manufacturing partners, or at customer sites. You are responsible for all product-related quality documentation and for the final quality release of each product before it ships to the customer. Working closely with our Product Lifecycle Management (PLM) team, you ensure that our technical documentation and product data meet quality requirements, and you drive continuous improvement across the organization. This role reports to the Production Manager as part of the Operations department. You’ll make an impact by Fostering the development and implementation of standardized processes, methods and tools to improve efficiency and quality of activities performed. Being a key stakeholder during product definition and industrialization to ensure efficient manufacturing and maintenance of the product. Being the interface between Product Management, Product Engineering, Procurement and Manufacturing to ensure configuration control of the product definition. Translating our technical requirements to our supply partners. Exchanging Technical Product Data (TPD) with our partners. Evaluating and approving product-related quality documents. Managing product configuration and engineering change control in close collaboration with the PLM team. Managing nonconformities end to end – from reporting and root cause analysis to corrective and preventive actions (CAPA) and verification of effectiveness. Identifying process improvements and making proposals for implementation. Assisting the Procurement team with maintaining an Approved Supplier List as well as monitoring the performance of critical suppliers/partners. Performing internal and external audits and participating in risk assessments. Chairing the internal quality board, reporting on quality performance and driving follow-up on corrective and improvement actions. Keeping an end-to-end overview of the processes and evaluating the requirements of the different stakeholders. Overseeing the quality of the work performed and ensuring it meets established requirements and standards, including visual inspection of large custom-made assemblies delivered on site. Ensuring compliance with laws and regulations—such as building codes and safety standards—and reporting any potential hazards or risks. Support V&G (safety & health) coordination on deployment sites. Work with the appointed V&G coordinator at deployment sites to review the site V&G plan, verify contractor certifications per activity (VCA, NEN 3140, rigging, VVL, forklift, aerial work platform/hoogwerker), participate in safety rounds and permit-to-work, and close out HSE non-conformances through the NCR process. Maintain the FAT and SAT quality records in line with the Quality Management System (QMS), feeding supplier performance data into the CMO scorecard and quarterly business reviews (QBRs). Leading Factory Acceptance Tests (FAT) and Site Acceptance Tests (SAT) from a quality perspective. While our engineering and production teams execute the tests, you ensure they comply with Skytree's quality standards. This includes: Review and approve the FAT test plan and inspection checklists prepared by the module team before FAT execution. Review the contract manufacturer's (CMO's) FAT documentation package (test reports, material certificates, dimensional inspection, NDT, calibration certificates, weld records, pressure test records, photographic evidence) and identify gaps. Attend FAT on site at the CMO where required, based on the criticality of the module and the request from the Production Manager and responsible engineer and motivated to coach and develop a junior quality engineer. What we’re looking for Bachelor / MSc in Mechanical, Production engineering, industrial engineering or similar. Minimum 3-5 years of experience as a Quality or Manufacturing Engineer in an industrial or manufacturing environment, including supplier quality and acceptance testing (FAT/SAT). In-depth knowledge of quality tools and methods such as FMEA, control plans, first article inspection and supplier audits. Experience with ISO 9001 Quality Management System. Familiarity with European product compliance (e.g. CE marking, Machinery Directive/Regulation, Pressure Equipment Directive) and inspection of welded and pressure-bearing equipment is a plus. Solid understanding of Product Lifecycle Management (PLM) concepts and processes. Strong analytical and problem-solving skills, with experience in root cause analysis of product and process nonconformities (e.g. 8D, 5 Why). Experience with Google Workspace and Microsoft D365 or similar. Strong communication and interpersonal skills, engaging with all levels in the organization, from technical specialist to top management. You take initiative and look for better ways of working. You are based in, or willing to relocate to, the Netherlands, within commuting distance of Amsterdam. Willing to travel regularly to international suppliers and to spend around two days a week on site at our project locations in the Netherlands when projects are active. VCA-VOL certification. Familiarity with Dutch Arbobesluit Afdeling 5 and V&G-plan practice is a strong plus. Fluent in English; Dutch is a strong plus given on-site coordination with Dutch contractors. What you can expect Apart from working with great colleagues and a competitive package, you can also expect: A unique start-up environment offering organic professional and personal growth at one of the most innovative cleantech companies in Amsterdam! A diverse (38+ nationalities) and fun team to work with. Travel cost reimbursement (choose from an NS business card, lease bike, or 23ct p/km travel allowance). Recharge with 25 vacation days, plus a little extra when life throws something special your way. Enjoy the flexibility of hybrid work, with the option to work from home once a week. A vibrant office close to the Science Park train station (5 minute walk!), as well as close to the highway. Access to the Science Park and Amsterdam University cafeterias (and all the great and healthy meal options). Enjoy a free lunch every Thursday, with Skytree picking up the bill, and stick around for after-work office drinks. Fun activities, organised by our very own Champagne Committee (e.g. a cooking class or Canal Adventures at the heart of the city centre). Stay fueled with tasty fruits and snacks - because work should be enjoyable too! Note: we can offer work permit / visa sponsorship for exceptional candidates. However, we do not offer a relocation package / remuneration in case you would need to move to The Netherlands for this position. Thanks for your understanding. Questions? Need some more info, or simply have a question for us? Don’t hesitate to reach out to the head of HR, Find more English Speaking Jobs in Netherlands on Arbeitnow",
+  "skills": [
+   "Product & Engineering"
+  ],
+  "employment_type": "Mid, fulltime fixed term",
+  "exp_min": 3.0,
+  "exp_max": 5.0,
+  "seniority": "senior",
+  "fit": "stretch",
+  "exp_class": "C",
+  "exp_class_label": "STRETCH OPPORTUNITY",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 22.8,
+  "matched_skills": [
+   "english"
+  ],
+  "missing_skills": [
+   "dutch",
+   "technical documentation",
+   "product management",
+   "monitoring"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "caa564a6aa16",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "visa",
+    "relocation": "no",
+    "visa": "yes",
+    "evidence": "…Stay fueled with tasty fruits and snacks - because work should be enjoyable too! Note: we can offer work permit / visa sponsorship for exceptional candidates.…"
+   },
+   "semantic": 0.083,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong backend experience with Kafka, PostgreSQL, and AWS aligns with the technical quality requirements for product data and manufacturing systems.",
+    "gaps": "Lacks direct experience in product lifecycle management, manufacturing, or technical documentation."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22SKYTREE%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22SKYTREE%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Amsterdam%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22SKYTREE%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22SKYTREE%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Amsterdam%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22SKYTREE%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22SKYTREE%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Amsterdam%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22SKYTREE%22%20%28%22Senior%20engineer%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22SKYTREE%22%20%28%22Senior%20engineer%22%29%20%22Amsterdam%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "3D Computer Vision Research Engineer - World Map",
+  "company": "Niantic Spatial",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/niantic-spatial/3d-computer-vision-research-engineer-world-map-london-49349",
+  "country": "DE",
+  "location": "London",
+  "remote": false,
+  "posted": "2026-12-10",
+  "posted_at": "2026-12-10T15:40:20+00:00",
+  "posted_raw": 1796917220,
+  "salary": "",
+  "snippet": "About Niantic Spatial We are building for the >80% of economic activity that happens beyond the reach of screens. AI has learned from the text, images and video online, but it still lacks an accurate understanding of physical space. That’s one of the biggest unsolved problems in AI, and it’s the one we’re solving at Niantic Spatial. We build spatial AI models and services so people and machines ca",
+  "description": "About Niantic Spatial We are building for the >80% of economic activity that happens beyond the reach of screens. AI has learned from the text, images and video online, but it still lacks an accurate understanding of physical space. That’s one of the biggest unsolved problems in AI, and it’s the one we’re solving at Niantic Spatial. We build spatial AI models and services so people and machines can reason, learn and act safely in the physical world. We turn camera imagery, video, sensor data and archives into accurate, AI-readable representations of real places that robots can train in and machines can use to know exactly where they are. In physical AI, mistakes have real consequences. That’s why we build AI grounded in measured reality, not guesswork, so the people and machines relying on it can trust it to get things right. Our team built some of the world’s most widely used maps. Now we’re building something bigger: a living, measured record of the real world that machines can query, learn from and use to understand how places change over time. If you want to help AI understand the world we actually live in, come build with us. About the Role You'll help build the geometric foundation of the next-generation world map — joining our World Map Research Engineering team (Geospatial Alignment) as a Research Engineer or Senior Research Engineer. This is an end-to-end applied research role that spans from strong engineering and data-systems work to R&D in 3D deep learning, transformers, and foundation models. You'll develop new algorithms, produce the research data and evaluation assets needed to advance them, and engineer the resulting capabilities into dependable production systems. The World Map team works with heterogeneous captures from phones and handheld devices, aerial imagery, LiDAR, and 360 cameras, as well as external geographic and elevation data. The central challenge is to harmonize these data sources, quantify uncertainty, and maintain consistency as the map evolves. You'll work at the intersection of cutting-edge research and scalable engineering — developing new approaches to geospatial registration, correspondence, and geometric optimization, then productionizing these technologies to directly improve Niantic Spatial's world model. What You'll Do Geospatial Registration — Develop and advance algorithms for world-scale georeferencing and registration across imagery, 3D reconstructions, point clouds, and geographic reference data. 3D Geometry & Correspondence — Build and improve methods spanning multi-view geometry, SfM, SLAM, feature matching, learned correspondence, bundle adjustment, point-cloud registration, and ICP. Data & Evaluation — Create the data and evaluation flywheel for world-scale mapping — design and maintain large-scale datasets, pipelines, benchmarks, and evaluation methodologies that expose hard failure modes, accelerate research iteration, and support production. Learning-Based 3D Reasoning — Explore and develop learning-based approaches for geospatial understanding, combining transformers and 3D foundation models with geometric priors and uncertainty modeling. Production Robustness — Design robust solutions for challenging real-world conditions: sparse or noisy GPS, changing appearance, inconsistent reconstruction quality, large geographic extents, and imperfect reference maps. Cross-Functional Collaboration — Partner with leading researchers in visual localization, 3D computer vision, and mapping — as well as engineering and product teams — to identify high-impact problems and turn research breakthroughs into end-to-end production systems. Research Communication — Share results clearly through technical writing, design reviews, and internal presentations; contribute to publications and open research where appropriate. What You'll Bring Bachelor's or Master's degree in Computer Science, Robotics, Machine Learning, Photogrammetry, or a closely related field — or equivalent research or industry experience. Strong grounding in 3D computer vision, machine learning, robotics, photogrammetry, or a closely related area. Demonstrated experience with 3D geometry and several relevant areas — multi-view reconstruction, SfM, SLAM, camera pose estimation, point-cloud registration, image-based localization, georeferencing, or sensor fusion. The ability to formulate ambiguous real-world problems, choose the right mathematical or learning-based tools, and evaluate solutions rigorously. Strong Python skills and experience with modern ML and scientific-computing libraries (PyTorch, NumPy, SciPy). Strong software engineering skills — you can turn research prototypes into reliable, scalable, and maintainable systems. A track record of taking an algorithm from research idea and experimental prototype through evaluation, benchmarking, and deployment on real-world data. Clear written and verbal communication; able to collaborate effectively across research and engineering disciplines. Nice to Have PhD in computer vision, robotics, machine learning, photogrammetry, geodesy, remote sensing, or a related field — not required, but valued. A strong publication record or active involvement in the research community at venues such as CVPR, ICCV, ECCV, NeurIPS, ICLR, SIGGRAPH, 3DV, ICRA, or RSS. Experience with learning-based approaches for visual or 3D understanding — transformers, point transformers, foundation models, or methods combining learned representations with explicit geometric priors. Experience with aerial or satellite imagery, GNSS/GPS, geodesy, mapping systems, or large-scale spatial data. Evidence of technical leadership, mentorship, or successful cross-functional delivery. Compensation & Benefits Base salary: Competitive market rate. Compensation also includes an annual bonus, equity, and a comprehensive benefits package. Location & Work Model This role is based in our London office, with three days per week in office. We welcome applications from candidates who require visa sponsorship. Inclusive Application We know the strongest candidates don't always tick every box. If you're excited about this role and believe you could do it well, we encourage you to apply even if your experience doesn't match every qualification listed — you may be exactly who we're looking for. Equal Opportunity Niantic Spatial is an equal opportunity employer. Individuals seeking employment at Niantic Spatial are considered without regard to race, color, ancestry, national origin, religion, creed, age, gender (including pregnancy, childbirth, breastfeeding or related medical conditions), marital status, physical or mental disability, medical condition, genetic information, military or veteran status, gender identity, gender expression, sexual orientation, or any other protected category under applicable laws. Niantic Spatial will also consider qualified applicants with criminal histories in accordance with applicable laws. Please contact your recruiter if you want to request an accommodation for the job application or interview process. Candidate Privacy I understand that by submitting my job application, the information I provide as part of that application will be used in accordance with Niantic Spatial's Privacy Notice for Job Applicants and Candidates https://www.nianticspatial.com/applicant-privacy-notice . Find Jobs in United Kingdom on Arbeitnow",
+  "skills": [
+   "Engineering"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 17.5,
+  "matched_skills": [
+   "data structures"
+  ],
+  "missing_skills": [
+   "artificial intelligence",
+   "computer vision",
+   "gis",
+   "transformers",
+   "machine learning",
+   "robotics",
+   "deep learning",
+   "python"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "7d1e40c6df29",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "visa",
+    "relocation": "unknown",
+    "visa": "yes",
+    "evidence": "…We welcome applications from candidates who require visa sponsorship.…"
+   },
+   "semantic": 0.315,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Candidate has 2 years of backend experience with Kafka, PostgreSQL, and AWS, aligning with the need for scalable geospatial data systems and production deployment.",
+    "gaps": "Lacks core AI/ML skills (computer vision, deep learning, transformers) and GIS expertise required for 3D georeferencing and geometric optimization."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Niantic%20Spatial%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Niantic%20Spatial%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Niantic%20Spatial%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Niantic%20Spatial%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Niantic%20Spatial%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Niantic%20Spatial%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Niantic%20Spatial%22%20%28%22Senior%20engineer%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Niantic%20Spatial%22%20%28%22Senior%20engineer%22%29%20%22London%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "seek",
+  "source_name": "Seek",
+  "title": "Engineer - Reliability",
+  "company": "MMG",
+  "url": "https://www.seek.com.au/job/96390310",
+  "country": "AU",
+  "location": "Burnie, Devonport & North West TAS",
+  "remote": null,
+  "posted": "2026-12-09",
+  "posted_at": "2026-12-09T20:50:49+00:00",
+  "posted_raw": "2026-12-09T20:50:49Z",
+  "salary": "",
+  "snippet": "Based in either Rosebery OR Burnie, TAS, we are currently seeking an experienced Reliability Engineer to join our engineering team at Rosebery Mine. Located in Rosebery or Burnie, Tasmania, 5:2 / 4:3 roster Employee benefits including discounts on health insurance, retail, travel & more Relocation support for those looking to relocate to Tasmania",
+  "description": "",
+  "skills": [],
+  "employment_type": "Full time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 11.4,
+  "matched_skills": [],
+  "missing_skills": [],
+  "also_on": [],
+  "query": "engineer",
+  "id": "9e20caa98935",
+  "extra": {
+   "category": "Mining - Engineering & Maintenance",
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…or Burnie, Tasmania, 5:2 / 4:3 roster Employee benefits including discounts on health insurance, retail, travel & more Relocation support for those looking to relocate to Tasmania"
+   },
+   "semantic": 0.0,
+   "score_confidence": "low",
+   "ai_summary": {
+    "why": "Candidate has 2 years of experience with distributed systems, Kafka, and AWS, aligning with the Reliability Engineer's need for robust infrastructure knowledge.",
+    "gaps": "Candidate lacks specific Reliability Engineering certification and direct experience with mine operations or 5:2/4:3 roster compliance."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22MMG%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Burnie%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22MMG%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Burnie%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22MMG%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Burnie%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22MMG%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Burnie%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22MMG%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Burnie%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22MMG%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Burnie%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22MMG%22%20%28%22Senior%20engineer%22%29%20%22Burnie%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22MMG%22%20%28%22Senior%20engineer%22%29%20%22Burnie%22"
+     }
+    }
+   }
+  }
+ }
+]
