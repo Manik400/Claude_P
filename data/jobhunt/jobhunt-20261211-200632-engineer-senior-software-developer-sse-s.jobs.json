@@ -1,0 +1,749 @@
+[
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Platform Engineer",
+  "company": "Augustus",
+  "url": "https://www.arbeitnow.com/jobs/companies/augustus/platform-engineer-berlin-94081",
+  "country": "DE",
+  "location": "Berlin",
+  "remote": false,
+  "posted": "2026-12-11",
+  "posted_at": "2026-12-11T18:40:16+00:00",
+  "posted_raw": 1797014416,
+  "salary": "cation. The annual base salary range for this role is EUR 100,000- 150,000 + equity. We’re hiring fo",
+  "snippet": "Few people get to build a bank from scratch. Even fewer get to build one at a moment when banking itself is being reinvented. The Dollar is the best product in the history of the world - there is infinite global demand. But international fintechs and banks are left with two unsatisfying options to choose from: Either build on legacy correspondent banks that are slow and unreliable, or interface wi",
+  "description": "Few people get to build a bank from scratch. Even fewer get to build one at a moment when banking itself is being reinvented. The Dollar is the best product in the history of the world - there is infinite global demand. But international fintechs and banks are left with two unsatisfying options to choose from: Either build on legacy correspondent banks that are slow and unreliable, or interface with middleware providers that neither move nor hold the dollars directly, but instead rely on underlying legacy banks themselves. At Augustus, we collapse the stack by combining two things: A real, national bank charter (in organization), and Marble, our proprietary core banking system, built around intelligence, made of code. We are a group of ex-founders, founding employees of unicorns, and people who dropped out of university because they believe this is an industry and career defining opportunity. We are backed with more than $200M from Peter Thiel's Valar Ventures, Tiger Global, Hummingbird, QED, Creandum, and the founders of Nubank, Ramp, Deel, Circle, Fluidstack, Fuse, and Etched. We are regulated in Europe and live with Euro and Stablecoin clearing today. Now, we are building the US team from the ground up, while continuing to grow rapidly in Europe. The Role You will own the platform Augustus is built on: the systems that take every engineer and agent from a commit to a running service, and the rules those systems enforce along the way. We treat platform work as system design. Every piece of work gets the same questions before we build: which controls must hold, how are they enforced, what is the golden path, and how does it fail? We are a bank, so some controls are not negotiable, and we want them enforced by the system and not by review or memory. The golden path makes the right way the easiest way. It also has escape hatches, because no path covers every case, and an engineer who leaves it should be able to do so deliberately and visibly. When something breaks, or someone needs to go where the path does not reach, that tells us something about the system. You work out what happened, formulate it as a failure mode or a missing path, and build the answer into the platform so it is handled next time without you. Day to day you work across the whole stack. One week you are in a TypeScript or Go codebase fixing how a service is built. The next you are tracing a production failure through the application, the cluster and the cloud, or writing the RFC for a change that touches every team. You fix problems at the root, and you know when a quick win is the right call and the wider effort can wait. Cluster upgrades, node care and routine operations are the work we automate with agents, and you build the system that does it. Your first Six Months Months 1: Have a proposed direction on at least one open RFC or ADR, and joint ownership of its design with the author. Ship one developer-experience improvement that every engineer notices, with a before-and-after measurement. Months 2 to 3: Research one system area, write the RFCs and ADRs for it, take ownership of the area and deliver what they propose. Months 4 to 6: Own at least two areas of the platform end to end, built with the rest of Platform and engineering, each with measurements that show its effectiveness, bottlenecks and issues. Who Will Thrive At Augustus We believe that throwing smart people with high agency at big problems produces the best outcomes. We’re building a modern correspondent bank, and we win by having a better team. The people who succeed here share the following traits: American Dream: You’d rather shoot for gold than settle for mediocrity. You pick the harder goal and stay optimistic when the odds are against you. If it feels easy, we aimed too low. Live Player: You don’t need permission. You rebuild what’s broken without being asked, challenge how things are done, and move before the perfect moment. Ever to Excel: You can’t accept good enough and you take your work personally. When it matters, you do what it takes and keep raising the bar for yourself and your team. Genuine: You play for the company, not your title or turf. Low ego, low drama, no politics. You say it straight, also upwards and always assume good intent. This role is for you if: You have written product code and run it in production, and you are comfortable doing both. You follow a failure across the application, the cluster and the cloud until you find the cause. You trace a problem to the systems, teams and processes behind it and fix it there, not where it surfaced. You write the RFC or ADR for the big change and land it in stages. You know when a quick win is the right call, and you say what you are deferring. You design the golden path and its escape hatch together, and you treat every workaround as a gap in the platform. You build tools that other engineers and agents use without asking you how. You would rather automate an operational task than do it a second time. This is not for you if: You want to administer clusters. Upgrades, node care and tickets are the work we automate. You have worked in one layer and want to stay there. You patch the symptom and move on, or you hold every fix until the full redesign is ready. You build infrastructure without knowing who uses it or what it lets them ship. You rely on agents or managed services you cannot explain, debug or verify. You need someone else to turn your proposal into a running system. Hard requirements: Based in Berlin or open to relocate. Hands-on experience building and running backend software in the cloud, across the path from repository to production and not one part of it, with real depth in at least one layer. We do not require every tool in our stack. At least one cross-cutting problem you traced to its root across systems, teams and processes and drove through rollout. You can say what you shipped first and what you deliberately deferred. Familiarity with our stack: AWS, Kubernetes, TypeScript/Node.js, Go, GitHub and CI/CD. Exposure across most of it is a strong signal; gaps are fine. Kubernetes applied, not only administered: tooling, operators or automation you built on it for databases, message queues or cloud resources. Pay transparency Compensation packages at Augustus include base salary, equity, and benefits. New hire offers are made based on a candidate's experience, expertise and geographic location. The annual base salary range for this role is EUR 100,000- 150,000 + equity. We’re hiring for this role at multiple levels. The scope of the role and compensation will reflect the level at which you’re hired, based on your relevant experience and skills. *Augustus National Bank NA is in organization. Augustus has applied for a US national bank charter with the OCC and FDIC. Bank status is subject to regulatory approval. What We Offer Career Growth: You will be given more responsibility and pushed to grow faster than ever before. Network: Your peers are brilliant, highly motivated people. These people will be foundational in your future opportunities. Real Participation: Employees are shareholders. You will think and act like an owner. Perks & Benefits: Relocation support, visa support, the latest Apple gear (MacBook + AirPods), lunch benefit, gym benefit, a beautiful office in the heart of the city, 4x on-/offsites per year, and an annual development budget. Additional to the global benefits above, we offer localized benefits such as comprehensive medical, dental, and vision insurance and a 401(k) retirement plan for our US team. Augustus is committed to creating an inclusive environment where people from all backgrounds can thrive and where different viewpoints and experiences are valued and respected. Augustus will consider all applications for employment without regard to race, ethnicity, national origin, religious beliefs, gender identity or expression, sexual orientation, neurodiversity, disability, age, parental or veteran status. Compensation: €100K – €150K • Offers Equity • €100K – €150K • Offers Equity Find more English Speaking Jobs in Germany on Arbeitnow",
+  "skills": [
+   "Engineering"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 65.2,
+  "matched_skills": [
+   "typescript",
+   "system design",
+   "aws",
+   "ci/cd",
+   "english"
+  ],
+  "missing_skills": [
+   "node.js",
+   "kubernetes"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "55030ad803d6",
+  "extra": {
+   "salary_stated": true,
+   "salary_inr": 13800000,
+   "salary_lpa": 138.0,
+   "salary_text": "cation. The annual base salary range for this role is EUR 100,000- 150,000 + equity. We’re hiring fo",
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "yes",
+    "evidence": "…Hard requirements: Based in Berlin or open to relocate.…"
+   },
+   "semantic": 0.234,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong match in system design, AWS, CI/CD, and TypeScript. Proven track record of optimizing high-throughput microservices and implementing robust platform patterns.",
+    "gaps": "Limited Kubernetes experience compared to the role's requirements."
+   },
+   "is_mnc": false,
+   "lpa": 138.0,
+   "lpa_kind": "stated",
+   "lpa_source": "the posting",
+   "pay_bonus": 8.0,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Augustus%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Berlin%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Augustus%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Berlin%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Augustus%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Berlin%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Augustus%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Berlin%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Augustus%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Berlin%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Augustus%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Berlin%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Augustus%22%20%28%22Senior%20engineer%22%29%20%22Berlin%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Augustus%22%20%28%22Senior%20engineer%22%29%20%22Berlin%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Senior Credit Analyst, Credit Decisioning Platform",
+  "company": "Monzo",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/monzo/senior-credit-analyst-credit-decisioning-platform-311820",
+  "country": "DE",
+  "location": "Germany",
+  "remote": false,
+  "posted": "2026-12-11",
+  "posted_at": "2026-12-11T18:55:24+00:00",
+  "posted_raw": 1797015324,
+  "salary": "ote (UK) | 💰 £76,500 to £108,100 + Incentive Awards tied to your performance + <a href=\"https:/",
+  "snippet": "<div class=\"content-intro\"><p><strong><em>🚀 We’re on a mission to make money work for everyone.</em></strong></p> <p>We’re waving goodbye to the complicated and confusing ways of traditional banking.</p> <p>After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as <a href=\"https://monzo.com/current-account/personal\">personal</a> and <a href=\"",
+  "description": "<div class=\"content-intro\"><p><strong><em>🚀 We’re on a mission to make money work for everyone.</em></strong></p> <p>We’re waving goodbye to the complicated and confusing ways of traditional banking.</p> <p>After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as <a href=\"https://monzo.com/current-account/personal\">personal</a> and <a href=\"https://monzo.com/business-banking\">business</a> bank accounts, we offer <a href=\"https://monzo.com/current-account/joint-account\">joint accounts</a>, <a href=\"https://monzo.com/current-account/16-17\">accounts for 16-17 year olds</a>, a <a href=\"https://monzo.com/current-account/under-16s\">free kids account</a> and <a href=\"https://monzo.com/flex\">credit cards</a> in the UK, with more exciting things to come beyond. Our UK customers can also <a href=\"https://monzo.com/savings\">save</a>, <a href=\"https://monzo.com/investments\">invest </a>and <a href=\"https://monzo.com/pensions\">combine their pensions</a> with us. </p> <p>With our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers!</p> <p>We’re not only about selling products - we want to solve problems and change lives through Monzo.</p> <hr> <p> </p></div><p>📍London or Remote (UK) | 💰 £76,500 to £108,100 + Incentive Awards tied to your performance + <a href=\"https://monzo.com/careers#benefits\">Benefits </a>| <a href=\"https://monzo.com/blog/how-each-role-in-borrowing-data-allows-us-to-think-big-and-innovate\">Data Team, Borrowing </a></p> <p> </p> <p><strong>Our team ⭐</strong></p> <p>Our Borrowing business is growing rapidly across both existing products and a range of new initiatives. From credit cards and loans to emerging lending products, we’re building solutions that give customers greater control, transparency, and flexibility in how they manage their finances.</p> <p>Our Credit Platform squad builds the shared infrastructure that powers lending decisioning across Monzo. We develop the core credit valuation (NPV) infrastructure, decisioning capabilities and data foundations that enable our Product Credit teams to develop, evaluate and deploy lending strategies across products and markets. As we scale internationally, our platform is at the heart of delivering consistent, scalable credit capabilities globally. </p> <p>Join a team where your ideas can rapidly transform into reality, leveraging our cutting-edge technology and agile ways of working. Credit Decisioning Platform is a cross-functional squad bringing together Credit, Product, Engineering and Data expertise to build shared capabilities that power Borrowing across Monzo. </p> <p> </p> <p><strong>🔑 You’ll play a key role by...</strong></p> <p>As a Senior Credit Analyst, you’ll play a critical role in shaping Monzo’s credit decisioning platform. Your responsibilities will include:</p> <ul> <li>Designing and building our evolving shared infrastructure that enables Product Credit teams to develop, evaluate and deploy lending strategies across our retail and business lending products in the UK and new global markets.</li> <li>Developing the infrastructure that supports Monzo's credit valuation capabilities, including our NPV modelling framework, ensuring it is scalable, reliable and enables Product Credit teams to optimise lending economics.</li> <li>Working closely with Credit, Engineering, Product, Machine Learning, Data and Risk teams to build platform capabilities that accelerate experimentation, simplify strategy deployment and improve the speed and quality of credit decisioning.</li> <li>Translating complex technical concepts into clear recommendations for senior leaders and helping shape the future direction of our lending platform.</li> </ul> <p> </p> <p><strong>🤩 We’d love to hear from you if…</strong></p> <ul> <li>What we’re doing here at Monzo excites you!</li> <li>You have experience in unsecured lending.</li> <li>You understand lending economics, with experience in NPV modelling and the infrastructure and frameworks that enable effective credit decisioning</li> <li>You are highly motivated by fast-paced environments, enjoy ambiguity, designing framework, and delivering meaningful change.</li> <li>You have strong analytical and data capabilities backed up by technical coding skills (SQL is a must-have; Python and Looker experience is a plus).</li> <li>Have confidence communicating complex concepts clearly to non-technical stakeholders</li> <li>You thrive when partnering with Engineering, Product, Risk, Machine Learning and Credit teams to deliver shared platform capabilities.</li> </ul> <p> </p> <p><strong>How we work:</strong></p> <p>Our main tech hub is in London, but our teams are based all over the UK — from Brighton to the Western Isles. We love meeting in person, but there’s no pressure to come into the office, even if you’re nearby. You’ll do your best work where you feel most comfortable.</p> <p>We value flexibility, connection, and wellbeing. You’ll have the freedom to work in a way that fits your life, whether that’s school drop-offs, avoiding rush hour, or making time for what matters most.</p> <p>Work the way that works for you at Monzo!</p> <p> </p> <p><strong>🌈 The application journey has 3 key steps</strong></p> <ol> <li>Recruiter call</li> <li>Initial call</li> <li>Final stage (x3 interviews) consisting of a case study, role specific interview and collaboration interview</li> </ol> <p>This process should take around 3-4 weeks - your schedule is really important to us, so we promise to be as flexible as possible! We have some guidelines on using Artificial Intelligence (AI) to ace an application and interview at Monzo. <a href=\"https://monzo.com/blog/the-ultimate-guide-on-using-ai-to-ace-an-interview-at-monzo\">You can read them here.</a></p> <p> </p> <p><strong> </strong></p> <p><strong>🙌 What’s in it for you</strong></p> <p>💰£76,500 to £108,100 + Incentive Awards tied to your performance +<a href=\"https://monzo.com/careers#benefits\"> Benefits </a></p> <p>✈️ We can help you relocate to the UK</p> <p>✅ We can sponsor visas</p> <p>📍This role can be based in our London office, but we're open to distributed working within the UK (with ad hoc meetings in London).</p> <p>⏰ We offer flexible working hours and trust you to work enough hours to do your job well, at times that suit you and your team.</p> <p>📚 Learning budget of £1,000 a year for books, training courses and conferences</p> <p>🏡 We will set you up to work from home; all employees are given Macbooks and for fully remote workers we will provide extra support for your work-from-home setup. </p> <p>➕ Plus lots more! <a href=\"https://monzo.com/careers/\">Read our full list of benefits</a>.</p> <p> </p> <p>#LI-JH1 #LI-Remote</p><div class=\"content-conclusion\"><hr> <p><strong>Equal opportunities for everyone</strong></p> <p>Diversity and inclusion are a priority for us and we’re making sure we have lots of support for all of our people to grow at Monzo. At Monzo, we’re embracing diversity by fostering an inclusive environment for all people to do the best work of their lives with us. This is integral to our mission of making money work for everyone. You can read more in our <a href=\"https://monzo.com/blog/diversity-and-inclusion\">blog</a>, 2026 <a href=\"https://monzo.com/blog/our-2026-diversity-and-inclusion-report\" target=\"_blank\">Diversity and Inclusion Report</a> and 2025 <a href=\"https://monzo.com/blog/gender-pay-gap-report-2025\">Gender Pay Gap Report.</a></p> <p>We’re an equal opportunity employer. All applicants will be considered for employment without attention to age, ethnicity, religion, sex, sexual orientation, gender identity, family or parental status, national origin, or veteran, neurodiversity or disability status.</p> <p>If you have a preferred name, please use it to apply. We don't need full or birth names at application stage.</p></div> Find more English Speaking Jobs in United Kingdom on Arbeitnow",
+  "skills": [
+   "Borrowing"
+  ],
+  "employment_type": "",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "senior",
+  "fit": "stretch",
+  "exp_class": "C",
+  "exp_class_label": "STRETCH OPPORTUNITY",
+  "freshness": "Very fresh",
+  "relevance": 0.7,
+  "score": 47.6,
+  "matched_skills": [
+   "agile",
+   "sql",
+   "english"
+  ],
+  "missing_skills": [
+   "artificial intelligence",
+   "machine learning",
+   "python",
+   "looker"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "a9f97d6bd5e8",
+  "extra": {
+   "salary_stated": true,
+   "salary_inr": 11674800,
+   "salary_lpa": 116.7,
+   "salary_text": "ote (UK) | 💰 £76,500 to £108,100 + Incentive Awards tied to your performance + <a href=\"https:/",
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "yes",
+    "evidence": "…Incentive Awards tied to your performance +<a href=\"https://monzo.com/careers#benefits\"> Benefits </a></p> <p>✈️ We can help you relocate to the UK</p> <p>✅ We can sponsor visas</p> <p>📍This role can be based in our London office, but we're open to distributed working within the UK (with ad hoc…"
+   },
+   "semantic": 0.192,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong Java/SQL background with Kafka and cloud experience aligns well with the credit platform's data infrastructure needs.",
+    "gaps": "Lacks specific credit risk modeling skills and Python proficiency required for AI-driven decisioning."
+   },
+   "is_mnc": false,
+   "lpa": 116.7,
+   "lpa_kind": "stated",
+   "lpa_source": "the posting",
+   "pay_bonus": 8.0,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Monzo%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Germany%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Monzo%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Germany%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Monzo%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Germany%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Monzo%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Germany%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Monzo%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Germany%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Monzo%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Germany%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Monzo%22%20%28%22Senior%20engineer%22%29%20%22Germany%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Monzo%22%20%28%22Senior%20engineer%22%29%20%22Germany%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Software Engineer, Privacy Engineering (Lawful Access)",
+  "company": "Openai",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/openai/software-engineer-privacy-engineering-lawful-access-london-469518",
+  "country": "DE",
+  "location": "London, UK",
+  "remote": false,
+  "posted": "2026-12-11",
+  "posted_at": "2026-12-11T18:40:13+00:00",
+  "posted_raw": 1797014413,
+  "salary": "",
+  "snippet": "About the Team The Privacy Engineering team builds secure, reliable systems that help OpenAI meet its legal obligations while protecting user data. We partner closely with Legal and Engineering teams across OpenAI to support lawful data access requests and other critical legal workflows. Our work turns complex, high-stakes processes into auditable and dependable technical systems with clear human",
+  "description": "About the Team The Privacy Engineering team builds secure, reliable systems that help OpenAI meet its legal obligations while protecting user data. We partner closely with Legal and Engineering teams across OpenAI to support lawful data access requests and other critical legal workflows. Our work turns complex, high-stakes processes into auditable and dependable technical systems with clear human oversight and strong privacy and security controls. About the Role We’re looking for a full-stack Software Engineer to build the internal tools and data pipelines that power lawful data access request workflows and Legal Operations. You will work across product and data systems to make authorized retrieval and case handling accurate, efficient, and auditable. This role is well suited to someone who enjoys translating ambiguous operational requirements into durable systems, cares deeply about sensitive-data handling, and wants to improve both technical reliability and the day-to-day experience of the people operating these workflows. This role is based in San Francisco, CA, with two additional locations under consideration: London, UK, and Dublin, Ireland. We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees. In this role, you will: Design, build, and operate backend systems and workflow tooling for the full lifecycle of lawful data access requests, from intake and scoping through authorized retrieval, review, preparation, and audit. Build reliable data pipelines and interfaces across products and data stores so authorized teams can locate and handle the right records accurately and reproducibly. Implement least-privilege access, approval gates, provenance, audit trails, data minimization, and safe failure modes for sensitive workflows. Partner with Legal and Legal Operations to translate legal and operational requirements into clear technical designs and intuitive operator experiences. Identify responsible automation opportunities that reduce repetitive work while preserving human review, judgment, and accountability. Own production systems through testing, observability, incident response, documentation, and continuous reliability improvements. Help define the architecture and roadmap for reusable privacy and legal-infrastructure foundations as OpenAI’s products and obligations evolve. You might thrive in this role if you: Have experience building or operating systems for lawful data access requests and understand the domain’s legal-process lifecycle, privacy and security constraints, auditability requirements, and operational sensitivities. Strong backend engineering fundamentals and experience building production services or data-intensive systems. Ability to reason carefully about correctness, authorization, security, and privacy when working with sensitive data. A track record of turning ambiguous requirements into pragmatic plans and communicating technical tradeoffs clearly. End-to-end ownership, including operating what you build, and comfort learning unfamiliar products and domains. Care for operator experience and a drive to make complex workflows safer, clearer, and more efficient. Experience collaborating across Engineering, Legal, operations, Privacy, and Security stakeholders. About OpenAI OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity. We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. For additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement . Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations. To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form . No response will be provided to inquiries unrelated to job posting compliance. We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link . OpenAI Global Applicant Privacy Policy At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology. Find more English Speaking Jobs in United Kingdom on Arbeitnow",
+  "skills": [
+   "Security"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 37.8,
+  "matched_skills": [
+   "observability",
+   "english"
+  ],
+  "missing_skills": [
+   "openai",
+   "artificial intelligence",
+   "data pipelines"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "615c2e3c6ae2",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees.…"
+   },
+   "semantic": 0.334,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong match in observability, Java, Kafka, and PostgreSQL skills. Experience with high-throughput analytics pipelines aligns well with data processing requirements.",
+    "gaps": "Limited experience with OpenAI systems and AI-specific data pipelines."
+   },
+   "is_mnc": true,
+   "mnc_tier": "bigtech",
+   "mnc_name": "OpenAI",
+   "pay_bonus": 8.0,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Openai%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Openai%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Openai%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Openai%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Openai%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Openai%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Openai%22%20%28%22Senior%20engineer%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Openai%22%20%28%22Senior%20engineer%22%29%20%22London%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Senior Kubernetes and Observability Specialist (Relocation Provided)",
+  "company": "Wypoon",
+  "url": "https://www.arbeitnow.nl/jobs/companies/wypoon/senior-kubernetes-and-observability-specialist-relocation-provided-amsterdam-353156",
+  "country": "DE",
+  "location": "Amsterdam",
+  "remote": false,
+  "posted": "2026-12-11",
+  "posted_at": "2026-12-11T03:07:01+00:00",
+  "posted_raw": 1796958421,
+  "salary": "",
+  "snippet": "We are seeking a highly skilled Senior Kubernetes and Observability Specialist to design, implement, and optimize observability solutions for large-scale cloud-native platforms. You will focus on improving the visibility, reliability, and performance of multi-cluster Kubernetes environments. You will develop and maintain monitoring, logging, and distributed tracing solutions, helping teams proacti",
+  "description": "We are seeking a highly skilled Senior Kubernetes and Observability Specialist to design, implement, and optimize observability solutions for large-scale cloud-native platforms. You will focus on improving the visibility, reliability, and performance of multi-cluster Kubernetes environments. You will develop and maintain monitoring, logging, and distributed tracing solutions, helping teams proactively identify issues and ensure platform stability. The ideal candidate has strong hands-on Kubernetes experience and a solid understanding of observability tooling, DevOps automation, and Site Reliability Engineering (SRE) practices. Why Join Us? At Wypoon Technologies, you’ll work on dynamic projects for industry leaders such as Heineken, ING, ASML, Philips, and Shell , tackling exciting challenges and delivering tailored enterprise solutions. Here’s what makes us stand out: ✔ Impactful Work : Shape the future of our clients’ digital landscapes. ✔ Innovative Environment : Collaborate within a supportive team that values learning and growth. ✔ State-of-the-art technology : Access the latest tools and platforms. ✔ Global Opportunities : Dreaming of living and working in the Netherlands or Belgium? We provide full support with visa processes, making your transition smooth and hassle-free! Key Responsibilities Design, implement, and optimize observability solutions for Kubernetes platforms. Develop and maintain monitoring, logging, and distributed tracing capabilities. Improve system visibility, performance, reliability, and operational efficiency. Identify and troubleshoot infrastructure and application performance issues. Automate deployments and infrastructure management. Collaborate with DevOps and platform engineering teams to improve platform reliability Requirements Strong hands-on experience with Kubernetes (AKS). Experience with Prometheus, Grafana, OpenTelemetry, and Datadog. Experience with Terraform and Helm. Knowledge of Argo CD and/or Flux CD. Experience with GitHub Actions and/or Azure DevOps. Understanding of Site Reliability Engineering (SRE) principles. Experience with ELK/EFK Stack (Elasticsearch). Experience with Azure Monitor. What We Offer Competitive Compensation : Salary tailored to your skills and experience. Generous Time Off : 25 paid vacation days (based on a 40-hour work week). Relocation Support : A relocation and travel budget to ease your transition. Tax Benefits : Eligibility for the 30% ruling. Travel Reimbursement : We've got your daily commute covered. Top-Notch Equipment : A high-quality device to ensure you work efficiently. Professional Development : Financial support for certifications, technical training, and language courses—because we value your long-term career growth. Family : Visa sponsorship for your partner and children under 18. Temporary Accommodation : Stay in temporary housing while we help you find your permanent home. Comprehensive Relocation Assistance : Extensive support to help you settle in smoothly. Community & Fun : Enjoy team events and connect with developers from around the globe! Join Wypoon Technologies, where your expertise will thrive, your ideas will be valued, and your career will reach new heights. Apply now to be part of our transformative journey! Find more English Speaking Jobs in Netherlands on Arbeitnow",
+  "skills": [
+   "DevOps/Cloud Engineer"
+  ],
+  "employment_type": "Full time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "senior",
+  "fit": "stretch",
+  "exp_class": "C",
+  "exp_class_label": "STRETCH OPPORTUNITY",
+  "freshness": "Very fresh",
+  "relevance": 0.7,
+  "score": 35.6,
+  "matched_skills": [
+   "observability",
+   "devops",
+   "prometheus",
+   "grafana",
+   "github actions",
+   "english"
+  ],
+  "missing_skills": [
+   "kubernetes",
+   "site reliability",
+   "monitoring",
+   "logging",
+   "bash",
+   "platform engineering",
+   "opentelemetry",
+   "datadog"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "649480a6232d",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "yes",
+    "evidence": "Senior Kubernetes and Observability Specialist (Relocation Provided).…"
+   },
+   "semantic": 0.433,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong experience with Kafka, PostgreSQL, and AWS observability tools, plus proven performance optimization skills.",
+    "gaps": "Lacks direct Kubernetes and Site Reliability Engineering experience."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Wypoon%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Wypoon%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Amsterdam%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Wypoon%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Wypoon%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Amsterdam%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Wypoon%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Wypoon%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Amsterdam%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Wypoon%22%20%28%22Senior%20engineer%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Wypoon%22%20%28%22Senior%20engineer%22%29%20%22Amsterdam%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Full Stack Software Engineer - Map & Route",
+  "company": "Wayve",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/wayve/full-stack-software-engineer-map-route-london-112039",
+  "country": "DE",
+  "location": "London, United Kingdom",
+  "remote": false,
+  "posted": "2026-12-11",
+  "posted_at": "2026-12-11T18:40:14+00:00",
+  "posted_raw": 1797014414,
+  "salary": "",
+  "snippet": "Before the detail, here's the challenge you'd help us solve. We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future. Very few people in AI can say this. Every role here, whatever the team, plugs into that. Here’s what this particular role covers. 🛠️ About our Map & Route Team Our Map & Route team sits within Wayve’s Automo",
+  "description": "Before the detail, here's the challenge you'd help us solve. We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future. Very few people in AI can say this. Every role here, whatever the team, plugs into that. Here’s what this particular role covers. 🛠️ About our Map & Route Team Our Map & Route team sits within Wayve’s Automotive Platforms division in Vehicle Software Engineering, and builds the geospatial foundations behind our AI driver. Working with global-scale data, the team turns road-network and navigation data into reliable products used across Wayve, building geospatial services and data products to support company operations. We work with our model development, experimentation, and evaluation platforms to build an AI driver that uses maps and navigation data like an expert human driver by using map information to enhance training and evaluation of performance. We are a full-stack team owning mapping end to end, getting to touch work that is infrastructure, data engineering, data science, backend and frontend. 🧠 Your day-to-day Build full-stack applications and services, using Python for backend development and TypeScript for front-end work. Collaborate with internal teams to understand requirements and build solutions with global geospatial data. Design and build APIs, backend services and user-facing applications that support route planning and other team use cases. Set up the infrastructure needed to deploy and run services; monitor, support and improve them in production, including on Azure and Kubernetes. Integrate with external APIs and take ownership of services from initial design through to delivery and operation. Build and improve data pipelines, including pipelines that enrich fleet data with mapping and road-network information. Prior data pipeline or geospatial experience is not required. 🧩 What you’ll be working on Full-stack applications and services that help teams understand where we’ve driven and plan where to drive next. Global-scale geospatial enrichment pipelines that tell us where we’ve driven and what the road network looks like. Systems that support the use of map and navigation information in training, simulation and operations. New services you’ll take from idea to production and lead end to end. 🙌 You should apply if You are a strong, hands-on engineer who writes high-quality production Python and delivers at pace. You have full-stack engineering experience and understand how to build and connect backend services, APIs and front-end applications. You can set up and work with infrastructure to deploy, monitor and operate services in production. Experience with cloud platforms and container orchestration, such as Azure and Kubernetes, is useful. You enjoy owning systems end to end, collaborating on requirements and seeing solutions through to production. You are comfortable with an AI-assisted or AI engineering workflow (ideation, planning, implementation and review). Experience with geospatial data processing, road-network data or routing engines (e.g. OpenStreetMap, TomTom, HERE or Overture data, PostGIS, navigation APIs) would be a strong advantage. Experience with data pipelines, such as Spark, PySpark or Databricks, is a nice-to-have, not a requirement. Experience with TypeScript, monorepo build systems such as Bazel, or mapping and geospatial technologies is also useful but not required. 🌱 Not ticking every box? That’s totally okay! If you’re passionate about autonomy and keen to learn, we encourage you to apply even if you don’t meet every requirement. More about Wayve: 🚀 Wayve is building the leading AI platform for autonomous driving. We are pioneering an end to end AI approach that enables vehicles to learn directly from real world experience, developing the ability to adapt, generalise and improve at scale. Instead of relying on hand coded rules or pre mapped environments, our AI Driver learns to drive by understanding the world around it. The result is technology that navigates complex urban environments with intelligence, precision and natural flow, unlocking meaningful advances in both safety and efficiency. We believe autonomy represents a once in a generation transformation in how people and goods move, comparable to the shift from horses to cars, and from human driven vehicles to intelligent machines. Our ambition is to make autonomy universal. Wayve’s mapless and hardware agnostic AI platform integrates with global OEM partners, enabling continuous software evolution and unlocking advanced levels of automation from L2 plus through to L4 as our core AI model scales. In a race increasingly defined by intelligence and real world learning, Wayve is taking a distinct approach, building a generalisable driving intelligence that can power any vehicle, anywhere. By combining embodied AI with scalable deployment, we are creating technology that can be shaped to each OEM brand and driver experience, accelerating the transition to a safer, more intelligent future of mobility. How we work 💻- Locations & Flexible Working: Our main hubs are in London, Sunnyvale, Yokohama, Herzliya, Vancouver and Leonberg. We operate a hybrid working model that combines in-person collaboration in our dedicated office spaces with focused time working remotely. This gives our teams the connection and energy of working together, alongside the flexibility to do their best work in a way that fits their lives. 🔍 The Interview Process: Our process is clear and respectful of your time: Initial call / recruiter screen (30 mins) Competency interviews: Python Programming (60 mins) and Hiring Manager interview (45 mins) Deep-dive technical interviews: Systems Design (60 mins) and Full-Stack Technical Interview (60 mins) Final interview: Mission and Values Alignment (45 mins) We’ll always explain the format and work around your availability. What’s in it for you (Location dependant): 💰 Salaries benchmarked against the market annually 📈 Meaningful equity, sharing in the ownership and long term success of Wayve ✈️ Relocation support and visa sponsorship where applicable ✅ Hybrid working, core hours and the chance to work hands on in vehicle workshops and labs 📚 Learning and development budgets with support for training, conferences and growth 🩺 Comprehensive benefits including health insurance, dental, enhanced maternity and paternity leave, retirement or pension where applicable, access to therapists, wellbeing partnerships, team socials and more A quick, honest note before you apply. Wayve is not a mature, fully-structured place with the playbook already written. Much of how we work is still being written, and if you join, you’ll help write it. That suits people who want real ownership more than people who need a settled structure from day one. If that sounds like the kind of problem you want to spend your time on, we’d really like to hear from you. At Wayve we're committed to creating a diverse, fair and respectful culture that is inclusive of everyone based on their unique skills and perspectives, and regardless of sex, race, religion or belief, ethnic or national origin, disability, age, citizenship, marital, domestic or civil partnership status, sexual orientation, gender identity, veteran status, pregnancy or related condition (including breastfeeding) or any other basis as protected by applicable law. For more information visit Careers at Wayve. To learn more about what drives us, visit Values at Wayve DISCLAIMER: We will not ask about marriage or pregnancy, care responsibilities or disabilities in any of our job adverts or interviews. However, we do look to capture information about care responsibilities, and disabilities among other diversity information as part of an optional DEI Monitoring form to help us identify areas of improvement in our hiring process and ensure that the process is inclusive and non-discriminatory. Find more English Speaking Jobs in United Kingdom on Arbeitnow",
+  "skills": [
+   "Vehicle SW Engineering"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 25.0,
+  "matched_skills": [
+   "typescript",
+   "english"
+  ],
+  "missing_skills": [
+   "artificial intelligence",
+   "gis",
+   "python",
+   "data pipelines",
+   "azure",
+   "kubernetes",
+   "spark",
+   "data science"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "b55983df0c44",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "yes",
+    "evidence": "…benchmarked against the market annually 📈 Meaningful equity, sharing in the ownership and long term success of Wayve ✈️ Relocation support and visa sponsorship where applicable ✅ Hybrid working, core hours and the chance to work hands on in vehicle workshops and labs 📚 Learning and development…"
+   },
+   "semantic": 0.413,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong match in full-stack development, TypeScript, and cloud infrastructure (AWS/Azure). Experience with high-throughput data pipelines and geospatial APIs aligns well with the role's core responsibilities.",
+    "gaps": "Candidate lacks specific experience in Python, Azure, Kubernetes, and geospatial data pipelines, which are critical for this role."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Wayve%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Wayve%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Wayve%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Wayve%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Wayve%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Wayve%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Wayve%22%20%28%22Senior%20engineer%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Wayve%22%20%28%22Senior%20engineer%22%29%20%22London%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Senior Quality Engineer",
+  "company": "SKYTREE",
+  "url": "https://www.arbeitnow.nl/jobs/companies/skytree/senior-quality-engineer-amsterdam-497868",
+  "country": "DE",
+  "location": "Amsterdam, Noord-Holland, Netherlands",
+  "remote": false,
+  "posted": "2026-12-10",
+  "posted_at": "2026-12-10T15:31:16+00:00",
+  "posted_raw": 1796916676,
+  "salary": "",
+  "snippet": "We are Skytree Skytree enables a transition to a world with cleaner Air for everyone. We do this by developing and deploying smart technology that captures atmospheric carbon dioxide, enabling its use or storage to combat climate change and aid society and businesses around the world. Born out of the European Space Agency (ESA), we are a global team of highly talented scientists, engineers and bus",
+  "description": "We are Skytree Skytree enables a transition to a world with cleaner Air for everyone. We do this by developing and deploying smart technology that captures atmospheric carbon dioxide, enabling its use or storage to combat climate change and aid society and businesses around the world. Born out of the European Space Agency (ESA), we are a global team of highly talented scientists, engineers and business professionals, supported by an experienced management team. Our working culture is based on a dynamic and smart approach to business with an open and understanding attitude to others and a desire to expand the boundaries of what is possible. As we enter a new phase of growth, we are looking for a Senior Quality Engineer! Your role As Senior Quality Engineer you will be responsible for the quality process to control our product from the design, through production, logistics, final assembly and to final acceptance by the customer. You are the first point of contact for internal and external technical quality issues, whether they arise during product development, in production at our manufacturing partners, or at customer sites. You are responsible for all product-related quality documentation and for the final quality release of each product before it ships to the customer. Working closely with our Product Lifecycle Management (PLM) team, you ensure that our technical documentation and product data meet quality requirements, and you drive continuous improvement across the organization. This role reports to the Production Manager as part of the Operations department. You’ll make an impact by Fostering the development and implementation of standardized processes, methods and tools to improve efficiency and quality of activities performed. Being a key stakeholder during product definition and industrialization to ensure efficient manufacturing and maintenance of the product. Being the interface between Product Management, Product Engineering, Procurement and Manufacturing to ensure configuration control of the product definition. Translating our technical requirements to our supply partners. Exchanging Technical Product Data (TPD) with our partners. Evaluating and approving product-related quality documents. Managing product configuration and engineering change control in close collaboration with the PLM team. Managing nonconformities end to end – from reporting and root cause analysis to corrective and preventive actions (CAPA) and verification of effectiveness. Identifying process improvements and making proposals for implementation. Assisting the Procurement team with maintaining an Approved Supplier List as well as monitoring the performance of critical suppliers/partners. Performing internal and external audits and participating in risk assessments. Chairing the internal quality board, reporting on quality performance and driving follow-up on corrective and improvement actions. Keeping an end-to-end overview of the processes and evaluating the requirements of the different stakeholders. Overseeing the quality of the work performed and ensuring it meets established requirements and standards, including visual inspection of large custom-made assemblies delivered on site. Ensuring compliance with laws and regulations—such as building codes and safety standards—and reporting any potential hazards or risks. Support V&G (safety & health) coordination on deployment sites. Work with the appointed V&G coordinator at deployment sites to review the site V&G plan, verify contractor certifications per activity (VCA, NEN 3140, rigging, VVL, forklift, aerial work platform/hoogwerker), participate in safety rounds and permit-to-work, and close out HSE non-conformances through the NCR process. Maintain the FAT and SAT quality records in line with the Quality Management System (QMS), feeding supplier performance data into the CMO scorecard and quarterly business reviews (QBRs). Leading Factory Acceptance Tests (FAT) and Site Acceptance Tests (SAT) from a quality perspective. While our engineering and production teams execute the tests, you ensure they comply with Skytree's quality standards. This includes: Review and approve the FAT test plan and inspection checklists prepared by the module team before FAT execution. Review the contract manufacturer's (CMO's) FAT documentation package (test reports, material certificates, dimensional inspection, NDT, calibration certificates, weld records, pressure test records, photographic evidence) and identify gaps. Attend FAT on site at the CMO where required, based on the criticality of the module and the request from the Production Manager and responsible engineer and motivated to coach and develop a junior quality engineer. What we’re looking for Bachelor / MSc in Mechanical, Production engineering, industrial engineering or similar. Minimum 3-5 years of experience as a Quality or Manufacturing Engineer in an industrial or manufacturing environment, including supplier quality and acceptance testing (FAT/SAT). In-depth knowledge of quality tools and methods such as FMEA, control plans, first article inspection and supplier audits. Experience with ISO 9001 Quality Management System. Familiarity with European product compliance (e.g. CE marking, Machinery Directive/Regulation, Pressure Equipment Directive) and inspection of welded and pressure-bearing equipment is a plus. Solid understanding of Product Lifecycle Management (PLM) concepts and processes. Strong analytical and problem-solving skills, with experience in root cause analysis of product and process nonconformities (e.g. 8D, 5 Why). Experience with Google Workspace and Microsoft D365 or similar. Strong communication and interpersonal skills, engaging with all levels in the organization, from technical specialist to top management. You take initiative and look for better ways of working. You are based in, or willing to relocate to, the Netherlands, within commuting distance of Amsterdam. Willing to travel regularly to international suppliers and to spend around two days a week on site at our project locations in the Netherlands when projects are active. VCA-VOL certification. Familiarity with Dutch Arbobesluit Afdeling 5 and V&G-plan practice is a strong plus. Fluent in English; Dutch is a strong plus given on-site coordination with Dutch contractors. What you can expect Apart from working with great colleagues and a competitive package, you can also expect: A unique start-up environment offering organic professional and personal growth at one of the most innovative cleantech companies in Amsterdam! A diverse (38+ nationalities) and fun team to work with. Travel cost reimbursement (choose from an NS business card, lease bike, or 23ct p/km travel allowance). Recharge with 25 vacation days, plus a little extra when life throws something special your way. Enjoy the flexibility of hybrid work, with the option to work from home once a week. A vibrant office close to the Science Park train station (5 minute walk!), as well as close to the highway. Access to the Science Park and Amsterdam University cafeterias (and all the great and healthy meal options). Enjoy a free lunch every Thursday, with Skytree picking up the bill, and stick around for after-work office drinks. Fun activities, organised by our very own Champagne Committee (e.g. a cooking class or Canal Adventures at the heart of the city centre). Stay fueled with tasty fruits and snacks - because work should be enjoyable too! Note: we can offer work permit / visa sponsorship for exceptional candidates. However, we do not offer a relocation package / remuneration in case you would need to move to The Netherlands for this position. Thanks for your understanding. Questions? Need some more info, or simply have a question for us? Don’t hesitate to reach out to the head of HR, Find Jobs in Netherlands on Arbeitnow",
+  "skills": [
+   "Product & Engineering"
+  ],
+  "employment_type": "Mid, fulltime fixed term",
+  "exp_min": 3.0,
+  "exp_max": 5.0,
+  "seniority": "senior",
+  "fit": "stretch",
+  "exp_class": "C",
+  "exp_class_label": "STRETCH OPPORTUNITY",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 20.5,
+  "matched_skills": [
+   "english"
+  ],
+  "missing_skills": [
+   "dutch",
+   "technical documentation",
+   "product management",
+   "monitoring"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "caa564a6aa16",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "visa",
+    "relocation": "no",
+    "visa": "yes",
+    "evidence": "…Stay fueled with tasty fruits and snacks - because work should be enjoyable too! Note: we can offer work permit / visa sponsorship for exceptional candidates.…"
+   },
+   "semantic": 0.083,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong backend experience with Kafka, PostgreSQL, and AWS aligns with the technical quality requirements for product data and manufacturing systems.",
+    "gaps": "Lacks direct experience in product lifecycle management, manufacturing, or technical documentation."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22SKYTREE%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22SKYTREE%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Amsterdam%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22SKYTREE%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22SKYTREE%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Amsterdam%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22SKYTREE%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22SKYTREE%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Amsterdam%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22SKYTREE%22%20%28%22Senior%20engineer%22%29%20%22Amsterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22SKYTREE%22%20%28%22Senior%20engineer%22%29%20%22Amsterdam%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "seek",
+  "source_name": "Seek",
+  "title": "Civil Engineer",
+  "company": "Bulloo Shire Council",
+  "url": "https://www.seek.com.au/job/96414507",
+  "country": "AU",
+  "location": "Thargomindah, Western QLD",
+  "remote": null,
+  "posted": "2026-12-11",
+  "posted_at": "2026-12-11T00:23:07+00:00",
+  "posted_raw": "2026-12-11T00:23:07Z",
+  "salary": "$165,000 – $185,000 per year",
+  "snippet": "Lead civil engineering, infrastructure planning and capital works in outback Queensland. Enjoy an attractive remuneration package & affordable housing 1. Attractive Remuneration Competitive package + 3-year contract 2. Affordable Council Housing Housing from $185/week + relocation assistance 3. Great Work-Life Balance Fortnightly RDO + 5 weeks leave + career development",
+  "description": "",
+  "skills": [],
+  "employment_type": "Contract/Temp",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 19.7,
+  "matched_skills": [],
+  "missing_skills": [],
+  "also_on": [],
+  "query": "engineer",
+  "id": "eef64a99d87b",
+  "extra": {
+   "category": "Civil/Structural Engineering",
+   "salary_stated": true,
+   "salary_inr": 15540000,
+   "salary_lpa": 155.4,
+   "salary_text": "$165,000 – $185,000 per year",
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…Affordable Council Housing Housing from $185/week + relocation assistance 3.…"
+   },
+   "semantic": 0.0,
+   "score_confidence": "low",
+   "ai_summary": {
+    "why": "Strong background in distributed systems, high-throughput data processing, and cloud infrastructure aligns with the candidate's experience in video analytics and event processing.",
+    "gaps": "Significant gap in civil engineering fundamentals, project management, and construction site experience required for infrastructure planning and capital works."
+   },
+   "is_mnc": false,
+   "lpa": 155.4,
+   "lpa_kind": "stated",
+   "lpa_source": "the posting",
+   "pay_bonus": 8.0,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Bulloo%20Shire%20Council%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Thargomindah%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Bulloo%20Shire%20Council%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Thargomindah%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Bulloo%20Shire%20Council%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Thargomindah%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Bulloo%20Shire%20Council%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Thargomindah%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Bulloo%20Shire%20Council%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Thargomindah%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Bulloo%20Shire%20Council%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Thargomindah%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Bulloo%20Shire%20Council%22%20%28%22Senior%20engineer%22%29%20%22Thargomindah%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Bulloo%20Shire%20Council%22%20%28%22Senior%20engineer%22%29%20%22Thargomindah%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "seek",
+  "source_name": "Seek",
+  "title": "Project Engineer",
+  "company": "SRG Global",
+  "url": "https://www.seek.com.au/job/96414405",
+  "country": "AU",
+  "location": "Brisbane QLD",
+  "remote": null,
+  "posted": "2026-12-11",
+  "posted_at": "2026-12-11T00:15:22+00:00",
+  "posted_raw": "2026-12-11T00:15:22Z",
+  "salary": "",
+  "snippet": "Project Engineer role delivering water and sewer infrastructure projects in Gympie. DIDO from Brisbane or relocation available. Deliver water and sewer infrastructure projects across SEQ DIDO from Brisbane or relocation support available Reservoir, dosing and utilities project experience preferred",
+  "description": "",
+  "skills": [],
+  "employment_type": "Full time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 11.9,
+  "matched_skills": [],
+  "missing_skills": [],
+  "also_on": [],
+  "query": "engineer",
+  "id": "273ae5b734b5",
+  "extra": {
+   "category": "Project Engineering",
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…DIDO from Brisbane or relocation available.…"
+   },
+   "semantic": 0.0,
+   "score_confidence": "low",
+   "ai_summary": {
+    "why": "Strong backend experience with Kafka, PostgreSQL, and AWS aligns with project engineering's need for robust infrastructure management and system reliability.",
+    "gaps": "Lacks direct water and sewer infrastructure project delivery experience; candidate is a software engineer rather than a project delivery professional."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22SRG%20Global%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Brisbane%20QLD%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22SRG%20Global%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Brisbane%20QLD%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22SRG%20Global%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Brisbane%20QLD%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22SRG%20Global%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Brisbane%20QLD%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22SRG%20Global%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Brisbane%20QLD%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22SRG%20Global%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Brisbane%20QLD%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22SRG%20Global%22%20%28%22Senior%20engineer%22%29%20%22Brisbane%20QLD%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22SRG%20Global%22%20%28%22Senior%20engineer%22%29%20%22Brisbane%20QLD%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "seek",
+  "source_name": "Seek",
+  "title": "Engineer - Reliability",
+  "company": "MMG",
+  "url": "https://www.seek.com.au/job/96390310",
+  "country": "AU",
+  "location": "Burnie, Devonport & North West TAS",
+  "remote": null,
+  "posted": "2026-12-09",
+  "posted_at": "2026-12-09T20:50:49+00:00",
+  "posted_raw": "2026-12-09T20:50:49Z",
+  "salary": "",
+  "snippet": "Based in either Rosebery OR Burnie, TAS, we are currently seeking an experienced Reliability Engineer to join our engineering team at Rosebery Mine. Located in Rosebery or Burnie, Tasmania, 5:2 / 4:3 roster Employee benefits including discounts on health insurance, retail, travel & more Relocation support for those looking to relocate to Tasmania",
+  "description": "",
+  "skills": [],
+  "employment_type": "Full time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 11.4,
+  "matched_skills": [],
+  "missing_skills": [],
+  "also_on": [],
+  "query": "engineer",
+  "id": "9e20caa98935",
+  "extra": {
+   "category": "Mining - Engineering & Maintenance",
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…or Burnie, Tasmania, 5:2 / 4:3 roster Employee benefits including discounts on health insurance, retail, travel & more Relocation support for those looking to relocate to Tasmania"
+   },
+   "semantic": 0.0,
+   "score_confidence": "low",
+   "ai_summary": {
+    "why": "Candidate has 2 years of experience with distributed systems, Kafka, and AWS, aligning with the Reliability Engineer's need for robust infrastructure knowledge.",
+    "gaps": "Candidate lacks specific Reliability Engineering certification and direct experience with mine operations or 5:2/4:3 roster compliance."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22MMG%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Burnie%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22MMG%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Burnie%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22MMG%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Burnie%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22MMG%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Burnie%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22MMG%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Burnie%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22MMG%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Burnie%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22MMG%22%20%28%22Senior%20engineer%22%29%20%22Burnie%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22MMG%22%20%28%22Senior%20engineer%22%29%20%22Burnie%22"
+     }
+    }
+   }
+  }
+ }
+]
