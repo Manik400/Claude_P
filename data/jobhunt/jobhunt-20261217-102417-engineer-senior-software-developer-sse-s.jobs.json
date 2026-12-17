@@ -1,0 +1,428 @@
+[
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Cloud Infrastructure Engineer",
+  "company": "Loftorbital",
+  "url": "https://www.arbeitnow.fr/jobs/companies/loftorbital/cloud-infrastructure-engineer-toulouse-occitanie-364708",
+  "country": "DE",
+  "location": "Toulouse, Occitanie",
+  "remote": false,
+  "posted": "2026-12-17",
+  "posted_at": "2026-12-17T00:08:21+00:00",
+  "posted_raw": 1797466101,
+  "salary": "",
+  "snippet": "Wanna join the adventure? Loft Orbital is revolutionizing access to space by building reliable, shareable satellites that drastically reduce the time and complexity traditionally required to get to orbit. We operate satellites, fly customer payloads, and handle entire missions from end-to-end. We’re a close-knit team of space enthusiasts, software experts, and cutting-edge technologists, all worki",
+  "description": "Wanna join the adventure? Loft Orbital is revolutionizing access to space by building reliable, shareable satellites that drastically reduce the time and complexity traditionally required to get to orbit. We operate satellites, fly customer payloads, and handle entire missions from end-to-end. We’re a close-knit team of space enthusiasts, software experts, and cutting-edge technologists, all working together to make space simple for our customers. As a Cloud Infrastructure Engineer on our Cloud Infrastructure Team, you’ll play a pivotal role in maintaining and scaling our ground segment infrastructure. You’ll collaborate across development, operations, and IT to ensure the integration, delivery, and reliability of services that support our space operations on Earth and in orbit. This is an exciting opportunity to work on cutting-edge technology and help build modern automated space infrastructure. This is not your typical SRE role, we apply DevOps principles even to spacecraft control. Yes, we call it SatDevOps , and we’ll train you to operate our satellites! About the Role: Collaborate with developers and satellite operators to foster a strong SatDevOps culture . Design, implement, and maintain scalable, reliable, and secure infrastructure in a hybrid cloud environment. Improve our developer experience by building better tools, workflows, and environments. Lead efforts to automate and optimize systems, including CI/CD pipelines , infrastructure provisioning (IaC) , and deployment workflows. Own and evolve our observability stack (metrics, tracing, logs) to improve usability and performance. Grafana-centric ecosystems are a plus. Implement and advocate for best practices in software reliability, fault tolerance, and performance tuning. Proactively identify, investigate, and resolve system reliability issues , performing root cause analyses and implementing long-term fixes. Partner with teams to design and operate Software Defined Network (SDN) solutions. Contribute to a collaborative and inclusive team culture where respectful debate and continuous learning are celebrated. Must Haves: Strong experience with public cloud infrastructure , ideally GCP. Deep expertise in Kubernetes , architecture, deployment, ops, and resource optimization. Demonstrated ability to design and build scalable, highly available systems . Familiarity with Software Defined Networking (SDN) concepts and tools. Experience implementing and maintaining observability stacks (Grafana, Prometheus, Loki, etc.). Proficiency in at least one backend language: Go, Python, Rust, C/C++, or Java . Deep understanding and hands-on experience with DevOps practices : CI/CD, infrastructure as code (IaC), and automation. Proven track record of working in fast-paced, high-growth technical environments . Excellent problem-solving skills and ability to operate independently with a proactive, results-driven mindset . Strong communication skills; thrives in a multicultural, cross-functional team. Nice to Haves: Hands-on experience with GitOps frameworks (ArgoCD, FluxCD). Interest or experience in FinOps and cost-optimized architectures . Understanding of orchestration in resource-constrained environments , like space systems. Knowledge of systems engineering tools and SDLC governance. Familiarity with security practices , vulnerability scanning, threat detection, risk mitigation. Some of Our Awesome Benefits: Equity, we want you to have an active role in our success Up to 35 days of Paid Time Off (vacations & RTT ) and flexible working hours, we want you to be at your best Health and life insurance, we care about your health Lunch Vouchers, because let’s be honest, we love food! (we even have a slack channel about it #loft-gourmand ) Cross-office travel opportunities between San Francisco, Colorado, and Toulouse to learn from our differences Company and team off-sites and many other events to work & celebrate together Relocation assistance to Toulouse when applicable * Research shows that while men apply to jobs where they meet an average of 60% of the criteria, women and other underrepresented people tend to only apply when they meet 100% of the qualifications. At Loft, we value respectful debate and people who aren’t afraid to challenge assumptions. We strongly encourage you to apply, even if you don’t check all the boxes. Who We Are Loft: Space Made Simple. Founded in 2017, Loft provides governments, companies, and research institutions with a fast, reliable, and simple way to deploy missions in orbit. We integrate, launch, and operate spacecraft, offering end-to-end missions as a service across Earth observation, IoT connectivity, on-orbit AI, national security missions, and more. Leveraging our existing space infrastructure and an extensive inventory of satellite buses, Loft is reducing years-long integration and launch timelines to months. With more than 30 missions flown, Loft’s flight heritage and proven technologies enable customers to focus on their mission objectives. With a growing fleet on track to reach 30 satellites by 2027, we are scaling up quickly across our offices in San Francisco, CA | Golden, CO | and Toulouse, France to meet accelerating demand for space infrastructure. As an international company your resume will be reviewed by people across our offices so please attach a copy in English. Find more English Speaking Jobs in France on Arbeitnow",
+  "skills": [
+   "Cloud Infrastructure"
+  ],
+  "employment_type": "Full time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 45.5,
+  "matched_skills": [
+   "devops",
+   "ci/cd",
+   "observability",
+   "grafana",
+   "english",
+   "performance optimization",
+   "prometheus",
+   "java"
+  ],
+  "missing_skills": [
+   "infrastructure as code",
+   "site reliability",
+   "gcp",
+   "kubernetes",
+   "python",
+   "rust",
+   "c++",
+   "argo cd"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "ac81190b42e0",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…Toulouse to learn from our differences Company and team off-sites and many other events to work & celebrate together Relocation assistance to Toulouse when applicable * Research shows that while men apply to jobs where they meet an average of 60% of the criteria, women and other underrepresented…"
+   },
+   "semantic": 0.369,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong Java, Kafka, and observability (Grafana, Prometheus) experience aligns with SatDevOps requirements. Proven performance optimization and cloud infrastructure skills match the role.",
+    "gaps": "Lacks GCP expertise and Kubernetes experience, which are critical for this role."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Toulouse%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Toulouse%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Toulouse%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Senior%20engineer%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Senior%20engineer%22%29%20%22Toulouse%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Full Stack Engineer - Marketplace",
+  "company": "Loftorbital",
+  "url": "https://www.arbeitnow.fr/jobs/companies/loftorbital/full-stack-engineer-marketplace-toulouse-occitanie-456243",
+  "country": "DE",
+  "location": "Toulouse, Occitanie",
+  "remote": false,
+  "posted": "2026-12-17",
+  "posted_at": "2026-12-17T00:08:21+00:00",
+  "posted_raw": 1797466101,
+  "salary": "",
+  "snippet": "Wanna join the adventure? Within Loft Orbital's AI for Space team, we are building the first marketplace for space-based AI applications: the store where partners publish, deploy, and monetize AI solutions that run on satellites in orbit. Loft Orbital flies other people's payloads and software on standardized satellites. We are hiring the founding developer of that marketplace. You will work direc",
+  "description": "Wanna join the adventure? Within Loft Orbital's AI for Space team, we are building the first marketplace for space-based AI applications: the store where partners publish, deploy, and monetize AI solutions that run on satellites in orbit. Loft Orbital flies other people's payloads and software on standardized satellites. We are hiring the founding developer of that marketplace. You will work directly with the Director of Marketplace to take the platform from MVP to the system behind dozens of partner solutions, on a small team where you own features end-to-end and ship weekly. We’re hiring for one position across multiple locations - you only need to apply once. About this role: Build the Marketplace storefront, partner portal, and admin tooling. Design and implement the APIs and services behind them: catalog, onboarding, entitlements, and metering. Integrate with our mission platform (authentication, workflow triggers, solution deployment) and build connectors for third-party constellations and data providers, including asynchronous flows such as tasking requests, order status, and delivery. Own quality in production: tests, CI/CD, monitoring, and incident response. Must Haves: 4+ years building and shipping full-stack products, with at least one product you owned end to end (zero-to-one; a marketplace, developer platform, or SaaS portal is ideal), and the autonomy to work on a wide, loosely defined scope. TypeScript with Vue/Nuxt or React on the front end, and solid production backend experience in Python , Go, or Node . Strong API design, including integrating with third-party provider APIs. Production experience with asynchronous, event-driven workflows (queues, webhooks, idempotency, retries, failure recovery). Security-minded engineering: OAuth and token flows (including non-interactive API access), multi-tenant authorization, and tenant isolation. Solid web and container fundamentals (HTTP, authentication, Docker). Fluent with AI-assisted development, accountable for what you ship, and aware of its limits. Nice to Haves: Billing integrations (Stripe or similar) and usage metering. Public API or SDK design, including versioning and backward compatibility. Cloud-native experience (we run on GCP), Kubernetes, and infrastructure as code. Geospatial or earth observation exposure. Some of Our Awesome Benefits: A hybrid working arrangement: 3 days minimum in the office and 2 days working from home Equity, we want you to have an active role in our success Up to 35 days of Paid Time Off (vacations & RTT ) and flexible working hours, we want you to be at your best Health and life insurance, we care about your health Lunch Vouchers, because let’s be honest, we love food! (we even have a slack channel about it #loft-gourmand ) Cross-office travel opportunities between San Francisco, Colorado, and Toulouse to learn from our differences Company and team off-sites and many other events to work & celebrate together Relocation assistance to Toulouse when applicable * Research shows that while men apply to jobs where they meet an average of 60% of the criteria, women and other underrepresented people tend to only apply when they meet 100% of the qualifications. At Loft, we value respectful debate and people who aren’t afraid to challenge assumptions. We strongly encourage you to apply, even if you don’t check all the boxes. Who We Are Loft: Space Made Simple. Founded in 2017, Loft provides governments, companies, and research institutions with a fast, reliable, and simple way to deploy missions in orbit. We integrate, launch, and operate spacecraft, offering end-to-end missions as a service across Earth observation, IoT connectivity, on-orbit AI, national security missions, and more. Leveraging our existing space infrastructure and an extensive inventory of satellite buses, Loft is reducing years-long integration and launch timelines to months. With more than 30 missions flown, Loft’s flight heritage and proven technologies enable customers to focus on their mission objectives. With a growing fleet on track to reach 30 satellites by 2027, we are scaling up quickly across our offices in San Francisco, CA | Golden, CO | and Toulouse, France to meet accelerating demand for space infrastructure. As an international company your resume will be reviewed by people across our offices so please attach a copy in English. Find more English Speaking Jobs in France on Arbeitnow",
+  "skills": [
+   "AI Marketplace"
+  ],
+  "employment_type": "Full time",
+  "exp_min": 4.0,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "stretch",
+  "exp_class": "C",
+  "exp_class_label": "STRETCH OPPORTUNITY",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 37.1,
+  "matched_skills": [
+   "english",
+   "ci/cd",
+   "typescript",
+   "react",
+   "api design",
+   "docker"
+  ],
+  "missing_skills": [
+   "artificial intelligence",
+   "mvp",
+   "monitoring",
+   "vue",
+   "nuxt",
+   "python",
+   "node.js",
+   "event-driven"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "4c483f36ca35",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…Toulouse to learn from our differences Company and team off-sites and many other events to work & celebrate together Relocation assistance to Toulouse when applicable * Research shows that while men apply to jobs where they meet an average of 60% of the criteria, women and other underrepresented…"
+   },
+   "semantic": 0.469,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong 4+ years experience with full-stack ownership, event-driven Kafka workflows, and production-grade APIs aligns with the role's core requirements.",
+    "gaps": "Lacks specific AI/ML exposure and Node.js/Python backend experience."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Toulouse%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Toulouse%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Toulouse%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Senior%20engineer%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Senior%20engineer%22%29%20%22Toulouse%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Site Reliability Engineer (Network)",
+  "company": "Loftorbital",
+  "url": "https://www.arbeitnow.fr/jobs/companies/loftorbital/site-reliability-engineer-network-toulouse-occitanie-437235",
+  "country": "DE",
+  "location": "Toulouse, Occitanie",
+  "remote": false,
+  "posted": "2026-12-17",
+  "posted_at": "2026-12-17T00:08:21+00:00",
+  "posted_raw": 1797466101,
+  "salary": "",
+  "snippet": "Wanna join the adventure? As a Site Reliability Engineer with strong networking skills in our Cloud Infrastructure (SRE) team, you help the team own the networks that keep Loft running: cloud networking, VPN and site-to-site connectivity, segmentation, and routing across our offices, test equipment, and ground stations. You keep them reliable, observable, and secure as we scale. You coordinate wit",
+  "description": "Wanna join the adventure? As a Site Reliability Engineer with strong networking skills in our Cloud Infrastructure (SRE) team, you help the team own the networks that keep Loft running: cloud networking, VPN and site-to-site connectivity, segmentation, and routing across our offices, test equipment, and ground stations. You keep them reliable, observable, and secure as we scale. You coordinate with IT on the network components that interface with the physical infrastructure used by employees. You coordinate with the Test-Infrastructure team to ensure our test equipment is securely accessible. You’ll work the way an SRE team works: defining reliability in measurable terms (SLOs for connectivity and ground-station availability), instrumenting the systems that prove it, managing the network as code, and automating away toil so on-call load doesn’t grow with the fleet. Beyond the network, you’ll help the SRE team across its broader scope by participating in all the daily work just like a regular SRE: platform reliability and expansion, incident response, planning and user support. We’re hiring for one position across multiple locations - you only need to apply once. About this role: Participate in the design and implement Loft’s network architecture ; cloud networking, VPN/site-to-site, segmentation, and routing across offices, ground stations, and test equipment Tighten the network security posture : segmentation, access, and connectivity hardening Manage the network as code : IaC provisioning, CI/CD, and GitOps Define SLOs for connectivity and ground-station availability, and own the observability (metrics, logs, tracing) that measures them; Grafana-centric stacks a plus Investigate and resolve reliability issues with root-cause analysis and durable fixes; reduce operational toil through automation Contribute to the SRE team’s broader reliability and incident-response work, fostering the SatDevOps culture that power Loft’s DNA Must haves: 4–5 years in network engineering , with deep hands-on networking: routing, VPN/site-to-site, segmentation, DNS, firewalling Hands-on Software-Defined Networking : comfortable managing networks programmatically / as code rather than appliance-by-appliance (everything we run is IaC ) Strong public-cloud networking experience, ideally GCP (VPCs, peering, hybrid connectivity) Comfortable operating on a Kuburnetes platform (k8s, Docker) and occasionally writing code Infrastructure-as-Code (Terraform or similar) and a CI/CD-driven, GitOps workflow An SRE mindset : SLOs, observability, and reducing toil through automation Ability to debug connectivity issues in a complex, hybrid network environment Degree in Computer Science or a related field, or equivalent practical experience Nice to haves: Network certifications ( CCNP or similar) Hands-on experience with GitOps frameworks (ArgoCD, FluxCD) Interest or experience in FinOps and cost-optimized architectures Familiarity with security practices : vulnerability scanning, threat detection, risk mitigation Understanding of orchestration in resource-constrained environments , like space systems Some of Our Awesome Benefits: Equity, we want you to have an active role in our success Up to 35 days of Paid Time Off (vacations & RTT ) and flexible working hours, we want you to be at your best Health and life insurance, we care about your health Lunch Vouchers, because let’s be honest, we love food! (we even have a slack channel about it #loft-gourmand ) Cross-office travel opportunities between San Francisco, Colorado, and Toulouse to learn from our differences Company and team off-sites and many other events to work & celebrate together Relocation assistance to Toulouse when applicable * Research shows that while men apply to jobs where they meet an average of 60% of the criteria, women and other underrepresented people tend to only apply when they meet 100% of the qualifications. At Loft, we value respectful debate and people who aren’t afraid to challenge assumptions. We strongly encourage you to apply, even if you don’t check all the boxes. Who We Are Loft: Space Made Simple. Founded in 2017, Loft provides governments, companies, and research institutions with a fast, reliable, and simple way to deploy missions in orbit. We integrate, launch, and operate spacecraft, offering end-to-end missions as a service across Earth observation, IoT connectivity, on-orbit AI, national security missions, and more. Leveraging our existing space infrastructure and an extensive inventory of satellite buses, Loft is reducing years-long integration and launch timelines to months. With more than 30 missions flown, Loft’s flight heritage and proven technologies enable customers to focus on their mission objectives. With a growing fleet on track to reach 30 satellites by 2027, we are scaling up quickly across our offices in San Francisco, CA | Golden, CO | and Toulouse, France to meet accelerating demand for space infrastructure. As an international company your resume will be reviewed by people across our offices so please attach a copy in English. Find more English Speaking Jobs in France on Arbeitnow",
+  "skills": [
+   "Cloud Infrastructure"
+  ],
+  "employment_type": "Full time",
+  "exp_min": 4.0,
+  "exp_max": 5.0,
+  "seniority": "",
+  "fit": "stretch",
+  "exp_class": "C",
+  "exp_class_label": "STRETCH OPPORTUNITY",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 28.8,
+  "matched_skills": [
+   "ci/cd",
+   "observability",
+   "english",
+   "grafana",
+   "docker"
+  ],
+  "missing_skills": [
+   "site reliability",
+   "vpn",
+   "infrastructure as code",
+   "tcp/ip",
+   "dns",
+   "gcp",
+   "kubernetes",
+   "terraform"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "8402dd75a80f",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…Toulouse to learn from our differences Company and team off-sites and many other events to work & celebrate together Relocation assistance to Toulouse when applicable * Research shows that while men apply to jobs where they meet an average of 60% of the criteria, women and other underrepresented…"
+   },
+   "semantic": 0.338,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong experience with observability, Grafana, and CI/CD aligns well with the role's focus on reliability, SLOs, and automation.",
+    "gaps": "Lacks direct experience with Kubernetes, Terraform, and specific networking protocols like TCP/IP and DNS."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Toulouse%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Toulouse%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Toulouse%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Senior%20engineer%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Senior%20engineer%22%29%20%22Toulouse%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Data Center Infrastructure Engineer",
+  "company": "Mistral.ai",
+  "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/data-center-infrastructure-engineer-paris-143581",
+  "country": "DE",
+  "location": "Paris",
+  "remote": false,
+  "posted": "2026-12-17",
+  "posted_at": "2026-12-17T06:40:15+00:00",
+  "posted_raw": 1797489615,
+  "salary": "",
+  "snippet": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms. We are a dynamic, collaborative team passionate",
+  "description": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms. We are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited. The Role As a DC Infrastructure Engineer on the Data Center Engineering Operations team, you will protect the availability, safety and reliability of Mistral AI's compute infrastructure across high-density data center environments. You will identify infrastructure risks early, verify the quality of critical work, and support the delivery of new capacity without compromising live AI workloads. You will work in close partnership with the Critical Infrastructure Engineering Lead, Facility Managers, site management, IT Operations, Design & Reliability, Safety and colocation partners, providing a technical presence at sites where infrastructure complexity, expansion or provider performance requires close control and additional assurance. Your role is to safely perform, verify, challenge and coordinate complex maintenance operations, and escalate when needed. The scope spans the full infrastructure lifecycle: risk management, maintenance and change assurance, monitoring and incident response, and commissioning and handover for new data halls and capacity expansions. What You Will Do Conduct and supervise planned preventative maintenance and targeted technical inspections of electrical, mechanical, controls and life-safety systems, identifying abnormal conditions, degraded redundancy and infrastructure risks. Review single-line diagrams, mechanical schematics, equipment capacities, operating sequences and MOPs to understand failure domains and the impact of infrastructure events on AI workloads. Assess the condition and availability of critical power systems (transformers, switchgear, UPS, batteries, generators, rack power distribution) and cooling infrastructure (chillers, pumps, heat rejection, CDUs, facility-to-rack liquid-cooling interfaces). Coordinate critical work windows with IT Operations, the deployment team and internal and external stakeholders; witness selected high-risk maintenance, functional tests and restorations, verifying hold points, communications and post-work checks. Monitor read-only BMS and EPMS data to detect abnormal electrical or thermal behavior, recurring alarms and loss of redundancy, and coordinate investigations with the responsible provider or equipment specialist. Maintain site technical risk, defect and capacity registers; track action owners, mitigation deadlines and closure evidence, and escalate single points of failure and material exposures to engineering leadership and the provider. Support incident escalation and technical coordination between COLO, IT Operations and OEMs, collecting timestamped trends, logs and technical records for root cause analysis, and challenging conclusions not supported by evidence. Support commissioning readiness reviews and witness integrated systems tests for new data halls; verify acceptance evidence against agreed capacity, redundancy and operating requirements, and maintain technical punch lists before recommending acceptance. What We're Looking For Technical diploma, engineering degree or equivalent practical experience in electrical, mechanical, HVAC, controls or industrial maintenance. At least 3 years of experience in critical facilities, utilities, industrial plants or comparable mission-critical environments. Practical understanding of critical electrical and cooling systems, safe maintenance practices, redundancy and infrastructure failure modes. Ability to interpret technical drawings, operating procedures, alarms, trend data and commissioning or maintenance records. Strong troubleshooting, documentation and communication skills, with the ability to influence external technical teams without direct authority. Willingness to challenge unsafe or inadequately controlled work through agreed escalation and stop-work processes, while respecting provider switching authority and site safety procedures. Professional English and local-language proficiency as required by the assigned site; willingness to travel and participate in shift and on-call arrangements. Exposure to colocation, hyperscale or HPC environments, direct-to-chip liquid cooling, BMS/EPMS/CMMS tooling, commissioning or incident investigations is a plus. What We Offer We offer a comprehensive benefits package designed to support your well-being, growth, and work-life balance. Benefits vary by country and may include healthcare coverage, parental leave, retirement plans, relocation support, wellness programs, meal and transportation allowances, and other location-specific perks. For the most up-to-date details on benefits available in your location, please refer to our Benefits page . Privacy Policy Your privacy matters to us. You can learn more about how we handle your personal data in our Applicant Privacy Policy . Find more English Speaking Jobs in France on Arbeitnow",
+  "skills": [
+   "Engineering & Infra"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": 3.0,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "stretch",
+  "exp_class": "C",
+  "exp_class_label": "STRETCH OPPORTUNITY",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 23.1,
+  "matched_skills": [
+   "english"
+  ],
+  "missing_skills": [
+   "artificial intelligence",
+   "monitoring",
+   "transformers",
+   "team leadership"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "b90577c73836",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…Benefits vary by country and may include healthcare coverage, parental leave, retirement plans, relocation support, wellness programs, meal and transportation allowances, and other location-specific perks.…"
+   },
+   "semantic": 0.282,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong Java/Cloud experience with Kafka, PostgreSQL, and AWS aligns well with data center reliability and monitoring needs.",
+    "gaps": "Lacks direct AI infrastructure experience and team leadership skills required for this role."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Mistral.ai%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Paris%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Mistral.ai%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Paris%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Mistral.ai%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Paris%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Mistral.ai%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Paris%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Mistral.ai%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Paris%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Mistral.ai%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Paris%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Mistral.ai%22%20%28%22Senior%20engineer%22%29%20%22Paris%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Mistral.ai%22%20%28%22Senior%20engineer%22%29%20%22Paris%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Senior Avionics Engineer (EASA B2) - Heavy Maintenance",
+  "company": "OnTarget Communications",
+  "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/senior-avionics-engineer-easa-b2-heavy-maintenance-basel-190860",
+  "country": "DE",
+  "location": "Basel, Basel-Stadt, Switzerland",
+  "remote": false,
+  "posted": "2026-12-16",
+  "posted_at": "2026-12-16T15:51:24+00:00",
+  "posted_raw": 1797436284,
+  "salary": "",
+  "snippet": "Switzerland | Permanent Opportunity | Full-Time | Relocation Package Available Where Technical Expertise Meets Aviation Excellence Behind every reliable flight is an avionics specialist who can diagnose the unexpected, solve complex technical challenges, and ensure every system performs flawlessly. If you're an experienced EASA B2 Licensed Engineer looking for a long-term career move, this opportu",
+  "description": "Switzerland | Permanent Opportunity | Full-Time | Relocation Package Available Where Technical Expertise Meets Aviation Excellence Behind every reliable flight is an avionics specialist who can diagnose the unexpected, solve complex technical challenges, and ensure every system performs flawlessly. If you're an experienced EASA B2 Licensed Engineer looking for a long-term career move, this opportunity offers the chance to join a highly professional aviation environment supporting a modern and varied fleet of aircraft. We're seeking a hands-on avionics professional who enjoys a combination of troubleshooting, inspection, certification, and problem-solving. You'll be part of a skilled maintenance team responsible for ensuring aircraft meet the highest standards of safety, reliability, and regulatory compliance. The Opportunity Working within an approved maintenance environment, you'll play a key role in maintaining and certifying a range of sophisticated aircraft platforms. This position offers exposure to diverse avionics systems, advanced aircraft technologies, and a collaborative technical team dedicated to operational excellence. Location Switzerland On-site position Full-time permanent employment Relocation required Primary Responsibilities Certify avionics maintenance activities in accordance with EASA requirements. Perform inspections, modifications, repairs, testing, and fault rectification on aircraft electrical and avionics systems. Investigate and resolve technical discrepancies affecting aircraft serviceability. Carry out scheduled and unscheduled maintenance activities. Interpret technical publications, maintenance manuals, wiring diagrams, and engineering instructions. Support troubleshooting activities using diagnostic equipment and approved maintenance data. Complete maintenance records and certification paperwork accurately and efficiently. Work closely with engineering, planning, and operational teams to deliver aircraft on schedule. Support operational recovery activities and occasional off-site maintenance requirements when necessary. Contribute to continuous improvement initiatives relating to quality, safety, and reliability. What We're Looking For Valid EASA Part-66 Category B2 Licence . Minimum 4 years of practical aircraft maintenance experience . Previous certification authority on transport-category or business aircraft. Experience working on aircraft manufactured by one or more of the following: Airbus Boeing Bombardier Gulfstream Strong understanding of aircraft electrical, communication, navigation, flight management, and avionics systems. Proven fault-finding and diagnostic capabilities. Solid knowledge of EASA regulations and aviation maintenance best practices. Ability to work effectively under pressure in a safety-critical environment. Strong communication and documentation skills. Professional working proficiency in English. Willingness to relocate and build a long-term career in Switzerland. What You'll Gain Secure permanent employment with an established aviation employer. Exposure to a diverse fleet and technically advanced aircraft systems. A challenging role with significant responsibility and autonomy. Long-term career progression opportunities within a growing aviation environment. International working environment with experienced aviation professionals. Excellent quality of life in Switzerland and the opportunity to develop your career in one of Europe's leading aviation markets. Ready for Your Next Challenge? If you're an experienced EASA B2 Licensed Avionics Engineer with a passion for aircraft technology, safety, and technical excellence, we'd be delighted to hear from you. Please submit your CV in English. Find more English Speaking Jobs in Switzerland on Arbeitnow",
+  "skills": [],
+  "employment_type": "Experienced, fulltime permanent",
+  "exp_min": 4.0,
+  "exp_max": null,
+  "seniority": "senior",
+  "fit": "stretch",
+  "exp_class": "C",
+  "exp_class_label": "STRETCH OPPORTUNITY",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 17.2,
+  "matched_skills": [
+   "english"
+  ],
+  "missing_skills": [],
+  "also_on": [],
+  "query": "",
+  "id": "a5e8d33bf2e3",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…Switzerland | Permanent Opportunity | Full-Time | Relocation Package Available Where Technical Expertise Meets Aviation Excellence Behind every reliable flight is an avionics specialist who can diagnose the unexpected, solve…"
+   },
+   "semantic": 0.082,
+   "score_confidence": "low",
+   "ai_summary": {
+    "why": "Strong backend experience with high-throughput systems and optimization aligns with avionics troubleshooting and maintenance tasks.",
+    "gaps": "Lacks specific EASA Part-66 B2 license and aviation maintenance certification required for this role."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22OnTarget%20Communications%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Basel%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22OnTarget%20Communications%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Basel%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22OnTarget%20Communications%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Basel%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22OnTarget%20Communications%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Basel%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22OnTarget%20Communications%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Basel%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22OnTarget%20Communications%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Basel%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22OnTarget%20Communications%22%20%28%22Senior%20engineer%22%29%20%22Basel%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22OnTarget%20Communications%22%20%28%22Senior%20engineer%22%29%20%22Basel%22"
+     }
+    }
+   }
+  }
+ }
+]

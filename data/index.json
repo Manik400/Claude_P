@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-17T08:39:36Z",
+ "updated": "2026-12-17T10:24:17Z",
  "items": [
+  {
+   "id": "jobhunt-20261217-102417-engineer-senior-software-developer-sse-s",
+   "kind": "jobhunt",
+   "title": "engineer, senior software developer, SSE, SDE II, SDE 2, senior software engineer, software engineer II, software engineer 2, software engineer, software developer, backend engineer, backend developer, full stack engineer, full stack developer, frontend engineer, frontend developer, java developer, SWE, SDE, senior backend engineer, .NET developer, C# developer, spring boot developer, API developer",
+   "when": "2026-12-17T10:24:17Z",
+   "file": "data/jobhunt/jobhunt-20261217-102417-engineer-senior-software-developer-sse-s.html",
+   "bytes": 93940,
+   "meta": {
+    "jobs": "5",
+    "countries": "DE,AU",
+    "experience": "0-3",
+    "days": "2",
+    "hours": "",
+    "window_hours": "48",
+    "platforms_asked": "",
+    "platforms": "linkedin,seek,xing,arbeitnow,duunitori,tecnoempleo,infojobs,wellfound,tokyodev,japandev,daijob,wantedly,jobthai,themuse,landingjobs,relocateme,instahyre,adzuna,jooble,jsearch,firecrawl,apify-naukri",
+    "min_salary": "12 LPA",
+    "worldwide": "",
+    "dates_checked": "80",
+    "jobs_file": "data/jobhunt/jobhunt-20261217-102417-engineer-senior-software-developer-sse-s.jobs.json"
+   }
+  },
   {
    "id": "careers-20261217-083936-engineer-senior-software-developer-sse-s",
    "kind": "careers",
@@ -1967,28 +1989,6 @@
    "meta": {
     "jobs_file": "data/naukri/naukri-20261127-071347-naukri-openings-2026-11-27-run-1-last-24.jobs.json",
     "jobs": "50"
-   }
-  },
-  {
-   "id": "jobhunt-20261126-130456-engineer-senior-software-developer-sse-s",
-   "kind": "jobhunt",
-   "title": "engineer, senior software developer, SSE, SDE II, SDE 2, senior software engineer, software engineer II, software engineer 2, software engineer, software developer, backend engineer, backend developer, full stack engineer, full stack developer, frontend engineer, frontend developer, java developer, SWE, SDE, senior backend engineer, .NET developer, C# developer, spring boot developer, API developer",
-   "when": "2026-11-26T13:04:56Z",
-   "file": "data/jobhunt/jobhunt-20261126-130456-engineer-senior-software-developer-sse-s.html",
-   "bytes": 73742,
-   "meta": {
-    "jobs": "2",
-    "countries": "DE,AU",
-    "experience": "0-3",
-    "days": "2",
-    "hours": "",
-    "window_hours": "48",
-    "platforms_asked": "",
-    "platforms": "linkedin,seek,xing,arbeitnow,duunitori,tecnoempleo,infojobs,wellfound,tokyodev,japandev,daijob,wantedly,jobthai,themuse,landingjobs,relocateme,instahyre,adzuna,jooble,jsearch,firecrawl,apify-naukri",
-    "min_salary": "12 LPA",
-    "worldwide": "",
-    "dates_checked": "80",
-    "jobs_file": "data/jobhunt/jobhunt-20261126-130456-engineer-senior-software-developer-sse-s.jobs.json"
    }
   },
   {
