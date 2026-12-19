@@ -19,6 +19,11 @@ skipped and the run still logs. The rewrite is also abandoned if the file
 changed while we were reading it, so a second refresh appending at that moment
 does not lose its line - the next prune picks the old lines up anyway.
 
+The task also fires on wake, unlock and reconnect. MIN_GAP keeps those extra
+starts from refreshing more often than the schedule means to: a run that begins
+within it of the last "ok" line exits 0 without opening a browser.
+`--force` refreshes regardless.
+
 Exit code is main.py's own: 0 refreshed, 1 refresh failed, 2 session expired.
 """
 from __future__ import annotations
@@ -34,6 +39,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 LOG_FILE = ROOT / "logs" / "refresh.log"
 KEEP = timedelta(hours=24)
+MIN_GAP = timedelta(minutes=30)
 STAMP = "%Y-%m-%d %H:%M:%S"
 LINE_RE = re.compile(r"^(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2})\b")
 
@@ -120,6 +126,18 @@ def prune(now: datetime | None = None) -> tuple[int, int]:
     return (len(kept), 0)
 
 
+def last_ok() -> datetime | None:
+    """When the last successful refresh was logged, or None."""
+    for line in reversed((_read_text() or "").splitlines()):
+        match = LINE_RE.match(line)
+        if match and line[match.end():].split()[:1] == ["ok"]:
+            try:
+                return datetime.strptime(match.group(1), STAMP)
+            except ValueError:
+                continue
+    return None
+
+
 def _verdict(code: int, output: str) -> tuple[str, str]:
     """Turn main.py's exit code into the words that go in the log."""
     if code == 0:
@@ -179,6 +197,11 @@ def main(argv: list[str]) -> int:
     if "--prune" in argv:
         print(f"  {LOG_FILE}: kept {kept} line(s), dropped {dropped} older than 24 h")
         return 0
+    if "--force" not in argv:
+        last = last_ok()
+        if last and timedelta(0) <= datetime.now() - last < MIN_GAP:
+            print(f"  Skipped: already refreshed at {last.strftime(STAMP)}")
+            return 0
     return run_refresh()
 
 

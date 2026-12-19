@@ -87,13 +87,44 @@ def use_local_gh(cwd):
     sh(["git", "config", "--local", "--add", key, "!'%s' auth git-credential" % gh], cwd=cwd)
 
 
+# A git call never outlives NET_TIMEOUT_S, so a lock older than this belongs to a process
+# that was killed (PC restarted mid-run), not to one still working.
+STALE_LOCK_S = 15 * 60
+
+
+def clear_leftovers(target):
+    """Undo what a killed run left in this clone: dead *.lock files and a half-done rebase.
+
+    One dead .git/AUTO_MERGE.lock (2026-12-07) made every later rebase stop, and its abort
+    fail too, for two weeks. `rebase --quit` forgets the rebase and leaves HEAD and the
+    files as they are, so nothing waiting to be committed is lost.
+    """
+    git_dir = os.path.join(target, ".git")
+    for folder, dirs, files in os.walk(git_dir):
+        if "objects" in dirs:
+            dirs.remove("objects")
+        for name in files:
+            path = os.path.join(folder, name)
+            try:
+                if name.endswith(".lock") and time.time() - os.path.getmtime(path) > STALE_LOCK_S:
+                    os.remove(path)
+                    print("pages_git: removed a dead lock (%s)" % os.path.relpath(path, git_dir), file=sys.stderr)
+            except OSError:
+                pass
+    if any(os.path.isdir(os.path.join(git_dir, d)) for d in ("rebase-merge", "rebase-apply")):
+        sh(["git", "rebase", "--quit"], cwd=target, check=False, capture=True)
+        print("pages_git: cleared an unfinished rebase", file=sys.stderr)
+
+
 def checkout(target, repo_url):
     target = os.path.abspath(target)
     if os.path.isdir(os.path.join(target, ".git")):
+        clear_leftovers(target)
         sh(["git", "remote", "set-url", "origin", repo_url], cwd=target)
         r = sh(["git", "fetch", "--depth", "1", "origin", BRANCH], cwd=target, check=False, capture=True)
         if r.returncode == 0:
-            sh(["git", "reset", "-q", "--hard", "FETCH_HEAD"], cwd=target)
+            # back onto the branch as well: a cleared rebase leaves HEAD detached
+            sh(["git", "checkout", "-q", "-f", "-B", BRANCH, "FETCH_HEAD"], cwd=target)
         ensure_identity(target)
         use_local_gh(target)
         return
@@ -113,6 +144,7 @@ def checkout(target, repo_url):
 
 def push(target, message):
     target = os.path.abspath(target)
+    clear_leftovers(target)
     sh(["git", "add", "-A"], cwd=target)
     if sh(["git", "diff", "--cached", "--quiet"], cwd=target, check=False).returncode == 0:
         # nothing new to commit - but a commit made earlier and never pushed still goes
@@ -129,10 +161,6 @@ def push(target, message):
             return
         print("pages_git: push rejected (attempt %d), rebasing..." % (attempt + 1), file=sys.stderr)
         print(r.stderr, file=sys.stderr)
-        # A previous run may have died mid-rebase (auth failure etc.); clear it or every retry fails.
-        git_dir = os.path.join(target, ".git")
-        if os.path.isdir(os.path.join(git_dir, "rebase-merge")) or os.path.isdir(os.path.join(git_dir, "rebase-apply")):
-            sh(["git", "rebase", "--abort"], cwd=target, check=False, capture=True)
         err = r.stderr or ""
         if "denied" in err or "403" in err:
             raise SystemExit(
@@ -141,7 +169,12 @@ def push(target, message):
                 "  set \"repo_url\" in %LOCALAPPDATA%\\JobHuntPhone\\config.json to git@github-personal:Manik400/Claude_P.git\n"
                 "  (or remove the wrong github.com entry in Windows Credential Manager)")
         sh(["git", "fetch", "origin", BRANCH], cwd=target, check=False)
-        rebase_keeping_both(target)
+        mine = sh(["git", "rev-parse", "HEAD"], cwd=target, capture=True).stdout.strip()
+        if not rebase_keeping_both(target):
+            # Stay on our own commit. Left on the branch's tip, the next push has nothing to
+            # send, succeeds, and reports "published" for work that never left this PC.
+            clear_leftovers(target)
+            sh(["git", "reset", "-q", "--hard", mine], cwd=target)
         time.sleep(2 + attempt * 3)
     raise SystemExit("pages_git: could not push after 5 attempts")
 

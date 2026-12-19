@@ -140,10 +140,14 @@ def _edit_trigger(heading: str) -> str:
 
 EDITORS: dict[str, dict[str, list[str]]] = {
     "resume_headline": {
-        "trigger": [_edit_trigger("Resume headline"), "#lazyResumeHead .edit.icon"],
-        "input": ["#resumeHeadlineTxt", "textarea[name='resumeHeadline']"],
+        # First entries: the profile page as redesigned around 2026-12-11 (hashed
+        # class names, so anchor on aria-label / role). The rest is the old page.
+        "trigger": ["[aria-label='Edit Resume headline']",
+                    _edit_trigger("Resume headline"), "#lazyResumeHead .edit.icon"],
+        "input": ["[role='dialog'] textarea#FIELD_GPT_TEXTAREA_EDIT",
+                  "#resumeHeadlineTxt", "textarea[name='resumeHeadline']"],
         # Note: btn-dark-ot, not btn-dark-ob. Only one Save is visible at a time.
-        "save": ["#saveHeadline", "button.btn-dark-ot:visible", "button:has-text('Save'):visible"],
+        "save": ["[role='dialog'] button[aria-label='Save']", "#saveHeadline", "button.btn-dark-ot:visible", "button:has-text('Save'):visible"],
     },
     "profile_summary": {
         "trigger": [_edit_trigger("Profile summary"), "#lazyProfileSummary .edit.icon"],

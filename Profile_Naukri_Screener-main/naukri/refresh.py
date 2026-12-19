@@ -45,10 +45,12 @@ def refresh(state_path: Path = DEFAULT_STATE, headless: bool = True) -> bool:
             page.wait_for_timeout(1500)
 
             current = None
+            field = None
             for selector in editor["input"]:
                 locator = page.locator(selector).first
                 if locator.count():
                     current = locator.input_value(timeout=5000)
+                    field = locator
                     break
             if not current:
                 raise RuntimeError("Could not read the current resume headline.")
@@ -57,6 +59,12 @@ def refresh(state_path: Path = DEFAULT_STATE, headless: bool = True) -> bool:
             _fill_first(page, editor["input"], new_text, "resume headline input")
             page.wait_for_timeout(500)
             _click_first(page, editor["save"], "resume headline save button")
+            # A saved dialog closes. One still open means Naukri refused the edit,
+            # which must not be logged as a refresh.
+            try:
+                field.wait_for(state="hidden", timeout=15000)
+            except Exception:
+                raise RuntimeError("Clicked Save but the headline dialog stayed open - not saved.")
             page.wait_for_timeout(3000)
 
             _record(True, new_text)

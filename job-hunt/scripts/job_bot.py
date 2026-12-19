@@ -338,12 +338,44 @@ def latest_run_dir(root=None):
     return max(runs, key=os.path.getmtime) if runs else None
 
 
+# The search settings on their own, so --like-last outlives the run folders: those are
+# deleted after 30 days, and losing them all stopped every scheduled round from 2026-10-30.
+SETTINGS_FILE = "last_settings.json"
+SETTINGS_KEYS = ("roles", "experience_label", "countries", "resume_path", "hours", "platforms_asked")
+
+
+def settings_path(root=None):
+    return os.path.join(os.path.abspath(os.path.expanduser(root or DEFAULT_OUT_ROOT)), SETTINGS_FILE)
+
+
+def save_settings(meta, root=None):
+    """Remember this run's search settings. Never fails the run."""
+    path = settings_path(root)
+    try:
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path + ".tmp", "w", encoding="utf-8") as f:
+            json.dump({k: meta.get(k) for k in SETTINGS_KEYS}, f, ensure_ascii=False, indent=1)
+        os.replace(path + ".tmp", path)
+    except OSError as e:
+        print(f"could not save {path}: {e}", file=sys.stderr)
+
+
+def load_settings(root=None):
+    try:
+        with open(settings_path(root), encoding="utf-8") as f:
+            meta = json.load(f)
+    except (OSError, ValueError):
+        return None
+    return meta if isinstance(meta, dict) and meta.get("roles") else None
+
+
 def apply_like_last(args, log):
-    """Fill --role/--experience/--countries/--resume from the newest run."""
+    """Fill --role/--experience/--countries/--resume from the newest run, or from the
+    settings file when no run folder is left."""
     last = latest_run_dir(args.out_root)
-    if not last:
+    meta = load_run(last)[1] if last else load_settings(args.out_root)
+    if not meta:
         raise SystemExit("--like-last: no earlier run found under " + os.path.abspath(os.path.expanduser(args.out_root or DEFAULT_OUT_ROOT)))
-    _, meta, _, _ = load_run(last)
     args.role = args.role or list(meta.get("roles") or [])
     args.experience = args.experience or meta.get("experience_label") or None
     if not args.countries and meta.get("countries"):
@@ -361,7 +393,7 @@ def apply_like_last(args, log):
         args.hours = meta["hours"]
     if not getattr(args, "sources", None) and meta.get("platforms_asked"):
         args.sources = ",".join(meta["platforms_asked"])
-    log(f"like-last: roles={args.role} experience={args.experience} countries={args.countries} resume={os.path.basename(args.resume or '') or '-'} (from {os.path.basename(last)})")
+    log(f"like-last: roles={args.role} experience={args.experience} countries={args.countries} resume={os.path.basename(args.resume or '') or '-'} (from {os.path.basename(last) if last else SETTINGS_FILE})")
     return args
 
 
@@ -465,6 +497,8 @@ def cmd_run(args):
     if args.resume:
         log(f"resume: {args.resume}")
     meta, statuses, jobs = do_search(args, run_dir, log)
+    if getattr(args, "like_last", False) or not load_settings(args.out_root):
+        save_settings(dict(meta, resume_path=args.resume or ""), args.out_root)
     # Never the same job twice: applied to / removed (the tracker) or listed by an
     # earlier report (seen.json) - the report shows only what is new to you.
     from jobbot import memory

@@ -135,14 +135,31 @@ $first.Repetition = New-CimInstance -ClientOnly `
 $logon = New-ScheduledTaskTrigger -AtLogOn -User "$env:USERDOMAIN\$env:USERNAME"
 $logon.Delay = "PT3M"
 
+# The extra starts that cover sleep, lock and lost network. refresh_log.py skips
+# a run that comes within 30 min of the last good one, so these never over-refresh.
+#   unlock  - StateChange 8
+#   wake    - Kernel-Power 507 is "left Modern Standby" (S0 laptops such as this
+#             one never log Power-Troubleshooter 1, which is the S3 equivalent)
+#   network - NetworkProfile 10000, "connected"
+$ns = "Root/Microsoft/Windows/TaskScheduler"
+$unlock = New-CimInstance -CimClass (Get-CimClass -Namespace $ns -ClassName MSFT_TaskSessionStateChangeTrigger) -ClientOnly -Property @{
+    StateChange = 8; UserId = "$env:USERDOMAIN\$env:USERNAME"; Delay = "PT1M"; Enabled = $true }
+$eventClass = Get-CimClass -Namespace $ns -ClassName MSFT_TaskEventTrigger
+$wake = New-CimInstance -CimClass $eventClass -ClientOnly -Property @{
+    Enabled = $true; Delay = "PT2M"
+    Subscription = '<QueryList><Query Id="0" Path="System"><Select Path="System">*[System[Provider[@Name=''Microsoft-Windows-Kernel-Power''] and EventID=507]]</Select><Select Path="System">*[System[Provider[@Name=''Microsoft-Windows-Power-Troubleshooter''] and EventID=1]]</Select></Query></QueryList>' }
+$net = New-CimInstance -CimClass $eventClass -ClientOnly -Property @{
+    Enabled = $true; Delay = "PT1M"
+    Subscription = '<QueryList><Query Id="0" Path="Microsoft-Windows-NetworkProfile/Operational"><Select Path="Microsoft-Windows-NetworkProfile/Operational">*[System[EventID=10000]]</Select></Query></QueryList>' }
+
 Register-ScheduledTask `
     -TaskName $name `
     -Action $action `
-    -Trigger @($first, $logon) `
+    -Trigger @($first, $logon, $unlock, $wake, $net) `
     -Settings $settings `
     -Description "Naukri profile refresh: bump the last-modified timestamp every $Every minutes so recruiter search keeps surfacing the profile. One line per run in logs\refresh.log, trimmed to the last 24 h." | Out-Null
 
-Write-Host "Scheduled ${name}: first run in about a minute, then every $Every minutes, forever."
+Write-Host "Scheduled ${name}: first run in about a minute, then every $Every minutes, forever, plus on logon, unlock, wake and reconnect."
 Write-Host "Each run is hidden (no console, no browser window) and stops after $LimitMinutes min at the latest."
 Write-Host ""
 Write-Host "State / next run:  ...\schedule_refresh.ps1 -Show"
