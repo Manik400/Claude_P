@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-20T11:30:00Z",
+ "updated": "2026-12-20T13:13:57Z",
  "items": [
+  {
+   "id": "applications-20261220-131357-applications-sent",
+   "kind": "applications",
+   "title": "Applications sent",
+   "when": "2026-12-20T13:13:57Z",
+   "file": "data/applications/applications-20261220-131357-applications-sent.html",
+   "bytes": 33433896,
+   "meta": {}
+  },
   {
    "id": "careers-20261220-113000-engineer-senior-software-developer-sse-s",
    "kind": "careers",
@@ -20,15 +29,6 @@
     "list_sha": "ec840ae28566",
     "list_count": "9110"
    }
-  },
-  {
-   "id": "applications-20261220-104412-applications-sent",
-   "kind": "applications",
-   "title": "Applications sent",
-   "when": "2026-12-20T10:44:12Z",
-   "file": "data/applications/applications-20261220-104412-applications-sent.html",
-   "bytes": 33355059,
-   "meta": {}
   },
   {
    "id": "jobhunt-20261220-094728-engineer-senior-software-developer-sse-s",
