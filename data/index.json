@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-20T07:55:44Z",
+ "updated": "2026-12-20T08:13:51Z",
  "items": [
+  {
+   "id": "applications-20261220-081351-applications-sent",
+   "kind": "applications",
+   "title": "Applications sent",
+   "when": "2026-12-20T08:13:51Z",
+   "file": "data/applications/applications-20261220-081351-applications-sent.html",
+   "bytes": 33268192,
+   "meta": {}
+  },
   {
    "id": "careers-20261220-075544-engineer-senior-software-developer-sse-s",
    "kind": "careers",
@@ -84,15 +93,6 @@
     "dates_checked": "53",
     "jobs_file": "data/jobhunt/jobhunt-20261220-053804-engineer-senior-software-developer-sse-s.jobs.json"
    }
-  },
-  {
-   "id": "applications-20261220-034332-applications-sent",
-   "kind": "applications",
-   "title": "Applications sent",
-   "when": "2026-12-20T03:43:32Z",
-   "file": "data/applications/applications-20261220-034332-applications-sent.html",
-   "bytes": 33130211,
-   "meta": {}
   },
   {
    "id": "naukri-20261220-011311-naukri-openings-2026-11-23-run-3",
