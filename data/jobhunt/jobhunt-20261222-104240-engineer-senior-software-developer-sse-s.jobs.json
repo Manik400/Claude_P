@@ -1,0 +1,98 @@
+[
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Senior Software Engineer",
+  "company": "Swisscom",
+  "url": "https://www.arbeitnow.nl/jobs/companies/swisscom/senior-software-engineer-rotterdam-84660",
+  "country": "DE",
+  "location": "Rotterdam, Zuid-Holland, Netherlands",
+  "remote": false,
+  "posted": "2026-12-21",
+  "posted_at": "2026-12-21T09:31:31+00:00",
+  "posted_raw": 1797845491,
+  "salary": "ce, and language course Salary range: 60,000 to 70,000 euros gross per year including holiday allowa",
+  "snippet": "Senior Software Engineer At Swisscom, we are driving the transformation of mobile data & voice services. As part of the Enabling & Transformation, we work with cutting-edge technologies to prepare our teams for future-ready platforms, capabilities, and skills. As part of the Enabling & Transformation team, the role focuses on delivering innovative platforms and services, including orchestration, i",
+  "description": "Senior Software Engineer At Swisscom, we are driving the transformation of mobile data & voice services. As part of the Enabling & Transformation, we work with cutting-edge technologies to prepare our teams for future-ready platforms, capabilities, and skills. As part of the Enabling & Transformation team, the role focuses on delivering innovative platforms and services, including orchestration, inventory management, and infrastructure solutions, while enabling end-to-end testing and automation. The position is responsible for developing methodologies, tooling, and closed-loop automation capabilities that accelerate production readiness and support the adoption of next-generation technologies. You will collaborate closely with a high-performing engineering team, internal telecom engineering groups, infrastructure providers, and business stakeholders to drive technology transformation and advance automation initiatives across the organization. Why this role matters? You set direction in undefined space - there is no existing playbook to inherit, and the discipline you build becomes the standard others build on. Your impact is horizontal and enterprise wide by design, driven through engineering excellence, platform tooling, and collaboration across teams. Success is visible and concrete: adoption of your solutions and the delivery of closed-loop automation systems that continuously enhance operational efficiency, reliability, and service quality across the organization. What impact will you have? Contribute to the development of a robust and scalable product portfolio by taking ownership and negotiate of end-to-end customer needs, from requirements gathering and solution design through to delivery and user acceptance testing. Maintain, improve and support existing infrastructure platform and tooling stack based on Kubernetes platform. Build and extend a Python-based e2e test automation framework for virtual network components. Validate component-level protocol behaviour (TCP/IP, DNS, IPsec/VPN, routing, firewall policy) as well as full end-to-end network scenarios. AI Tooling: Design and maintain centralised agents. Enabling the agents to integrate with existing Swisscom tools and data sources. Must- haves: Degree in computer science or equivalent working experience Proficiency in at least one programming language or framework such as Vue.js, Python, or Go. Solid experience with containerisation and cloud-native ecosystems, including Kubernetes, Helm, and GitOps practices. Solid networking fundamentals understanding (TCP/IP, DNS, VPN, IPsec, routing, firewall policy concepts) . Experience TDD (Test driven development), BDD (behaviour driven development) and Spec driven development. Hands-on experience using AI-powered development tools to improve engineering productivity and accelerate solution delivery. Understanding of how AI tools can support automation, operational efficiency, and faster time-to-market for products and services. Curious, open mindset with strong analytical thinking and problem-solving skills. Team player who is eager to learn and open to share knowledge. Experience engaging with stakeholders to gather requirements and deliver effective solutions. Strong negotiation and influencing skills, with the ability to promote and drive adoption of internal products and services. Effective written and verbal communication skills in English. Nice-to-haves: Java and/or Ruby knowledge. Experience with Terraform. Experience with Playwright. Knowledge of telecom networking concepts (VPN, VLAN, VNFs, BGP, MPLS) and understanding of telecom fundamentals, including Netconf, routing protocols, switching, and IP addressing. Want to know more about us? We are serving the Swiss market as Switzerland’s leading IT & Telecom company. Thus, we are actively driving digitalization and networking, and tapping new paths for our customers and our employees. Our values are sparking passion, aim high and standing true. Since 2019, we have been building up the coolest DevOps Center with a wonderful office at the World Trade Center in the heart of Rotterdam. We are currently recruiting IT passionate professionals who are keen on developing high-quality software, have an agile mindset and appreciate the collaboration with motivated colleagues from all over the world. What's in it for you? Work environment Agile way of working, multi-cultural work environment promoting work-life balance Autonomy, flexibility, opportunity and growth Cool office space in the World Trade Center Rotterdam! Are you coming to the office by bike or car? You can park right here at the office Be a part of our events to build a stronger Swisscom community - for example, culture lunches, fun quizzes, game nights and a lot more! Allowances Full relocation support (Housing, settling in, etc.) for you and your family 200 euros per month Telephone/internet allowance 275 euros per month contribution to health insurance 5 Paid training days and access to Swisscom learning platforms Travel allowance reimbursement 500 euros home office allowance Gym subscription, Tax advice, and language course Salary range: 60,000 to 70,000 euros gross per year including holiday allowance Leaves policy Work from abroad possibility for one month per year Care, bereavement, maternity and paternity leaves 25 days paid vacation days plus Dutch national holidays Contract terms To begin with you will receive a fixed term contract (one year), after 6 months of your employment with us, after a feedback meeting with the team, there is a possibility of extending the contract The salary ranges mentioned in our Job Descriptions are base annual gross salaries including the 8% holiday allowance Find more English Speaking Jobs in Netherlands on Arbeitnow",
+  "skills": [
+   "IT & DevOps"
+  ],
+  "employment_type": "Mid, fulltime fixed term",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "senior",
+  "fit": "stretch",
+  "exp_class": "C",
+  "exp_class_label": "STRETCH OPPORTUNITY",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 49.8,
+  "matched_skills": [
+   "devops",
+   "english",
+   "agile",
+   "test automation",
+   "java"
+  ],
+  "missing_skills": [
+   "telecommunications",
+   "vpn",
+   "artificial intelligence",
+   "kubernetes",
+   "python",
+   "tcp/ip",
+   "dns",
+   "tdd"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "d7f5aa33606f",
+  "extra": {
+   "salary_stated": true,
+   "salary_inr": 6440000,
+   "salary_lpa": 64.4,
+   "salary_text": "ce, and language course Salary range: 60,000 to 70,000 euros gross per year including holiday allowa",
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…a stronger Swisscom community - for example, culture lunches, fun quizzes, game nights and a lot more! Allowances Full relocation support (Housing, settling in, etc.) for you and your family 200 euros per month Telephone/internet allowance 275 euros per month contribution to health insurance 5…"
+   },
+   "semantic": 0.284,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong Java and Kafka experience aligns with the candidate's background in distributed systems and automation, though the role requires Kubernetes, Python, and AI tooling which are not currently highlighted.",
+    "gaps": "Missing critical skills: Kubernetes, Python, AI/ML, and telecommunications protocols."
+   },
+   "is_mnc": false,
+   "lpa": 64.4,
+   "lpa_kind": "stated",
+   "lpa_source": "the posting",
+   "pay_bonus": 8.0,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Swisscom%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Rotterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Swisscom%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Rotterdam%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Swisscom%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Rotterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Swisscom%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Rotterdam%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Swisscom%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Rotterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Swisscom%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Rotterdam%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Swisscom%22%20%28%22Senior%20engineer%22%29%20%22Rotterdam%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Swisscom%22%20%28%22Senior%20engineer%22%29%20%22Rotterdam%22"
+     }
+    }
+   }
+  }
+ }
+]
