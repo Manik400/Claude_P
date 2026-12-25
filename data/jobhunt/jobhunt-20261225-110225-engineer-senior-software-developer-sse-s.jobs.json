@@ -1,0 +1,370 @@
+[
+ {
+  "source": "linkedin",
+  "source_name": "LinkedIn",
+  "title": "Junior Software Engineer – Banking Alliance Hiring Sprint (Clearing & Settlement / Custody)",
+  "company": "Scalable Capital",
+  "url": "https://www.linkedin.com/jobs/view/4504674924",
+  "country": "DE",
+  "location": "Berlin, Berlin, Germany",
+  "remote": null,
+  "posted": "2026-12-23",
+  "posted_at": null,
+  "posted_raw": "1 day ago",
+  "salary": "ady entrusted more than €50 billion to the platform. Founded in 2014, Scalable Capital now empl",
+  "snippet": "Scalable Capital is a leading digital investment and banking platform with a full banking licence, empowering people across Europe to shape their own finances. Scalable Broker makes it easy and affordable for clients to invest professionally in stocks, ETFs, cryptocurrencies, and derivatives, as well as set up savings plans. Scalable Wealth, the digital wealth management service, offers clients pr",
+  "description": "Scalable Capital is a leading digital investment and banking platform with a full banking licence, empowering people across Europe to shape their own finances. Scalable Broker makes it easy and affordable for clients to invest professionally in stocks, ETFs, cryptocurrencies, and derivatives, as well as set up savings plans. Scalable Wealth, the digital wealth management service, offers clients professional investment in ETF portfolios, and is also adopted as a white-label solution by banks and other B2B partners. The company’s offerings are rounded off by attractive interest rates, loans, and private equity. With the European Investor Exchange, Scalable Capital offers an exchange specifically for retail investors. Over one million clients have already entrusted more than €50 billion to the platform. Founded in 2014, Scalable Capital now employs over 700 people across Munich, Berlin, Vienna, Milan, and London. Together with the founding and management team, including Erik Podzuweit and Florian Prucker, they are working on a new generation of financial services. Visit our finance blog or check out our Social Media channels to find out what our Expert Teams have to say. Our Company Values guide us every day in how we work and collaborate. To learn more about them, you can find our values here (English). Job Description About the Role As part of our Banking Alliance Hiring Sprint , we are looking for talented Junior Software Engineers to join our Banking Engineering teams at Scalable Capital. This hiring initiative brings together candidates interested in starting or developing their software engineering careers within our banking and technology environment. Rather than recruiting for a single position, we assess candidates across multiple Engineering opportunities to identify the best possible match between their skills, interests and the needs of our teams. Successful candidates may join either our Clearing & Settlement or Custody teams, contributing to the development of business-critical financial infrastructure, services and workflows. You will work alongside experienced engineers, develop your technical skills and help build reliable, scalable and compliant financial services. Your Responsibilities Contribute to the development and evolution of business-critical financial services across Clearing & Settlement and Custody using Kotlin, Java and Spring Boot. Work closely with experienced engineers in cross-functional teams, learning agile practices, Domain-Driven Design, code reviews, automated testing and continuous delivery. Help develop and maintain reliable financial infrastructure and workflows, supporting processes such as clearing, settlement and custody. Learn to build and operate cloud-native applications on AWS, including containerised services on ECS and event-driven workloads on Lambda. Support reliable delivery and operations through infrastructure as code, CI/CD pipelines, observability and monitoring. Write clean, secure, well-tested and maintainable code, with guidance and regular feedback from the team. Contribute to delivering resilient, scalable and compliant financial services to production. Develop your engineering skills and contribute to the team's culture of quality, collaboration and continuous improvement. Use AI-assisted development tools to explore solutions, write and improve code, and develop tests, taking responsibility for understanding and validating the results while following the team’s security and data privacy practices. Qualifications A university degree in a relevant field of study (e.g. computer science, engineering or sciences), a comparable qualification, or equivalent practical experience. Practical experience with Kotlin or Java and Spring Boot, gained through internships, working-student roles, personal projects or university projects. A solid understanding of object-oriented programming, API development, relational databases and automated testing. An interest in Domain-Driven Design and translating business requirements into clear software solutions. Curiosity about cloud-native development, distributed systems and AWS. A quality and security mindset, with attention to clean, maintainable and reliable code. An interest in financial infrastructure, banking services and complex financial workflows, and the motivation to learn quickly. Clear communication skills, a collaborative mindset and openness to feedback. Familiarity with AI-assisted development tools through university work, personal projects or practical experience, and a willingness to learn how to use them effectively and responsibly, including understanding and testing AI-generated code. The Banking Alliance Hiring Sprint – What to Expect Our Banking Alliance Hiring Sprint follows a structured and accelerated recruitment process, bringing together candidates and hiring teams across our Banking Engineering organisation. Instead of applying to just one individual vacancy, you will be considered for the most suitable Junior Engineering opportunity across Clearing & Settlement and Custody, based on your experience, technical skills and interests. The process consists of the following stages: 1. Application & Screening Submit your application during the official application period. Our Talent Acquisition team will review applications on a rolling basis. 2. Initial Interview Shortlisted candidates will be invited to an initial interview with one of our participating Engineering Hiring Managers. Interviews will take place throughout the screening period. 3. Online Technical Assessment Candidates progressing from the initial interview stage may be invited to complete a technical assignment tailored to the Engineering role that best matches their profile. You will have five working days to complete and submit the assignment. 4. Onsite Assessment Day – Berlin Successful candidates will be invited to our onsite Assessment Day in Berlin. This final stage will include further assessments and the opportunity to meet our teams and learn more about the roles and working environment. 5. Final Decision & Offer Following the onsite Assessment Day, successful candidates will receive feedback and, where applicable, an offer call on the following day. Additional Information Be part of one of the fastest-growing and most visible Fintech startups in Europe, creating innovative services that have a substantial impact on the lives of our customers Work with an international, diverse, inclusive, and ever-growing team that loves creating the best products for our clients Be productive with the latest hardware and tools Learn and grow by joining our in-house knowledge sharing or career development sessions and spending your individual Education Budget Learn and experience German culture first hand by joining our free German language classes International relocation support is provided if required Opportunity to work from abroad Benefit from an attractive compensation package and from the company pension scheme Monthly contribution of 50% for the ‘Deutschland Jobticket’ Say goodbye to order commissions and say hello to your complimentary subscription of Scalable Capital's PRIME+ Broker Enjoy flexible and discounted sports activities with Urban Sports Club",
+  "skills": [],
+  "employment_type": "Full-time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "junior",
+  "fit": "fit",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 58.9,
+  "matched_skills": [
+   "java",
+   "spring",
+   "test automation",
+   "ci/cd",
+   "aws",
+   "german",
+   "english",
+   "agile",
+   "code review",
+   "observability",
+   "distributed systems"
+  ],
+  "missing_skills": [
+   "artificial intelligence",
+   "kotlin",
+   "domain-driven design",
+   "ecs",
+   "event-driven",
+   "lambda",
+   "infrastructure as code",
+   "monitoring"
+  ],
+  "also_on": [],
+  "query": "engineer",
+  "id": "li4504674924",
+  "extra": {
+   "linkedin_id": "4504674924",
+   "seniority_level": "Director",
+   "details_fetched": true,
+   "salary_stated": true,
+   "salary_inr": 9568000,
+   "salary_lpa": 95.7,
+   "salary_text": "ady entrusted more than €50 billion to the platform. Founded in 2014, Scalable Capital now empl",
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…Budget Learn and experience German culture first hand by joining our free German language classes International relocation support is provided if required Opportunity to work from abroad Benefit from an attractive compensation package and from the company pension scheme Monthly…"
+   },
+   "semantic": 0.329,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong Java/Spring Boot experience, Kafka, and AWS skills align with the core banking infrastructure requirements.",
+    "gaps": "Lacks specific domain knowledge in banking compliance, Kotlin proficiency, and cloud-native infrastructure as code."
+   },
+   "is_mnc": false,
+   "lpa": 95.7,
+   "lpa_kind": "stated",
+   "lpa_source": "the posting",
+   "pay_bonus": 8.0,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Scalable%20Capital%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Berlin%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Scalable%20Capital%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Berlin%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Scalable%20Capital%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Berlin%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Scalable%20Capital%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Berlin%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Scalable%20Capital%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Berlin%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Scalable%20Capital%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Berlin%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Scalable%20Capital%22%20%28%22Senior%20engineer%22%29%20%22Berlin%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Scalable%20Capital%22%20%28%22Senior%20engineer%22%29%20%22Berlin%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Software Engineer, Web Crawling",
+  "company": "Exa",
+  "url": "https://www.arbeitnow.ch/jobs/companies/exa/software-engineer-web-crawling-zurich-56042",
+  "country": "DE",
+  "location": "Zurich",
+  "remote": false,
+  "posted": "2026-12-24",
+  "posted_at": "2026-12-24T18:40:11+00:00",
+  "posted_raw": 1798137611,
+  "salary": "ctober 2026, we crossed $100 million in annualized revenue and 2 billion searches per month. We",
+  "snippet": "About Exa Exa is going beyond the web to organize all of the world’s information. We built our own search index and retrieval models from scratch. Today, more than 1,000,000 developers and 8,000 customers build on Exa, including Cursor and Cognition. In October 2026, we crossed $100 million in annualized revenue and 2 billion searches per month. We raised a $500 million Series D led by Menlo Ventu",
+  "description": "About Exa Exa is going beyond the web to organize all of the world’s information. We built our own search index and retrieval models from scratch. Today, more than 1,000,000 developers and 8,000 customers build on Exa, including Cursor and Cognition. In October 2026, we crossed $100 million in annualized revenue and 2 billion searches per month. We raised a $500 million Series D led by Menlo Ventures, alongside TCV, Tiger Global, Sapphire Ventures, and Evantic Capital, with continued backing from a16z, Benchmark, Lightspeed, Y Combinator, and NVIDIA. Our team of researchers, engineers, builders, and former founders is based in San Francisco, with offices in New York, London, Zurich, and Singapore. About the Role As a Web Crawler engineer, you'd be responsible for crawling the entire web. Basically build Google-scale crawling! Who You Are You have extensive experience building and scaling web crawlers, or would be excited to ramp up very quickly You have experience with some high performance language (C++, Rust, etc.) You are familiar with TypeScript, Playwright, modern web design, CDP (Chrome DevTools Protocol) You’re comfortable optimizing a system to an exceptional degree You care about the problem of finding high quality knowledge and recognize how important this is for the world What You Could Do Build a distributed crawler that can handle 100M+ pages per day Optimize crawl politeness and rate limiting across thousands of domains Design systems to detect and handle dynamic content, JavaScript rendering, and anti-bot measures Create intelligent crawl scheduling and prioritization algorithms for maximum coverage efficiency Logistics Location: This is an in-person opportunity in Zurich. Visas: We're happy to sponsor international candidates (e.g., STEM OPT, OPT, H1B, O1, TN). While we cannot guarantee your visa, we have historically been successful in sponsoring candidates from all over the world. If you receive an offer, our team will work hard to get you a visa. Benefits: We offer premium healthcare benefits (medical, dental, vision), fertility benefits, 16 weeks of fully paid parental leave for all new parents, and a monthly wellness stipend to all of our employees. Exa is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, creed, color, religion, sex, sexual orientation, gender identity or expression, national origin, disability, age, veteran status, marital status, pregnancy or related conditions, criminal histories consistent with applicable law, or any other basis protected by applicable law. Find more English Speaking Jobs in Switzerland on Arbeitnow",
+  "skills": [
+   "Engineering"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 56.1,
+  "matched_skills": [
+   "typescript",
+   "javascript",
+   "data structures",
+   "english"
+  ],
+  "missing_skills": [
+   "c++",
+   "rust",
+   "playwright",
+   "design systems"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "eb1883c31dbc",
+  "extra": {
+   "salary_stated": true,
+   "salary_inr": 2042208,
+   "salary_lpa": 20.4,
+   "salary_text": "ctober 2026, we crossed $100 million in annualized revenue and 2 billion searches per month. We",
+   "reloc": {
+    "label": "visa",
+    "relocation": "unknown",
+    "visa": "yes",
+    "evidence": "…Visas: We're happy to sponsor international candidates (e.g., STEM OPT, OPT, H1B, O1, TN).…"
+   },
+   "semantic": 0.393,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong background in high-throughput web scraping with Kafka, PostgreSQL, and AWS. Proven track record of optimizing systems for 100M+ records and cutting runtime significantly.",
+    "gaps": "Lacks direct experience with C++, Rust, Playwright, or modern CDP/Design Systems."
+   },
+   "is_mnc": false,
+   "lpa": 20.4,
+   "lpa_kind": "stated",
+   "lpa_source": "the posting",
+   "pay_bonus": 8.0,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Exa%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Zurich%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Exa%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Zurich%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Exa%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Zurich%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Exa%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Zurich%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Exa%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Zurich%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Exa%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Zurich%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Exa%22%20%28%22Senior%20engineer%22%29%20%22Zurich%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Exa%22%20%28%22Senior%20engineer%22%29%20%22Zurich%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Graduate Applied AI Engineer",
+  "company": "Resonance",
+  "url": "https://www.arbeitnow.com/jobs/companies/resonance/graduate-applied-ai-engineer-berlin-74945",
+  "country": "DE",
+  "location": "Berlin",
+  "remote": false,
+  "posted": "2026-12-24",
+  "posted_at": "2026-12-24T15:40:14+00:00",
+  "posted_raw": 1798126814,
+  "salary": "",
+  "snippet": "TLDR: We’re looking for top 1%, high agency, AI-forward graduates to join the first graduate cohort at Resonance in Berlin as Applied AI Engineers. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital, to deploy AI into the economy and rebuild businesses for the AI era. You’ll work at the frontier and solve real problems in an environm",
+  "description": "TLDR: We’re looking for top 1%, high agency, AI-forward graduates to join the first graduate cohort at Resonance in Berlin as Applied AI Engineers. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital, to deploy AI into the economy and rebuild businesses for the AI era. You’ll work at the frontier and solve real problems in an environment that champions ownership, autonomy and innovation at pace. Who we are Resonance is an applied AI company. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital. Our mission is to close the AI diffusion gap and rebuild businesses for the AI era. We're looking to hire Europe’s elite AI talent, and we're building our Berlin hub to serve clients across Germany, Austria and Switzerland. Why now We believe the economic diffusion of AI is the major challenge of the next decade. Foundation models are advancing far faster than organisations can absorb them; the bottleneck is embedding AI deeply into the core processes of a company to drive an inflection in pace and create organisational advantage. Europe is falling behind on AI, and we exist to help its businesses build real, defensible advantage from it rather than simply adopting it. The role As a Graduate Applied AI Engineer in Berlin, you’ll build production AI systems for our clients across DACH from your first month, working alongside Senior Applied AI Engineers who review your code and coach you. You’ll ship agents, integrations, data pipelines and evals, working across the stack from the AI layer to the client’s core systems and the interfaces people use. You’ll sit with the people who do the work today, see how AI changes it, and help client teams run and extend what we build. You’ll also contribute to Resonance’s own AI products and shared platform, take on more ownership as you grow, and help shape how we train, build and grow as one of our first graduate cohort. Your first year: Comprehensive training when you join, covering AI engineering, our platform and how we work with clients. You’ll be on a client team from your first month, in a small team where you know everyone by name, founders included, and work closely with colleagues in London. Nobody expects you to know it all when you start: asking for help early is part of the job, and senior people make time for it. You’ll start as a Junior Engineer and typically become an Engineer within 18–24 months. What we’re looking for: You take the initiative, learn fast and go looking for hard problems. You’re AI-obsessed, trying new models and tools the day they come out. You’re finishing a degree in Computer Science or a closely related subject, such as Software Engineering, Computer Engineering, Data Science or Mathematics with a strong programming component, or you graduated in one in the last two years, and you can show what you’re capable of through your grades, competitions, internships, societies or things you’ve built. You write good code in Python or TypeScript and have built something with LLMs: a project, a hackathon entry or an open-source contribution. A software engineering internship, ideally at a startup or fast-moving product team, AI side projects or a company you founded are a plus, and so is German for client work in DACH. If you don’t tick every box, apply anyway. What we offer: Competitive total compensation plus equity. Instead of one product at one company, you’ll ship several production AI systems a year across industries, and help build our own AI products and platform. You’ll learn alongside engineers and operators who have embedded AI into 50+ businesses, in a team aiming to be one of the most talent-dense in Europe and worldwide. Europe is falling behind on AI, and every build moves another European business to the right side of the productivity chasm. Logistics: Berlin, 3+ days a week in the office or at client sites, mostly in DACH and Europe. English is our working language; German is a plus. We can sponsor visas for eligible candidates. Start date Summer 2027 (dates to be confirmed). We also offer Summer 2027 internships for students in the penultimate year of their degree. Apply Send your CV with your grades, your GitHub if you have one, and a short note on something you've built with AI. We hire people from every background and judge them on what they've built. If you don't tick every box, apply anyway. Resonance is an equal opportunity employer. We welcome applications regardless of age, disability, gender reassignment, marriage or civil partnership, pregnancy or maternity, race, religion or belief, sex or sexual orientation. If you need adjustments at any stage, tell us and we'll make them. Find more English Speaking Jobs in Germany on Arbeitnow",
+  "skills": [
+   "Engineering"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "junior",
+  "fit": "fit",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 27.1,
+  "matched_skills": [
+   "german",
+   "english",
+   "typescript"
+  ],
+  "missing_skills": [
+   "artificial intelligence",
+   "anthropic",
+   "data pipelines",
+   "data science",
+   "python",
+   "llm",
+   "embedded"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "1af5c36c7da8",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "visa",
+    "relocation": "unknown",
+    "visa": "yes",
+    "evidence": "…We can sponsor visas for eligible candidates.…"
+   },
+   "semantic": 0.095,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong Java/Python background with Kafka, PostgreSQL, and AWS experience aligns well with AI engineering workflows. Native German and English skills support seamless collaboration in the Berlin hub.",
+    "gaps": "Lacks direct AI/ML experience and Python proficiency, requiring training on foundational models and data pipelines."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Resonance%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Berlin%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Resonance%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Berlin%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Resonance%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Berlin%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Resonance%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Berlin%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Resonance%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Berlin%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Resonance%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Berlin%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Resonance%22%20%28%22Senior%20engineer%22%29%20%22Berlin%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Resonance%22%20%28%22Senior%20engineer%22%29%20%22Berlin%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Applied AI Engineer",
+  "company": "Resonance",
+  "url": "https://www.arbeitnow.com/jobs/companies/resonance/applied-ai-engineer-berlin-5119",
+  "country": "DE",
+  "location": "Berlin",
+  "remote": false,
+  "posted": "2026-12-24",
+  "posted_at": "2026-12-24T15:40:14+00:00",
+  "posted_raw": 1798126814,
+  "salary": "",
+  "snippet": "TLDR: We’re looking for top 1%, high agency, AI-forward engineers to be part of our early team at Resonance in Berlin. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital, to deploy AI into the economy and rebuild businesses for the AI era. You’ll work at the frontier and solve real problems in an environment that champions ownership,",
+  "description": "TLDR: We’re looking for top 1%, high agency, AI-forward engineers to be part of our early team at Resonance in Berlin. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital, to deploy AI into the economy and rebuild businesses for the AI era. You’ll work at the frontier and solve real problems in an environment that champions ownership, autonomy and innovation at pace. Who we are Resonance is an applied AI company. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital. Our mission is to close the AI diffusion gap and rebuild businesses for the AI era. We're looking to hire Europe’s elite AI talent, and we're building our Berlin hub to serve clients across Germany, Austria and Switzerland. Why now We believe the economic diffusion of AI is the major challenge of the next decade. Foundation models are advancing far faster than organisations can absorb them; the bottleneck is embedding AI deeply into the core processes of a company to drive an inflection in pace and create organisational advantage. Europe is falling behind on AI, and we exist to help its businesses build real, defensible advantage from it rather than simply adopting it. The role As an Applied AI Engineer in Berlin, you’ll build the production AI systems behind Resonance’s client engagements across DACH, driving a dramatic acceleration in productivity or a step change in growth for our key clients. You will work at the AI frontier alongside Senior AI Engineers, owning features, integrations and evals end to end. You’ll build and ship agentic systems, from agents and MCP servers into client systems to retrieval and the product around them, working across the stack from data pipelines and the AI layer to the client’s core systems and the interfaces people use. You’ll build evals and observability from day one, take features from first prototype to production, and deploy and extend what we build inside client environments, shipping at pace with the latest AI coding tools. You’ll grow with the firm by contributing to Resonance’s own AI products and shared platform, turning what you learn on each build into reusable components, and taking on more ownership as you grow. What we’re looking for: You have extreme agency and a bias for action, thrive on ambiguity, and are AI-obsessed, getting hands-on with new models and tools the day they hit the market. You typically have up to four years building software at a startup, a scale-up, a fast-moving product team or your own company. You write production Python or TypeScript, have shipped software with an LLM at its core, at work or on your own projects, and have iterated on prompts, agent loops and evals. You’re at home with messy real-world data, APIs and SQL, you ship fast without cutting corners, and you enjoy solving problems with technical and non-technical people. You have consistently been among the top performers in high-performing environments, at university or at work. Forward deployed experience, AI side projects or a company you founded are a plus, and so is German for client work in DACH. What we offer: Competitive total compensation plus equity. Most engineers get one shot at a startup. Here you build many products, not one: our own AI products and platform, and several production AI systems a year across industries. You’ll learn fast alongside people who have embedded AI into 50+ businesses, with scope that grows as fast as your impact. Europe is falling behind on AI, and every build moves another European business to the right side of the productivity chasm. As one of our first engineers in Berlin, you’ll shape how we build, operate and grow. Logistics: Berlin, 3+ days a week in the office or at client sites, mostly in DACH and Europe. English is our working language; German is a plus. We can sponsor visas for eligible candidates, and start dates are flexible. Apply Send your CV, your GitHub profile and a short note on the AI system you're proudest of shipping and the impact it delivered. We hire people from every background and judge them on what they've built. If you don't tick every box, apply anyway. Resonance is an equal opportunity employer. We welcome applications regardless of age, disability, gender reassignment, marriage or civil partnership, pregnancy or maternity, race, religion or belief, sex or sexual orientation. If you need adjustments at any stage, tell us and we'll make them. Find Jobs in Germany on Arbeitnow",
+  "skills": [
+   "Engineering"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 25.1,
+  "matched_skills": [
+   "german",
+   "observability",
+   "typescript",
+   "sql",
+   "english"
+  ],
+  "missing_skills": [
+   "artificial intelligence",
+   "anthropic",
+   "ai agents",
+   "data pipelines",
+   "python",
+   "llm",
+   "embedded"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "d59e6f8a63ee",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "visa",
+    "relocation": "unknown",
+    "visa": "yes",
+    "evidence": "…We can sponsor visas for eligible candidates, and start dates are flexible.…"
+   },
+   "semantic": 0.164,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong Java/SQL background with Kafka, TimescaleDB, and observability skills aligns well with AI engineering workflows.",
+    "gaps": "Lacks direct AI/ML experience and Python proficiency, missing critical skills for AI agent and LLM integration."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Resonance%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Berlin%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Resonance%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Berlin%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Resonance%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Berlin%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Resonance%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Berlin%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Resonance%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Berlin%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Resonance%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Berlin%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Resonance%22%20%28%22Senior%20engineer%22%29%20%22Berlin%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Resonance%22%20%28%22Senior%20engineer%22%29%20%22Berlin%22"
+     }
+    }
+   }
+  }
+ }
+]
