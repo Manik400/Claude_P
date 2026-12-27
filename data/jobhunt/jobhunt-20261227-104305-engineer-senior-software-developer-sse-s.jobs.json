@@ -1,0 +1,260 @@
+[
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Flight Dynamics Software Engineer",
+  "company": "Loftorbital",
+  "url": "https://www.arbeitnow.fr/jobs/companies/loftorbital/flight-dynamics-software-engineer-toulouse-occitanie-324053",
+  "country": "DE",
+  "location": "Toulouse, Occitanie",
+  "remote": false,
+  "posted": "2026-12-26",
+  "posted_at": "2026-12-26T03:09:31+00:00",
+  "posted_raw": 1798254571,
+  "salary": "",
+  "snippet": "Wanna join the adventure? Loft Orbital is looking for a Flight Dynamics Software Engineer to join the Ground Platform organization. You'll work on a small and driven team, developing our flight dynamics software stack so that it can: Scale to fly 50+ satellites in orbit in a highly automated, reliable, and safe (from a collision avoidance perspective) manner Enable new conops and customer missions",
+  "description": "Wanna join the adventure? Loft Orbital is looking for a Flight Dynamics Software Engineer to join the Ground Platform organization. You'll work on a small and driven team, developing our flight dynamics software stack so that it can: Scale to fly 50+ satellites in orbit in a highly automated, reliable, and safe (from a collision avoidance perspective) manner Enable new conops and customer missions with demanding orbit determination, stationkeeping, and attitude performance requirements We're looking for someone with a solid theoretical understanding of astrodynamics, operational flight-dynamics experience, and software-engineering foundations. If you enjoy solving hard problems and working in a fast-paced and supportive environment, we'd love to hear from you. We’re hiring for one position across multiple locations - you only need to apply once. About this role: Implement and improve upon algorithms for orbit determination, orbit propagation, maneuver planning (stationkeeping/orbit transfer), conjunction assessment, collision avoidance, and attitude modeling, contributing to our open-source astrodynamics tooling that powers both flight operations and simulation work across the company Develop and maintain the in-house flight dynamics ground software backend applications that compute, store, and serve our fleet’s ephemerides, maneuvers, conjunctions, target orbits, etc Interface with systems and mission engineers to help translate technical mission requirements and customer demands into operational outcomes in orbit Support satellite operations engineers by providing astrodynamics expertise during LEOP/anomalies/conjunction response and assisting with configuring our software stack for various customer missions Must Haves: Bachelor's degree in physics or an engineering discipline 2+ years of professional experience in flight dynamics or astrodynamics, with a deep understanding of at least some of: orbital mechanics, state estimation, maneuver planning, conjunction assessment, and attitude modeling Experience designing and developing Python libraries and backend services, including at least one service with an API and a database (for example PostgreSQL) that you personally designed and built Fundamentals of numerical methods: solvers, optimization, and simulation techniques Excellent communication skills, both written and verbal Nice to Haves: Master’s degree in physics or an engineering discipline Proficiency in astrodynamics tools such as STK, Astrogator, GMAT, OreKit, Monte, Copernicus, OpenSpaceToolkit, or equivalent Demonstrated practical experience in spacecraft constellation flight dynamics operations Demonstrated practical experience building high-performance backend software applications and/or libraries Capable of solving complex problems within a highly collaborative environment Some of Our Awesome Benefits: A hybrid working arrangement: 3 days minimum in the office and 2 days working from home Equity, we want you to have an active role in our success Up to 35 days of Paid Time Off (vacations & RTT ) and flexible working hours, we want you to be at your best Health and life insurance, we care about your health Lunch Vouchers, because let’s be honest, we love food! (we even have a slack channel about it #loft-gourmand ) Cross-office travel opportunities between San Francisco, Colorado, and Toulouse to learn from our differences Company and team off-sites and many other events to work & celebrate together Relocation assistance to Toulouse when applicable * Research shows that while men apply to jobs where they meet an average of 60% of the criteria, women and other underrepresented people tend to only apply when they meet 100% of the qualifications. At Loft, we value respectful debate and people who aren’t afraid to challenge assumptions. We strongly encourage you to apply, even if you don’t check all the boxes. Who We Are Loft: Space Made Simple. Founded in 2017, Loft provides governments, companies, and research institutions with a fast, reliable, and simple way to deploy missions in orbit. We integrate, launch, and operate spacecraft, offering end-to-end missions as a service across Earth observation, IoT connectivity, on-orbit AI, national security missions, and more. Leveraging our existing space infrastructure and an extensive inventory of satellite buses, Loft is reducing years-long integration and launch timelines to months. With more than 30 missions flown, Loft’s flight heritage and proven technologies enable customers to focus on their mission objectives. With a growing fleet on track to reach 30 satellites by 2027, we are scaling up quickly across our offices in San Francisco, CA | Golden, CO | and Toulouse, France to meet accelerating demand for space infrastructure. As an international company your resume will be reviewed by people across our offices so please attach a copy in English. Find Jobs in France on Arbeitnow",
+  "skills": [
+   "Ground Platform"
+  ],
+  "employment_type": "Full time",
+  "exp_min": 2.0,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "fit",
+  "exp_class": "A",
+  "exp_class_label": "DIRECT MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 49.2,
+  "matched_skills": [
+   "data structures",
+   "postgresql",
+   "english"
+  ],
+  "missing_skills": [
+   "python",
+   "iot",
+   "artificial intelligence"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "dcec1a93c1b6",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…Toulouse to learn from our differences Company and team off-sites and many other events to work & celebrate together Relocation assistance to Toulouse when applicable * Research shows that while men apply to jobs where they meet an average of 60% of the criteria, women and other underrepresented…"
+   },
+   "semantic": 0.292,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong backend experience with PostgreSQL, Kafka, and AWS aligns with the role's database and API requirements. However, the candidate lacks critical astrodynamics expertise and Python proficiency needed for orbit determination and simulati",
+    "gaps": "Missing core astrodynamics knowledge and Python skills required for flight dynamics software."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Toulouse%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Toulouse%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Toulouse%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Senior%20engineer%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Senior%20engineer%22%29%20%22Toulouse%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Senior Software Engineer - Test Infrastructure",
+  "company": "Loftorbital",
+  "url": "https://www.arbeitnow.fr/jobs/companies/loftorbital/senior-software-engineer-test-infrastructure-toulouse-occitanie-436873",
+  "country": "DE",
+  "location": "Toulouse, Occitanie",
+  "remote": false,
+  "posted": "2026-12-26",
+  "posted_at": "2026-12-26T03:09:31+00:00",
+  "posted_raw": 1798254571,
+  "salary": "",
+  "snippet": "Wanna join the adventure? At Loft Orbital, we have just successfully launched multiple satellites that we fly and operate ourselves. With these satellites in orbit and a wave of exciting missions launching soon, we are scaling up quickly as a global company. We are looking for a Test Infrastructure Engineer to join the team building and maintaining Loft’s test infrastructure internationally across",
+  "description": "Wanna join the adventure? At Loft Orbital, we have just successfully launched multiple satellites that we fly and operate ourselves. With these satellites in orbit and a wave of exciting missions launching soon, we are scaling up quickly as a global company. We are looking for a Test Infrastructure Engineer to join the team building and maintaining Loft’s test infrastructure internationally across our Golden, CO and Toulouse, France sites. About this role: As a Test Infrastructure Engineer , you will primarily help design, develop, and deploy our test infrastructure and the tools for automating both our hardware and software testing, which will help us scale as a company.Sitting between the spacecraft and all the other teams, you will have a big impact in ensuring that every element of our satellite works without any bugs.We are looking for engineers with a product mindset, who have a good understanding of embedded systems, networking, data exchange protocols, and experience with setting up software infrastructures. Additionally, we are looking for someone who is: Able to work independently with some guidance. People owning their work is important to us! Able to wear multiple hats as needs arise. We are a small company disrupting an entire industry! Not afraid to get out of their comfort zone to explore and learn. Technologies are evolving at rapid rates, and we must stay relevant! Key responsibilities include: Design, build, deploy, and maintain high-fidelity Hardware-in-the-Loop ( HIL ) testbeds that emulate spacecraft systems, sensors, and communication links. Design, build, deploy, and maintain Electrical Ground Support Equipment (EGSE) that interfaces with space vehicles under Assembly, Integration & Tests, allowing Validation and Verification of spacecrafts and their software before their launch campaigns. Develop tools and frameworks that allow teams to simulate faults, edge cases, and mission scenarios that are difficult or costly to reproduce with physical hardware alone. Work closely with systems, software, hardware, and operations teams to understand evolving test requirements and integrate feedback into the platforms. Maintain and extend test infrastructure to support continuous integration (CI) pipelines, ensuring every code change is validated with realistic system-level tests. Troubleshoot complex system issues spanning software, embedded hardware, networking, and system configuration. Our culture at Loft Orbital promotes collaboration and ownership among our developers, fostering efforts hand in hand with other teams, internally and externally. Must Haves: 2+ years working with Linux systems, including configuration, debugging, and system-level troubleshooting. Strong understanding of networking fundamentals ( OSI layers, packet analysis, data exchange protocols like TCP/IP and UDP ). Hands-on experience with embedded systems or low-level hardware (Raspberry Pi, Arduino, microcontrollers, or similar). Proficiency in Python (3.9+) for building test automation frameworks, device drivers, or test orchestration tools. Experience containerizing applications with Docker. Familiarity with at least one modern CI tool (e.g., Jenkins, GitLab CI, Buildkite, CircleCI) and integrating test pipelines. Nice to Haves: Experience designing or automating complex HIL / SIL testbed, signal conditioning, fault injection, or hardware emulation. Experience with “Infrastructure-as-Code” systems, specifically NixOS. Familiarity with networking simulation tools (e.g., network emulators, virtual switches) for testing data flows under realistic mission constraints. Interest or experience with hardware test automation frameworks (e.g., custom Python-based test rigs). Master’s degree in Computer Science or a similar field. Some of Our Awesome Benefits: Equity, we want you to have an active role in our success Up to 35 days of Paid Time Off (vacations & RTT ) and flexible working hours, we want you to be at your best Health and life insurance, we care about your health Lunch Vouchers, because let’s be honest, we love food! (we even have a slack channel about it #loft-gourmand ) Cross-office travel opportunities between San Francisco, Colorado, and Toulouse to learn from our differences Company and team off-sites and many other events to work & celebrate together Relocation assistance to Toulouse when applicable * Research shows that while men apply to jobs where they meet an average of 60% of the criteria, women and other underrepresented people tend to only apply when they meet 100% of the qualifications. At Loft, we value respectful debate and people who aren’t afraid to challenge assumptions. We strongly encourage you to apply, even if you don’t check all the boxes. Who We Are Loft: Space Made Simple. Founded in 2017, Loft provides governments, companies, and research institutions with a fast, reliable, and simple way to deploy missions in orbit. We integrate, launch, and operate spacecraft, offering end-to-end missions as a service across Earth observation, IoT connectivity, on-orbit AI, national security missions, and more. Leveraging our existing space infrastructure and an extensive inventory of satellite buses, Loft is reducing years-long integration and launch timelines to months. With more than 30 missions flown, Loft’s flight heritage and proven technologies enable customers to focus on their mission objectives. With a growing fleet on track to reach 30 satellites by 2027, we are scaling up quickly across our offices in San Francisco, CA | Golden, CO | and Toulouse, France to meet accelerating demand for space infrastructure. As an international company your resume will be reviewed by people across our offices so please attach a copy in English. Find Jobs in France on Arbeitnow",
+  "skills": [
+   "Test Infrastructure"
+  ],
+  "employment_type": "Full time",
+  "exp_min": 2.0,
+  "exp_max": null,
+  "seniority": "senior",
+  "fit": "fit",
+  "exp_class": "A",
+  "exp_class_label": "DIRECT MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 41.3,
+  "matched_skills": [
+   "test automation",
+   "ci/cd",
+   "linux",
+   "docker",
+   "english"
+  ],
+  "missing_skills": [
+   "embedded",
+   "python",
+   "tcp/ip",
+   "raspberry pi",
+   "arduino",
+   "jenkins",
+   "gitlab ci",
+   "circleci"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "e9a9cb4fab8a",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…Toulouse to learn from our differences Company and team off-sites and many other events to work & celebrate together Relocation assistance to Toulouse when applicable * Research shows that while men apply to jobs where they meet an average of 60% of the criteria, women and other underrepresented…"
+   },
+   "semantic": 0.334,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong experience with CI/CD, Docker, Linux, and microservices aligns with Loft's test infrastructure needs.",
+    "gaps": "Lacks embedded systems and Python experience required for HIL/EGSE testing."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Toulouse%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Toulouse%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Toulouse%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Senior%20engineer%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Senior%20engineer%22%29%20%22Toulouse%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Research Engineer, Product",
+  "company": "True Talent Solutions Partners",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/research-engineer-product-london-472195",
+  "country": "DE",
+  "location": "London",
+  "remote": false,
+  "posted": "2026-12-27",
+  "posted_at": "2026-12-27T03:40:14+00:00",
+  "posted_raw": 1798342814,
+  "salary": "elated field is a plus. Compensation & Benefits Salary: $200,000 to $400,000 annually. Visa sponsorship is",
+  "snippet": "About the Role Join an early product team at an AI company, bringing research engineering experience to tools that help organizations adapt models to their work. You will work closely with company leadership to shape ideas, build products, and get them in front of users quickly. What You'll Do Take early product ideas from training code and data pipelines through to user-facing interfaces. Apply s",
+  "description": "About the Role Join an early product team at an AI company, bringing research engineering experience to tools that help organizations adapt models to their work. You will work closely with company leadership to shape ideas, build products, and get them in front of users quickly. What You'll Do Take early product ideas from training code and data pipelines through to user-facing interfaces. Apply supervised fine-tuning, preference optimization, and reinforcement learning to address different model-training needs. Build accurate evaluations that support iterative model improvement and automate parts of the evaluation-building process. Ship products quickly and iterate based on user feedback. What We're Looking For At least 3 years of experience as a research engineer, research scientist, or member of technical staff, with an engineering focus. Hands-on experience with large-scale training of models with billions or more parameters, and across post-training areas such as SFT, reinforcement learning, reward models, evaluations, or safety alignment. Experience building model-training infrastructure and tools, evaluations, and product software. Strong PyTorch skills and a background in AI research, AI infrastructure, or model-focused product engineering. Experience building automated research or post-training systems is valuable, as are startup founding experience and expertise in inference, serving, hardware, kernel optimization, or mixture-of-experts models. Advanced study in computer science or a related field is a plus. Compensation & Benefits Salary: $200,000 to $400,000 annually. Visa sponsorship is available. Location On-site in London, England, United Kingdom. Compensation: $200K – $400K • $200K – $400K Find Jobs in United Kingdom on Arbeitnow",
+  "skills": [
+   "Client Roles"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": 3.0,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "stretch",
+  "exp_class": "C",
+  "exp_class_label": "STRETCH OPPORTUNITY",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 21.7,
+  "matched_skills": [],
+  "missing_skills": [
+   "artificial intelligence",
+   "team leadership",
+   "data pipelines",
+   "reinforcement learning",
+   "pytorch"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "b3b4a0af08ad",
+  "extra": {
+   "salary_stated": true,
+   "salary_inr": 33600000,
+   "salary_lpa": 336.0,
+   "salary_text": "elated field is a plus. Compensation & Benefits Salary: $200,000 to $400,000 annually. Visa sponsorship is",
+   "reloc": {
+    "label": "visa",
+    "relocation": "unknown",
+    "visa": "yes",
+    "evidence": "…Visa sponsorship is available.…"
+   },
+   "semantic": 0.21,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong Java/Python background with Kafka, PostgreSQL, and AWS experience aligns well with AI infrastructure and data pipeline needs.",
+    "gaps": "Lacks direct PyTorch, reinforcement learning, and large-scale model training experience."
+   },
+   "is_mnc": false,
+   "lpa": 336.0,
+   "lpa_kind": "stated",
+   "lpa_source": "the posting",
+   "pay_bonus": 8.0,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22True%20Talent%20Solutions%20Partners%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22True%20Talent%20Solutions%20Partners%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22London%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22True%20Talent%20Solutions%20Partners%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22True%20Talent%20Solutions%20Partners%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22London%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22True%20Talent%20Solutions%20Partners%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22True%20Talent%20Solutions%20Partners%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22London%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22True%20Talent%20Solutions%20Partners%22%20%28%22Senior%20engineer%22%29%20%22London%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22True%20Talent%20Solutions%20Partners%22%20%28%22Senior%20engineer%22%29%20%22London%22"
+     }
+    }
+   }
+  }
+ }
+]
