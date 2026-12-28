@@ -1,0 +1,269 @@
+[
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "IT Operations Engineer",
+  "company": "Stealthrocketrystartup",
+  "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/it-operations-engineer-germany-90993",
+  "country": "DE",
+  "location": "Germany",
+  "remote": false,
+  "posted": "2026-12-27",
+  "posted_at": "2026-12-27T18:40:14+00:00",
+  "posted_raw": 1798396814,
+  "salary": "asis, have just crossed €10m in revenue for our first operating year and are applying our knowl",
+  "snippet": "We are looking for an IT Operations Engineer to help build, operate, and secure the infrastructure that supports our rapidly growing company. This is a broad role an early, hyper scaling startup. You will work across enterprise IT, server administration, hosting, DevOps, user support, and information security. The role combines hands-on technical operations with the opportunity to develop robust,",
+  "description": "We are looking for an IT Operations Engineer to help build, operate, and secure the infrastructure that supports our rapidly growing company. This is a broad role an early, hyper scaling startup. You will work across enterprise IT, server administration, hosting, DevOps, user support, and information security. The role combines hands-on technical operations with the opportunity to develop robust, well-managed IT environments for engineering, manufacturing, testing, and business operations. We are looking for someone who understands that reliable IT is essential to a high-performance engineering organisation and that processes and platforms need to be scalable from initial implementation. You should be comfortable working across both Windows and Linux environments, troubleshooting directly, and improving systems rather than simply maintaining them. About us We’re a Germany-based rocketry startup currently in stealth mode, scaling up rapidly to meet the demand for high-performance, reliable, and scalable solid propulsion technologies for space and defense applications. We are already launching ballistic rockets on a regular basis, have just crossed €10m in revenue for our first operating year and are applying our knowledge toward the development of an orbital rocket. We are working hard to build something truly spectacular. To thrive here you will need to be comfortable working at pace, with the autonomy to make decisions and execute on them quickly. If you’re excited by hard technical challenges and want a role where you will make a real difference each day to the future of the company, we may be the place for you. At our company, job titles and career progression are earned, not determined by years of experience alone. They reflect the responsibility you take on and the dedication you bring to each project. If you’re ready to rise to the challenge, we’d love to hear from you. Key responsibilities Operate and improve IT infrastructure across servers, endpoints, identity systems, Microsoft 365, Exchange, Active Directory, and related services. Manage Windows and Linux systems, including configuration, patching, backups, monitoring, troubleshooting, and lifecycle management. Support hosting and DevOps activities, including deployments, automation, system reliability, and operational documentation. Manage user access, permissions, devices, software, and IT support requests across the organisation. Help design and maintain secure, segregated, and reliable IT environments for engineering, operations, and business functions. Support IT processes including incident management, change control, asset management, configuration management, and security compliance. What we are looking for Experience in IT operations, IT support, systems administration, server management, DevOps, hosting, or a similar technical role. Practical experience administering Microsoft environments, including Active Directory, Microsoft 365, Exchange, or comparable services. Experience managing servers and infrastructure in Windows, Linux, data-centre, or hybrid environments. A strong interest in IT security, system reliability, access control, hardening, monitoring, and structured operations. The ability to troubleshoot methodically, document solutions clearly, and communicate effectively with both technical and non-technical users. A degree, vocational qualification, professional certification, or equivalent practical experience in IT, computer science, systems engineering, or a related field. Desirable experience/Things you will have the opportunity to support Classified-information requirements such as VS-NfD or higher, BSI IT-Grundschutz, or similar security frameworks. Access and permission management, system hardening, security monitoring, segregated networks, or environments with high protection requirements. BSI-approved cryptography or other regulated information-security requirements. Cloud computing, virtualisation, hypervisors such as Proxmox, virtual machines, Docker, or Kubernetes. Infrastructure as Code using tools such as Ansible or Terraform, together with software-development experience. Enterprise IT tools including mobile-device management, patch management, CMDB, ISMS, monitoring, or hardware and asset-management systems. Benefits and important information: We offer top-decile compensation packages, bonuses and meaningful equity, to attract exceptional aerospace talent. Every employee is awarded stock options in the company, you will directly benefit from your own hard work and success. Comprehensive relocation support including flights, shipping and visas. Lunch, dinner and drinks provided everyday Free access to shared company housing Please note, we are a fast paced, hyper-scaling startup. You will need to be comfortable working extended hours with high levels of autonomy, ownership, and flexibility, with contracts structured around a 48-hour working week. We are committed to building an equitable and inclusive workplace where everyone feels valued, has equal access to opportunity, and can thrive. We welcome different perspectives, backgrounds, and experiences—and believe our differences make us stronger. Please submit applications in English Compensation: €55K – €65K • Offers Equity • Offers Bonus • €55K – €65K • Offers Equity • Offers Bonus Find Jobs in Germany on Arbeitnow",
+  "skills": [
+   "Business Operations"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 40.9,
+  "matched_skills": [
+   "devops",
+   "linux",
+   "docker",
+   "english"
+  ],
+  "missing_skills": [
+   "monitoring",
+   "cybersecurity",
+   "encryption",
+   "kubernetes",
+   "infrastructure as code",
+   "ansible",
+   "terraform"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "995d3e0ec6fb",
+  "extra": {
+   "salary_stated": true,
+   "salary_inr": 920000000,
+   "salary_lpa": 9200.0,
+   "salary_text": "asis, have just crossed €10m in revenue for our first operating year and are applying our knowl",
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…Comprehensive relocation support including flights, shipping and visas.…"
+   },
+   "semantic": 0.301,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong DevOps background with Kafka, AWS, and Linux experience aligns well with the role's focus on infrastructure operations and automation.",
+    "gaps": "Lacks specific experience in Kubernetes, Ansible, Terraform, and cybersecurity tools required for this startup environment."
+   },
+   "is_mnc": false,
+   "lpa": 9200.0,
+   "lpa_kind": "stated",
+   "lpa_source": "the posting",
+   "pay_bonus": 8.0,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Stealthrocketrystartup%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Germany%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Stealthrocketrystartup%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Germany%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Stealthrocketrystartup%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Germany%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Stealthrocketrystartup%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Germany%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Stealthrocketrystartup%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Germany%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Stealthrocketrystartup%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Germany%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Stealthrocketrystartup%22%20%28%22Senior%20engineer%22%29%20%22Germany%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Stealthrocketrystartup%22%20%28%22Senior%20engineer%22%29%20%22Germany%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Welding Engineer",
+  "company": "The Exploration Company",
+  "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/welding-engineer-bordeaux-37449",
+  "country": "DE",
+  "location": "Bordeaux",
+  "remote": false,
+  "posted": "2026-12-27",
+  "posted_at": "2026-12-27T21:40:20+00:00",
+  "posted_raw": 1798407620,
+  "salary": "",
+  "snippet": "Here at The Exploration Company, we are building spacecraft for humanity. We are developing the technologies and capabilities needed to make space exploration more accessible. We are looking for a Welding Specialist Engineer to support the industrialization and production readiness of our next-generation thruster hardware, including EBW activities, orbital welding and laser-welded components for a",
+  "description": "Here at The Exploration Company, we are building spacecraft for humanity. We are developing the technologies and capabilities needed to make space exploration more accessible. We are looking for a Welding Specialist Engineer to support the industrialization and production readiness of our next-generation thruster hardware, including EBW activities, orbital welding and laser-welded components for a high-thrust engine. This is an intermediate-level engineering role, working closely with and under the technical guidance of our Senior Welding Specialist Engineer. You will support electron beam welding (EBW) for our new thruster, laser-welding activities for a high-thrust engine and participate on the manufacturing of the orbital welding for the our Nyx capsule propulsion. You will bring practical knowledge and you will work with design, manufacturing, quality and production teams to turn robust welding requirements into repeatable, well-documented manufacturing processes. What you will do Support the development, implementation and continuous improvement of EBW processes for the new thruster and laser-welding processes for our high-thrust engine. Support orbital welding activities (being a qualified welder and support non conformance management). Draft, review and maintain Welding Procedure Specifications (WPS) and related welding documentation; support procedure qualification and qualification records in accordance with applicable NASA requirements and program flow-downs. Support the assessment of weldability, joint design and manufacturing risks, working with design and manufacturing engineering colleagues. Prepare and maintain clear welding documentation, including process records, qualification evidence and traceability information. Help investigate welding non-conformities and manufacturing issues, support root-cause analysis, and follow corrective actions through to closure. Coordinate with qualified welding operators and production teams to ensure that approved procedures are understood and followed; this role focuses on engineering support and does not replace operator qualification or authorization. Apply and develop your knowledge of TIG and plasma welding, including their process capabilities, limitations and quality considerations. Work under the direction of the Senior Welding Specialist Engineer, progressively taking ownership of defined work packages and contributing to technical reviews. Promote safe, disciplined and quality-focused manufacturing practices. What you bring A degree or equivalent practical experience in welding engineering, materials or manufacturing engineering, metallurgy, mechanical engineering, or a related discipline. Professional experience in welding or manufacturing engineering, with the ability to contribute independently to defined tasks while seeking guidance on complex or novel issues. Practical knowledge of TIG and plasma welding, with experience or familiarity in laser welding or other precision joining processes. A strong interest in electron beam welding and the ability to support process development, qualification and production-readiness activities. Working knowledge of WPS preparation and control, welding procedure qualification, inspection and traceability; familiarity with NASA qualification requirements applicable to the program is an advantage. The ability to interpret technical drawings and specifications and to produce accurate, structured engineering documentation. A methodical, safety-conscious approach and strong collaboration skills across engineering, quality and production teams. Professional working proficiency in English. Especially valuable Direct experience with EBW, including process development, qualification or production support. Proven experience in welding of pressure equipment under the EU Pressure Equipment Directive (PED 2014/68/EU), including qualification of welding procedures, welder and welding operator, and preparation of the associated welding documentation for conformity assessment by a Notified Body. Experience with laser-welding process development, qualification or production support, especially for propulsion hardware; experience with automated TIG or other precision joining processes is also valuable. Experience supporting propulsion hardware, pressure-containing components or other demanding aerospace manufacturing applications. Familiarity with quality-management systems and configuration-controlled manufacturing documentation. Why you should join us! What makes us special here at The Exploration Company and why we think you will enjoy working here is: We’re Agile - we make decisions fast whilst keeping our goals and systems in mind We’re Open and Collaborative - we are transparent about risks and obstacles, so that we can cooperate to overcome them We have a lot of Fun - we refuel our energy knowing we are democratising space. It’s a wonderful and rare opportunity, are YOU up for the challenge? We'd love to hear from you if you wish to be a part of our journey. Please submit your CV now for immediate consideration and we will be in touch shortly. The Exploration Company is an equal opportunity employer and values diversity. We do not discriminate based on race, religion, colour, national origin, gender, sexual orientation, age, marital status or disability status. Relocation assistance is provided for those willing to relocate including visa sponsorship where applicable. All offers are contingent upon the successful completion of a background check, which will be subject to the country, role, and project you applied for. By submitting your application, you acknowledge and agree that any offer of employment may be conditional upon successful condition of this check. The Exploration Company partners with Zinc Work Limited located in the UK (Zinc), a third-party provider, to ensure this process as efficient and transparent as possible. If applicable, you will receive an email from Zinc upon acceptance of your offer with a link to a secure portal where you can provide the required information to Zinc. Find more English Speaking Jobs in France on Arbeitnow",
+  "skills": [
+   "MAIT"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 32.0,
+  "matched_skills": [
+   "english",
+   "agile"
+  ],
+  "missing_skills": [
+   "electron",
+   "beam"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "16a0479f602a",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "yes",
+    "evidence": "…Relocation assistance is provided for those willing to relocate including visa sponsorship where applicable.…"
+   },
+   "semantic": 0.101,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong backend and distributed systems experience with Kafka, PostgreSQL, and AWS aligns well with the technical requirements for spacecraft manufacturing.",
+    "gaps": "Lacks specific welding certifications and hands-on experience with electron beam welding (EBW) and orbital welding processes."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22The%20Exploration%20Company%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Bordeaux%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22The%20Exploration%20Company%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Bordeaux%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22The%20Exploration%20Company%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Bordeaux%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22The%20Exploration%20Company%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Bordeaux%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22The%20Exploration%20Company%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Bordeaux%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22The%20Exploration%20Company%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Bordeaux%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22The%20Exploration%20Company%22%20%28%22Senior%20engineer%22%29%20%22Bordeaux%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22The%20Exploration%20Company%22%20%28%22Senior%20engineer%22%29%20%22Bordeaux%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Security Engineer",
+  "company": "Augustus",
+  "url": "https://www.arbeitnow.com/jobs/companies/augustus/security-engineer-berlin-148871",
+  "country": "DE",
+  "location": "Berlin",
+  "remote": false,
+  "posted": "2026-12-27",
+  "posted_at": "2026-12-27T18:40:13+00:00",
+  "posted_raw": 1798396813,
+  "salary": "cation. The annual base salary range for this role is €100,000-€150,000 + equity. What We Offer Care",
+  "snippet": "Few people get to build a bank from scratch. Even fewer get to build one at a moment when banking itself is being reinvented. The Dollar is the best product in the history of the world - there is infinite global demand. But international fintechs and banks are left with two unsatisfying options to choose from: Either build on legacy correspondent banks that are slow and unreliable, or interface wi",
+  "description": "Few people get to build a bank from scratch. Even fewer get to build one at a moment when banking itself is being reinvented. The Dollar is the best product in the history of the world - there is infinite global demand. But international fintechs and banks are left with two unsatisfying options to choose from: Either build on legacy correspondent banks that are slow and unreliable, or interface with middleware providers that neither move nor hold the dollars directly, but instead rely on underlying legacy banks themselves. At Augustus, we collapse the stack by combining two things: A real, national bank charter (in organization), and Marble, our proprietary core banking system, built around intelligence, made of code. We are a group of ex-founders, founding employees of unicorns, and people who dropped out of university because they believe this is an industry and career defining opportunity. We are backed with more than $200M from Peter Thiel's Valar Ventures, Tiger Global, Hummingbird, QED, Creandum, and the founders of Nubank, Ramp, Deel, Circle, Fluidstack, Fuse, and Etched. We are regulated in Europe and live with Euro and Stablecoin clearing today. Now, we are building the US team from the ground up, while continuing to grow rapidly in Europe. The Role You will own security engineering end-to-end across application, infrastructure, and incident response: partnering with product and platform teams during design, writing and shipping security automation in production, and leading high-quality response when something breaks. Day to day, you will help define security in a greenfield modern bank, moving beyond threat modeling, harden cloud and CI/CD paths, build detection and response workflows, and drive remediation to closure with clear risk tradeoffs. This role reports to the CISO. What matters most is measurable risk reduction that keeps product velocity high. Your First Six Months Understand the foundations and increase your ownership rapidly. Months 1-2: Enforce an SSDLC that codifies existing security goals across EU-live payment/ledger services and US launch-critical services into required design, build, and release checkpoints (ownership, control evidence, and exception handling), with 100% of net-new Tier-1 changes following the workflow. Months 3-4: Stand up an AI-native product-security review pipeline that auto-triages code/dependency/IaC findings by service criticality, proposes fixes in pull requests, and routes owner-tagged remediation tasks and reduces non-actionable security alerts. Months 5-6: Expand baseline coverage to >=85% of Tier-1 services for workload identity hardening, secret management standards, runtime audit logging, and high-severity dependency monitoring; start monthly control-evidence reporting to Security & Compliance. Who Will Thrive At Augustus We believe that throwing smart people with high agency at big problems produces the best outcomes. We’re building a modern correspondent bank, and we win by having a better team. The people who succeed here share the following traits: American Dream: You’d rather shoot for gold than settle for mediocrity. You pick the harder goal and stay optimistic when the odds are against you. If it feels easy, we aimed too low. Live Player: You don’t need permission. You rebuild what’s broken without being asked, challenge how things are done, and move before the perfect moment. Ever to Excel: You can’t accept good enough and you take your work personally. When it matters, you do what it takes and keep raising the bar for yourself and your team. Genuine: You play for the company, not your title or turf. Low ego, low drama, no politics. You say it straight, also upwards and always assume good intent. This role is for you if: You can point to security automation you personally built that replaced recurring manual review work. You have strong product security fundamentals and can improve secure-by-default patterns in fast-moving engineering teams. You have led end-to-end rollout of security controls in production, from design and implementation through adoption and evidence. You regularly influence architecture decisions before launch through fast, lightweight risk reviews and pragmatic controls. You are comfortable writing production-grade code or infrastructure changes, not only policy or tickets. You use AI tooling to accelerate security reviews and remediation planning without lowering quality or signal. You push ambiguous work forward without waiting for a complete playbook, and you bring stakeholders with you. This is not for you if: You prefer advisory-only security roles and do not want direct implementation ownership. You need tightly scoped tickets to make progress and are uncomfortable defining the plan yourself. You avoid ownership of production systems and control implementation work. You optimize for stability over change and are not excited by early-stage ambiguity. Hard Requirements Extensive experience in hands-on security engineering, product security, cloud security, or detection/response engineering in production environments Demonstrated expertise securing cloud-based systems (IAM, networking, logging, key management, workload isolation) and CI/CD pipelines Proven experience building at least one security automation or detection capability that is actively used in production Experience in fintech, payments, banking, or another regulated environment with audit and control evidence requirements Experience with modern security tooling, especially SIEM/SOAR and cloud security platforms Located in (or willing to relocate to) Berlin and able to work in-office 3 days/week Pay transparency Compensation packages at Augustus include base salary, equity, and benefits. New hire offers are made based on a candidate's experience, expertise and geographic location. The annual base salary range for this role is €100,000-€150,000 + equity. What We Offer Career Growth: You will be given more responsibility and pushed to grow faster than ever before. Network: Your peers are brilliant, highly motivated people. These people will be foundational in your future opportunities. Real Participation: Employees are shareholders. You will think and act like an owner. Perks & Benefits: Relocation support, visa support, the latest Apple gear (MacBook + AirPods), lunch benefit, gym benefit, a beautiful office in the heart of the city, 4x on-/offsites per year, and an annual development budget. Additional to the global benefits above, we offer localized benefits such as comprehensive medical, dental, and vision insurance and a 401(k) retirement plan for our US team. Augustus is committed to creating an inclusive environment where people from all backgrounds can thrive and where different viewpoints and experiences are valued and respected. Augustus will consider all applications for employment without regard to race, ethnicity, national origin, religious beliefs, gender identity or expression, sexual orientation, neurodiversity, disability, age, parental or veteran status. Compensation: €100K – €150K • Offers Equity • €100K – €150K • Offers Equity Find more English Speaking Jobs in Germany on Arbeitnow",
+  "skills": [
+   "Engineering"
+  ],
+  "employment_type": "Full Time",
+  "exp_min": null,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "unknown",
+  "exp_class": "B",
+  "exp_class_label": "STRONG POTENTIAL MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 30.2,
+  "matched_skills": [
+   "ci/cd",
+   "english"
+  ],
+  "missing_skills": [
+   "artificial intelligence",
+   "logging",
+   "infrastructure as code",
+   "monitoring",
+   "iam",
+   "fintech",
+   "payments",
+   "siem"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "e594c9ec1d7e",
+  "extra": {
+   "salary_stated": true,
+   "salary_inr": 13800000,
+   "salary_lpa": 138.0,
+   "salary_text": "cation. The annual base salary range for this role is €100,000-€150,000 + equity. What We Offer Care",
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "yes",
+    "evidence": "…Perks & Benefits: Relocation support, visa support, the latest Apple gear (MacBook + AirPods), lunch benefit, gym benefit, a beautiful office in the heart of the city, 4x on-/offsites per year,…"
+   },
+   "semantic": 0.151,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong Java/Cloud experience with Kafka, PostgreSQL, and AWS aligns with core banking infrastructure needs.",
+    "gaps": "Lacks specific fintech, payments, and SIEM expertise required for security engineering in a bank."
+   },
+   "is_mnc": false,
+   "lpa": 138.0,
+   "lpa_kind": "stated",
+   "lpa_source": "the posting",
+   "pay_bonus": 8.0,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Augustus%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Berlin%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Augustus%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Berlin%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Augustus%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Berlin%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Augustus%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Berlin%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Augustus%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Berlin%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Augustus%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Berlin%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Augustus%22%20%28%22Senior%20engineer%22%29%20%22Berlin%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Augustus%22%20%28%22Senior%20engineer%22%29%20%22Berlin%22"
+     }
+    }
+   }
+  }
+ }
+]
