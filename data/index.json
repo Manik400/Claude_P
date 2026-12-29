@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-29T07:48:30Z",
+ "updated": "2026-12-29T09:45:05Z",
  "items": [
+  {
+   "id": "careers-20261229-094505-engineer-senior-software-developer-sse-s",
+   "kind": "careers",
+   "title": "engineer, senior software developer, SSE, SDE II, SDE 2, senior software engineer, software engineer II, software engineer 2, software engineer, software developer, backend engineer, backend developer, full stack engineer, full stack developer, frontend engineer, frontend developer, java developer, SWE, SDE, senior backend engineer, .NET developer, C# developer, spring boot developer, API developer",
+   "when": "2026-12-29T09:45:05Z",
+   "file": "data/careers/careers-20261229-094505-engineer-senior-software-developer-sse-s.json",
+   "bytes": 2914702,
+   "meta": {
+    "jobs": "126",
+    "relocation": "1",
+    "countries": "IN",
+    "experience": "0-3",
+    "reloc_mode": "any",
+    "days": "2",
+    "hours": "",
+    "min_salary": "12 LPA",
+    "list_sha": "ec840ae28566",
+    "list_count": "9110"
+   }
+  },
   {
    "id": "naukri-20261229-074830-naukri-openings-2026-12-29-run-2-early",
    "kind": "naukri",
@@ -1439,26 +1459,6 @@
    }
   },
   {
-   "id": "careers-20261214-170710-engineer-senior-software-developer-sse-s",
-   "kind": "careers",
-   "title": "engineer, senior software developer, SSE, SDE II, SDE 2, senior software engineer, software engineer II, software engineer 2, software engineer, software developer, backend engineer, backend developer, full stack engineer, full stack developer, frontend engineer, frontend developer, java developer, SWE, SDE, senior backend engineer, .NET developer, C# developer, spring boot developer, API developer",
-   "when": "2026-12-14T17:07:10Z",
-   "file": "data/careers/careers-20261214-170710-engineer-senior-software-developer-sse-s.json",
-   "bytes": 2966495,
-   "meta": {
-    "jobs": "201",
-    "relocation": "1",
-    "countries": "IN",
-    "experience": "0-3",
-    "reloc_mode": "any",
-    "days": "2",
-    "hours": "",
-    "min_salary": "12 LPA",
-    "list_sha": "ec840ae28566",
-    "list_count": "9110"
-   }
-  },
-  {
    "id": "jobhunt-20261214-145013-engineer-senior-software-developer-sse-s",
    "kind": "jobhunt",
    "title": "engineer, senior software developer, SSE, SDE II, SDE 2, senior software engineer, software engineer II, software engineer 2, software engineer, software developer, backend engineer, backend developer, full stack engineer, full stack developer, frontend engineer, frontend developer, java developer, SWE, SDE, senior backend engineer, .NET developer, C# developer, spring boot developer, API developer",
@@ -1977,50 +1977,6 @@
    "bytes": 121701,
    "meta": {
     "jobs_file": "data/naukri/naukri-20261129-181251-naukri-openings-2026-11-13-run-3.jobs.json"
-   }
-  },
-  {
-   "id": "naukri-20261129-093410-naukri-openings-2026-11-29-run-4",
-   "kind": "naukri",
-   "title": "Naukri openings 2026-11-29 run 4",
-   "when": "2026-11-29T09:34:10Z",
-   "file": "data/naukri/naukri-20261129-093410-naukri-openings-2026-11-29-run-4.html",
-   "bytes": 96138,
-   "meta": {
-    "jobs_file": "data/naukri/naukri-20261129-093410-naukri-openings-2026-11-29-run-4.jobs.json"
-   }
-  },
-  {
-   "id": "naukri-20261129-093409-naukri-openings-2026-11-29-run-3-last-24",
-   "kind": "naukri",
-   "title": "Naukri openings 2026-11-29 run 3 - Last 24h",
-   "when": "2026-11-29T09:34:09Z",
-   "file": "data/naukri/naukri-20261129-093409-naukri-openings-2026-11-29-run-3-last-24.html",
-   "bytes": 37664,
-   "meta": {
-    "jobs_file": "data/naukri/naukri-20261129-093409-naukri-openings-2026-11-29-run-3-last-24.jobs.json"
-   }
-  },
-  {
-   "id": "naukri-20261129-093408-naukri-openings-2026-11-29-run-2",
-   "kind": "naukri",
-   "title": "Naukri openings 2026-11-29 run 2",
-   "when": "2026-11-29T09:34:08Z",
-   "file": "data/naukri/naukri-20261129-093408-naukri-openings-2026-11-29-run-2.html",
-   "bytes": 61321,
-   "meta": {
-    "jobs_file": "data/naukri/naukri-20261129-093408-naukri-openings-2026-11-29-run-2.jobs.json"
-   }
-  },
-  {
-   "id": "naukri-20261129-093407-naukri-openings-2026-11-29-run-1-early",
-   "kind": "naukri",
-   "title": "Naukri openings 2026-11-29 run 1 - Early",
-   "when": "2026-11-29T09:34:07Z",
-   "file": "data/naukri/naukri-20261129-093407-naukri-openings-2026-11-29-run-1-early.html",
-   "bytes": 30607,
-   "meta": {
-    "jobs_file": "data/naukri/naukri-20261129-093407-naukri-openings-2026-11-29-run-1-early.jobs.json"
    }
   }
  ],
