@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:43:53Z",
+ "updated": "2026-12-29T18:43:13Z",
  "items": [
   {
    "id": "applications-20261229-164353-applications-sent",
@@ -1977,17 +1977,6 @@
    "meta": {
     "jobs_file": "data/naukri/naukri-20261201-083306-naukri-openings-2026-12-01-run-2-early.jobs.json",
     "jobs": "86"
-   }
-  },
-  {
-   "id": "naukri-20261129-181251-naukri-openings-2026-11-13-run-3",
-   "kind": "naukri",
-   "title": "Naukri openings 2026-11-13 run 3",
-   "when": "2026-11-29T18:12:51Z",
-   "file": "data/naukri/naukri-20261129-181251-naukri-openings-2026-11-13-run-3.html",
-   "bytes": 121701,
-   "meta": {
-    "jobs_file": "data/naukri/naukri-20261129-181251-naukri-openings-2026-11-13-run-3.jobs.json"
    }
   }
  ],
