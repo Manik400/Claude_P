@@ -1,0 +1,536 @@
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function () {
+  try {
+    var r = document.documentElement, t = localStorage.getItem('jh:theme') || 'auto';
+    if (t === 'light' || t === 'dark') r.setAttribute('data-theme', t);
+    if (localStorage.getItem('jh:ui') === 'v2') {
+      r.setAttribute('data-ui', 'v2');
+      var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap'; document.head.appendChild(l);
+    }
+  } catch (e) { /* private window: follow the device */ }
+})();</script>
+
+<title>Job Openings 2026-12-31 r3</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  html { font-size: clamp(14.5px, calc(0.28vw + 11.2px), 18px); } @media (max-width: 899px) { html { font-size: 16px; } }  /* text scales with the screen */
+
+  :root {
+    --bg: #f2f4f7;
+    --surface: #ffffff;
+    --surface-2: #fafbfc;
+    --line: #dde2e9;
+    --ink: #161b22;
+    --muted: #5b6675;
+    --accent: #1f5c8b;
+    --accent-soft: #e8f0f7;
+    --accent-on: #ffffff;
+    --new: #a15c07;
+    --new-soft: #fdf3e3;
+    --good: #166534;
+    --good-soft: #e6f4ea;
+    --shadow: 0 1px 2px rgba(22, 27, 34, .06), 0 4px 12px rgba(22, 27, 34, .04);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0e1218;
+      --surface: #161c25;
+      --surface-2: #1b222c;
+      --line: #2a3441;
+      --ink: #e7ecf3;
+      --muted: #8d99a9;
+      --accent: #6aa9d8;
+      --accent-soft: #17293a;
+      --accent-on: #0e1218;
+      --new: #e0a54a;
+      --new-soft: #2e2413;
+      --good: #6ec48c;
+      --good-soft: #14291c;
+      --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 4px 14px rgba(0, 0, 0, .3);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0e1218;
+    --surface: #161c25;
+    --surface-2: #1b222c;
+    --line: #2a3441;
+    --ink: #e7ecf3;
+    --muted: #8d99a9;
+    --accent: #6aa9d8;
+    --accent-soft: #17293a;
+    --accent-on: #0e1218;
+    --new: #e0a54a;
+    --new-soft: #2e2413;
+    --good: #6ec48c;
+    --good-soft: #14291c;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 4px 14px rgba(0, 0, 0, .3);
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Source Sans 3", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    font-size: 0.9375rem;
+    line-height: 1.5;
+  }
+  .wrap { max-width: none; margin: 0; padding: 32px clamp(14px, 2.2vw, 36px) 80px; }  /* fill the screen - no empty side margins */
+
+  header { display: flex; flex-direction: column; gap: 6px; margin-bottom: 24px; }
+  .eyebrow {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 0.75rem; letter-spacing: .09em; text-transform: uppercase; color: var(--muted);
+  }
+  h1 {
+    font-family: Archivo, ui-sans-serif, system-ui, sans-serif;
+    font-weight: 700; font-size: clamp(26px, 4vw, 36px);
+    margin: 0; letter-spacing: -.02em; text-wrap: balance;
+  }
+  .sub { color: var(--muted); }
+
+  .stats { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0 18px; }
+  .stat {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+    padding: 12px 16px; min-width: 116px; box-shadow: var(--shadow);
+  }
+  .stat b {
+    display: block; font-family: "IBM Plex Mono", monospace; font-variant-numeric: tabular-nums;
+    font-size: 1.5rem; font-weight: 500; line-height: 1.15;
+  }
+  .stat span {
+    font-size: 0.6875rem; letter-spacing: .07em; text-transform: uppercase; color: var(--muted);
+    font-family: "IBM Plex Mono", monospace;
+  }
+  .stat.is-applied b { color: var(--good); }
+  .stat.is-new b { color: var(--new); }
+
+  .bar {
+    position: sticky; top: 0; z-index: 5;
+    display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+    background: var(--bg); padding: 6px 0; border-bottom: 1px solid var(--line); margin-bottom: 4px;
+  }
+  .chip {
+    font: 500 0.8125rem/1 Archivo, sans-serif;
+    border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+    padding: 5px 11px; border-radius: 999px; cursor: pointer;
+  }
+  .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-on); }
+  @media (max-height: 760px) { .bar { position: static; } }
+  .chip:focus-visible, .row a:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .spacer { flex: 1 1 auto; }
+  .bar-sep { width: 1px; align-self: stretch; background: var(--line); margin: 0 3px; }
+  .bar-label {
+    font-family: "IBM Plex Mono", monospace; font-size: 0.6875rem; letter-spacing: .08em;
+    text-transform: uppercase; color: var(--muted); padding-right: 2px;
+  }
+  .search {
+    font: 400 0.875rem "Source Sans 3", sans-serif; color: var(--ink);
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 8px; padding: 5px 10px; min-width: 180px; flex: 1 1 200px;
+  }
+
+  .group-head {
+    display: flex; align-items: baseline; gap: 10px;
+    margin: 26px 0 10px; padding-bottom: 6px; border-bottom: 2px solid var(--ink);
+  }
+  .group-head h2 {
+    font-family: Archivo, sans-serif; font-size: 0.9375rem; font-weight: 700;
+    letter-spacing: .06em; text-transform: uppercase; margin: 0;
+  }
+  .group-head .count { font-family: "IBM Plex Mono", monospace; font-size: 0.8125rem; color: var(--muted); }
+
+  .row {
+    display: grid;
+    grid-template-columns: 34px 1fr 172px 120px 92px;
+    gap: 14px; align-items: start;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+    padding: 13px 15px; margin-bottom: 7px; box-shadow: var(--shadow);
+  }
+  .row.done { background: var(--good-soft); border-color: color-mix(in srgb, var(--good) 30%, var(--line)); }
+  .row.done .title a { text-decoration: line-through; opacity: .62; }
+  .row input[type="checkbox"] { width: 19px; height: 19px; margin-top: 2px; accent-color: var(--good); cursor: pointer; }
+
+  .title { font-family: Archivo, sans-serif; font-weight: 600; font-size: 0.9688rem; line-height: 1.3; }
+  .title a { color: var(--ink); text-decoration: none; }
+  .title a:hover { color: var(--accent); text-decoration: underline; }
+  .company { color: var(--muted); font-size: 0.8438rem; margin-top: 2px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
+  .tag {
+    font-family: "IBM Plex Mono", monospace; font-size: 0.6562rem; letter-spacing: .05em;
+    text-transform: uppercase; padding: 2px 7px; border-radius: 4px;
+    border: 1px solid var(--line); color: var(--muted); background: var(--surface-2);
+  }
+  .tag.new { color: var(--new); background: var(--new-soft); border-color: color-mix(in srgb, var(--new) 32%, var(--line)); }
+  .tag.remote { color: var(--accent); background: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 32%, var(--line)); }
+  .tag.easy { color: var(--good); background: var(--good-soft); border-color: color-mix(in srgb, var(--good) 32%, var(--line)); }
+  .note { color: var(--muted); font-size: 0.7812rem; margin-top: 6px; }
+  .note.ai { color: var(--ink); border-left: 2px solid var(--accent); padding-left: 8px; }
+
+  .meta { font-size: 0.8125rem; color: var(--muted); }
+  .meta div + div { margin-top: 3px; }
+  .rank {
+    font-family: "IBM Plex Mono", monospace; font-variant-numeric: tabular-nums;
+    font-size: 1.0625rem; text-align: right; color: var(--accent);
+  }
+  .rank small { display: block; font-size: 0.5938rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+
+  .empty { color: var(--muted); padding: 26px 0; text-align: center; }
+
+  /* Shared with the interview-prep page, which links back here. */
+  nav.top {
+    display: flex; flex-wrap: wrap; gap: 4px; align-items: center;
+    border-bottom: 1px solid var(--line); margin-bottom: 22px;
+  }
+  nav.top a, nav.top span.here {
+    font: 600 0.8438rem/1 Archivo, sans-serif; text-decoration: none;
+    padding: 11px 15px; border-bottom: 2px solid transparent; color: var(--muted);
+    border-radius: 6px 6px 0 0;
+  }
+  nav.top a:hover { color: var(--ink); background: var(--surface-2); }
+  nav.top span.here { color: var(--ink); border-bottom-color: var(--accent); }
+  nav.top a.disabled { opacity: .45; pointer-events: none; }
+
+  /* Each scan of the day keeps its own page, so this is how you get back to
+     the 08:52 list from the 18:11 one. */
+  nav.runs {
+    display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline;
+    margin: -14px 0 20px; font: 400 0.7812rem/1.6 "Source Sans 3", sans-serif;
+  }
+  nav.runs .label { color: var(--muted); margin-right: 2px; }
+  nav.runs a, nav.runs span.here {
+    padding: 3px 9px; border-radius: 999px; text-decoration: none;
+    border: 1px solid var(--line); color: var(--muted);
+    font: 500 0.7812rem/1.6 "IBM Plex Mono", monospace;
+  }
+  nav.runs a:hover { color: var(--ink); background: var(--surface-2); }
+  nav.runs span.here { color: var(--ink); border-color: var(--accent); background: var(--surface-2); }
+  nav.runs .sep { color: var(--line); padding: 0 4px; }
+
+  footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.8125rem; }
+  footer code { font-family: "IBM Plex Mono", monospace; font-size: 0.75rem; }
+
+  @media (max-width: 760px) {
+    .row { grid-template-columns: 30px 1fr; }
+    .meta, .rank { grid-column: 2; text-align: left; }
+    .rank { font-size: 0.9375rem; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <nav class="top">
+    <span class="here">Job Scanner</span>
+    <a href="#" class="disabled">Top 10 Jobs</a>
+    <a href="#" class="disabled">Interview Preparation (not generated)</a>
+    <a href="applications.html">Applications sent</a>
+  </nav>
+
+  <nav class="runs">
+    <span class="label">Today&rsquo;s scans</span>
+    <a href="openings-2026-12-31-r1.html">r1</a>
+    <a href="openings-2026-12-31-r2.html">r2</a>
+    <span class="here">r3</span>
+    <span class="sep">|</span>
+    <a href="openings-2026-12-30-r3.html">12-30</a>
+    <a href="openings-2026-12-29-r3.html">12-29</a>
+    <a href="openings-2026-12-28-r3.html">12-28</a>
+    <a href="openings-2026-12-22-r3.html">12-22</a>
+  </nav>
+
+  <header>
+    <div class="eyebrow">2026-12-31 &middot; scan 3 &middot; All locations &middot; first seen today</div>
+    <h1>58 openings, 58 new today</h1>
+    <p class="sub">Every opening this scan found, remote first. Tick a row when you have applied &mdash; ticks are saved in this browser and carry across every day&rsquo;s page.</p>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><b id="s-total">0</b><span>Openings</span></div>
+    <div class="stat is-new"><b id="s-new">0</b><span>New today</span></div>
+    <div class="stat"><b id="s-remote">0</b><span>Remote</span></div>
+    <div class="stat is-applied"><b id="s-applied">0</b><span>Applied</span></div>
+    <div class="stat"><b id="s-left">0</b><span>Still to do</span></div>
+  </div>
+
+  <div class="bar">
+    <span class="fgrp" data-grp="openings.show"><span class="flabel">Show</span><span class="fbody">
+      <button class="chip" data-filter="all" aria-pressed="true">All</button>
+      <button class="chip" data-filter="new" aria-pressed="false">New today</button>
+      <button class="chip" data-filter="remote" aria-pressed="false">Remote</button>
+      <button class="chip" data-filter="easy" aria-pressed="false">One-click apply</button>
+      <button class="chip" data-filter="todo" aria-pressed="false">Not applied</button>
+      <button class="chip" data-filter="mnc" aria-pressed="false">MNC / big tech / unicorn</button>
+      <button class="chip" data-filter="pay" aria-pressed="false">&#8805; 10 LPA</button>
+    </span></span>
+    <span class="fgrp" data-grp="openings.posted"><span class="flabel">Posted</span><span class="fbody">
+      <button class="chip" data-posted="any" aria-pressed="true">Any</button>
+      <button class="chip" data-posted="1" aria-pressed="false">1 day</button>
+      <button class="chip" data-posted="2" aria-pressed="false">2 days</button>
+      <button class="chip" data-posted="7" aria-pressed="false">7 days</button>
+    </span></span>
+    <span class="spacer"></span>
+    <span class="fgrp" data-grp="openings.search"><span class="flabel">Search</span><span class="fbody">
+      <input class="search" id="q" type="search" placeholder="Filter by title or company" aria-label="Filter by title or company">
+    </span></span>
+  </div>
+
+  <div id="list"></div>
+
+  <footer>
+    <p>Generated 2026-12-31 from 58 Naukri and 0 LinkedIn listings.
+    Naukri scores are 0&ndash;100 across skills, title, experience, location and freshness.
+    LinkedIn shows title match only &mdash; its cards carry no skills or experience range, so the two are not the same measure.</p>
+    <p>Ticks are stored in this browser under <code>jobtracker.applied</code>. Clearing site data clears them.</p>
+    <p>Every listing carries a posted date.</p>
+  </footer>
+</div>
+
+<script id="data" type="application/json">[{"id": "naukri:301226500346", "board": "Naukri", "title": "Airtable Developer", "company": "Jigya Software Services", "location": "Remote", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-6 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 56.6, "rank_label": "score", "url": "https://www.naukri.com/job-listings-airtable-developer-jigya-software-services-p-ltd-remote-3-to-6-years-301226500346", "remote": true, "easy": false, "note": "Python, HTML, Java, Development", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:301226500367", "board": "Naukri", "title": "Airtable Developer", "company": "Jigya Software Services", "location": "Remote", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-6 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 40.7, "rank_label": "score", "url": "https://www.naukri.com/job-listings-airtable-developer-jigya-software-services-p-ltd-remote-3-to-6-years-301226500367", "remote": true, "easy": false, "note": "HTML", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:311226010339", "board": "Naukri", "title": "Customer Support Executive", "company": "Fulcrum Worldwide Software", "location": "Remote", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "0-3 Yrs", "posted": "Just Now", "age": 0, "rank": 38.5, "rank_label": "score", "url": "https://www.naukri.com/job-listings-customer-support-executive-fulcrum-worldwide-software-coimbatore-0-to-3-years-311226010339", "remote": true, "easy": false, "note": "Process", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:231226929725", "board": "Naukri", "title": "Core Platform Product & Integration - Sr Engineer", "company": "Qualcomm", "location": "Chennai", "salary": "Not disclosed", "lpa": 20.0, "lpa_kind": "typical", "lpa_source": "typical for Qualcomm (Big tech, 0-2 yrs)", "mnc": true, "mnc_tier": "bigtech", "mnc_name": "Qualcomm", "experience": "2-7 Yrs", "posted": "7 Days Ago", "age": 8, "rank": 76.0, "rank_label": "score", "url": "https://www.naukri.com/job-listings-core-platform-product-integration-sr-engineer-qualcomm-india-pvt-ltd-chennai-2-to-7-years-231226929725", "remote": false, "easy": false, "note": "Concurrent, Management, Linux, Architecture, Cache", "ai": "Fit: Strong background in distributed systems, event-driven architecture, and cloud-native deployment aligns well with the Sr Engineer role's focus on platform integration and architecture.  Gap: Lacks direct experience with concurrent programming, Linux administration, and cache management.", "new": true, "first_seen": "2026-12-31", "status": "submitted", "status_note": "submitted, no confirmation shown on the page: pressed Submit, no confirmation seen · tailored resume, 46% of the job's skills (D:\\MANIK\\Projects\\Claude_P\\Profile_Naukri_Screener-main\\data\\jobs\\career_shots\\20261231-1352-qualcomm-core-platform-product-integration-sr-engineer-after.png)"}, {"id": "naukri:301226502715", "board": "Naukri", "title": "Software Engineer", "company": "Societe Generale Global Solution Centre", "location": "Bengaluru", "salary": "Not disclosed", "lpa": 14.0, "lpa_kind": "typical", "lpa_source": "typical for Societe Generale (Finance / bank, 0-2 yrs)", "mnc": true, "mnc_tier": "finance", "mnc_name": "Societe Generale", "experience": "3-5 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 70.7, "rank_label": "score", "url": "https://www.naukri.com/job-listings-software-engineer-societe-generale-global-solution-centre-bengaluru-3-to-5-years-301226502715", "remote": false, "easy": false, "note": "Software, API, Jenkins, Javascript", "ai": "Fit: Strong 2-year experience with Java, Spring Boot, and CI/CD (Jenkins) aligns well with the core requirements. Proven track record in high-throughput event processing and cloud infrastructure (AWS) matches the technical depth needed.  Gap: Lacks specific experience with SonarQube for code quality and Git for version control, which are explicitly mentioned as key requirements.", "new": true, "first_seen": "2026-12-31", "status": "login-required", "status_note": "fa-erng-saasfaprod1.fa.ocs.oraclecloud.com needs its own account (sign in once with: python main.py --platform-login)"}, {"id": "naukri:301226500401", "board": "Naukri", "title": "Backend Developer", "company": "iii Consultig", "location": "Hyderabad", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "0-3 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 68.2, "rank_label": "score", "url": "https://www.naukri.com/job-listings-backend-developer-iii-consulting-private-limited-hyderabad-0-to-3-years-301226500401", "remote": false, "easy": false, "note": "Rest, CSS, Boot, SQL", "ai": "Fit: Strong Java/Spring Boot and SQL experience with 2 years of production backend development aligns well with the core backend responsibilities.  Gap: Lacks specific experience with REST APIs, CSS, and Bootstrapping frameworks mentioned in the job description.", "new": true, "first_seen": "2026-12-31", "status": "no-form", "status_note": "no application form or Apply button found on the company page (D:\\MANIK\\Projects\\Claude_P\\Profile_Naukri_Screener-main\\data\\jobs\\career_shots\\20261231-1352-iii-consultig-backend-developer-noform.png)"}, {"id": "naukri:090726015635", "board": "Naukri", "title": "Java Developer", "company": "Airtel", "location": "Gurugram", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-5 Yrs", "posted": "20 Days Ago", "age": 20, "rank": 68.0, "rank_label": "score", "url": "https://www.naukri.com/job-listings-java-developer-airtel-gurugram-3-to-5-years-090726015635", "remote": false, "easy": false, "note": "Spring, Core, SQL, Rest, Boot, Spring Boot", "ai": "Fit: Strong Java/Spring Boot experience with event-driven microservices, cloud (AWS), and production-grade systems aligns well with the core Java and Spring Boot requirements.  Gap: Lacks hands-on Core Java and J2EE experience, plus Git familiarity.", "new": true, "first_seen": "2026-12-31", "status": "platform-off", "status_note": "Naukri auto-apply is off (turn it on in Settings)"}, {"id": "naukri:301226501755", "board": "Naukri", "title": "Backend Developer", "company": "VRS Mind Craft Technologies", "location": "Pune", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-6 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 67.6, "rank_label": "score", "url": "https://www.naukri.com/job-listings-backend-developer-vrs-mind-craft-technologies-pune-3-to-6-years-301226501755", "remote": false, "easy": false, "note": "Development, Microservices, Cache, Indexing, Backend", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "submitted", "status_note": "submitted, no confirmation shown on the page: pressed Submit, no confirmation seen (D:\\MANIK\\Projects\\Claude_P\\Profile_Naukri_Screener-main\\data\\jobs\\career_shots\\20261231-1354-vrs-mind-craft-technologies-backend-developer-after.png)"}, {"id": "naukri:301226502092", "board": "Naukri", "title": "Full Stack Developer", "company": "Fruxinfo", "location": "Ahmedabad", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "2-7 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 63.2, "rank_label": "score", "url": "https://www.naukri.com/job-listings-full-stack-developer-fruxinfo-private-limited-ahmedabad-2-to-7-years-301226502092", "remote": false, "easy": false, "note": "CSS, API, Stack", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:231226929730", "board": "Naukri", "title": "Senior Engineer - Buses", "company": "Qualcomm", "location": "Hyderabad", "salary": "Not disclosed", "lpa": 20.0, "lpa_kind": "typical", "lpa_source": "typical for Qualcomm (Big tech, 0-2 yrs)", "mnc": true, "mnc_tier": "bigtech", "mnc_name": "Qualcomm", "experience": "3-6 Yrs", "posted": "7 Days Ago", "age": 8, "rank": 63.2, "rank_label": "score", "url": "https://www.naukri.com/job-listings-senior-engineer-buses-qualcomm-india-pvt-ltd-hyderabad-3-to-6-years-231226929730", "remote": false, "easy": false, "note": "Python, Software, Rest, Java", "ai": "Fit: Strong 3+ years of experience in Java/Spring Boot and microservices aligns with the role's 3-6 years requirement. Candidate's event-driven architecture and high-throughput optimization directly match the embedded system analytics needs.  Gap: Missing embedded systems experience; candidate lacks specific hardware integration knowledge required for buses.", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:301226501812", "board": "Naukri", "title": "Full stack Developer", "company": "MVP Infotech", "location": "Bengaluru", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "2-7 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 62.3, "rank_label": "score", "url": "https://www.naukri.com/job-listings-full-stack-developer-mvp-infotech-pvt-ltd-bengaluru-2-to-7-years-301226501812", "remote": false, "easy": false, "note": "Angular, Python, Software", "ai": "Fit: Strong Java/Spring Boot background with 2 years of production-scale microservices experience, plus full-stack React/Flutter skills and cloud (AWS) expertise.  Gap: Lacks direct frontend framework experience (React/Angular) and Python proficiency.", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:301226501742", "board": "Naukri", "title": "Software Developer", "company": "SAI Technologies", "location": "Chennai", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 62.3, "rank_label": "score", "url": "https://www.naukri.com/job-listings-software-developer-sai-technologies-chennai-3-to-8-years-301226501742", "remote": false, "easy": false, "note": "Java, Development, GIT, Python", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:301226500843", "board": "Naukri", "title": "Software Engineer", "company": "Sensia Global", "location": "Pune", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "2-5 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 62.2, "rank_label": "score", "url": "https://www.naukri.com/job-listings-software-engineer-sensia-global-pune-2-to-5-years-301226500843", "remote": false, "easy": false, "note": "Software, API, Handling", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:231226929670", "board": "Naukri", "title": "Senior Engineer - Core Platform Storage", "company": "Qualcomm", "location": "Chennai", "salary": "Not disclosed", "lpa": 20.0, "lpa_kind": "typical", "lpa_source": "typical for Qualcomm (Big tech, 0-2 yrs)", "mnc": true, "mnc_tier": "bigtech", "mnc_name": "Qualcomm", "experience": "2-6 Yrs", "posted": "7 Days Ago", "age": 8, "rank": 60.9, "rank_label": "score", "url": "https://www.naukri.com/job-listings-senior-engineer-core-platform-storage-qualcomm-india-pvt-ltd-chennai-2-to-6-years-231226929670", "remote": false, "easy": false, "note": "Linux, Cache", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:301226502422", "board": "Naukri", "title": "Application Support Engineer - L1", "company": "RS Software", "location": "Kolkata", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-3 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 60.8, "rank_label": "score", "url": "https://www.naukri.com/job-listings-application-support-engineer-l1-r-s-software-india-ltd-kolkata-1-to-3-years-301226502422", "remote": false, "easy": false, "note": "Grafana, Payments, Cloud, Incident", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:301226923680", "board": "Naukri", "title": "Shopify Engineer", "company": "Dataart Technologies", "location": "Bengaluru, Riga", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 59.1, "rank_label": "score", "url": "https://www.naukri.com/job-listings-shopify-engineer-dataart-technologies-india-private-limited-bengaluru-riga-3-to-8-years-301226923680", "remote": false, "easy": true, "note": "Integration, Python, HTML, Typescript, Framework", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:301226501384", "board": "Naukri", "title": "Full Stack Developer - Experienced (Work from Office)", "company": "Gephels", "location": "Pune", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-3 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 58.8, "rank_label": "score", "url": "https://www.naukri.com/job-listings-full-stack-developer-experienced-work-from-office-gephels-technosys-pune-1-to-3-years-301226501384", "remote": false, "easy": false, "note": "CSS, API, Architecture, Stack", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:301226503458", "board": "Naukri", "title": "FrontEnd Developer - PowerPages", "company": "Ekloud Inc", "location": "Faridabad", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-5 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 56.2, "rank_label": "score", "url": "https://www.naukri.com/job-listings-frontend-developer-powerpages-ekloud-faridabad-3-to-5-years-301226503458", "remote": false, "easy": false, "note": "CSS, React.js, Design, Development", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:301226502649", "board": "Naukri", "title": "Software Developer (Dot Net & Finance)", "company": "Aliqan Services", "location": "Noida", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-5 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 55.2, "rank_label": "score", "url": "https://www.naukri.com/job-listings-software-developer-dot-net-finance-aliqan-technologies-noida-3-to-5-years-301226502649", "remote": false, "easy": false, "note": "Server, Project, Software, .Net", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:301226923607", "board": "Naukri", "title": "Customer Application Engineer", "company": "Progress Software", "location": "Bengaluru", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-5 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 53.9, "rank_label": "score", "url": "https://www.naukri.com/job-listings-customer-application-engineer-progress-software-development-pvt-ltd-bengaluru-1-to-5-years-301226923607", "remote": false, "easy": true, "note": "React.js, AWS", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:301226502885", "board": "Naukri", "title": "Senior Analyst-Risk Management", "company": "AMERICAN EXPRESS", "location": "Gurugram, Kadipur, Manesar", "salary": "Not disclosed", "lpa": 17.0, "lpa_kind": "typical", "lpa_source": "typical for American Express (Finance / bank, 0-2 yrs)", "mnc": true, "mnc_tier": "finance", "mnc_name": "American Express", "experience": "3-11 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 51.7, "rank_label": "score", "url": "https://www.naukri.com/job-listings-senior-analyst-risk-management-american-express-india-kadipur-gurugram-manesar-3-to-11-years-301226502885", "remote": false, "easy": false, "note": "Operations, Analytics", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:301226502543", "board": "Naukri", "title": "WFO : Backend Engineer - Diagnostics (Laboratory & Radiology)", "company": "India Health Link", "location": "Chennai", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 51.6, "rank_label": "score", "url": "https://www.naukri.com/job-listings-wfo-backend-engineer-diagnostics-laboratory-radiology-india-health-link-pvt-ltd-chennai-3-to-8-years-301226502543", "remote": false, "easy": false, "note": "Cloud Infrastructure, API, AWS, Backend", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:151226933590", "board": "Naukri", "title": "Web Developer", "company": "Mouser", "location": "Bengaluru", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-6 Yrs", "posted": "15 Days Ago", "age": 16, "rank": 50.8, "rank_label": "score", "url": "https://www.naukri.com/job-listings-web-developer-mouser-electronics-india-pvt-ltd-bengaluru-3-to-6-years-151226933590", "remote": false, "easy": false, "note": "", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:311226910488", "board": "Naukri", "title": "Duck Creek Policy Developer", "company": "Moxieit Digital", "location": "Indore", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "Just Now", "age": 0, "rank": 50.8, "rank_label": "score", "url": "https://www.naukri.com/job-listings-duck-creek-policy-developer-moxieit-digital-private-limited-indore-3-to-8-years-311226910488", "remote": false, "easy": true, "note": "API, Development, SQL, Native", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:311226910480", "board": "Naukri", "title": "Duck Creek Policy Developer", "company": "Moxieit Digital", "location": "Nagpur", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "Just Now", "age": 0, "rank": 50.8, "rank_label": "score", "url": "https://www.naukri.com/job-listings-duck-creek-policy-developer-moxieit-digital-private-limited-nagpur-3-to-8-years-311226910480", "remote": false, "easy": true, "note": "API, Development, SQL, Native", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:311226910469", "board": "Naukri", "title": "Duck Creek Policy Developer", "company": "Moxieit Digital", "location": "Greater Noida", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "Just Now", "age": 0, "rank": 50.8, "rank_label": "score", "url": "https://www.naukri.com/job-listings-duck-creek-policy-developer-moxieit-digital-private-limited-greater-noida-3-to-8-years-311226910469", "remote": false, "easy": true, "note": "API, Development, SQL, Native", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:311226910463", "board": "Naukri", "title": "Duck Creek Policy Developer", "company": "Moxieit Digital", "location": "Bhubaneswar", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "Just Now", "age": 0, "rank": 50.8, "rank_label": "score", "url": "https://www.naukri.com/job-listings-duck-creek-policy-developer-moxieit-digital-private-limited-bhubaneswar-3-to-8-years-311226910463", "remote": false, "easy": true, "note": "API, Development, SQL, Native", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:311226910411", "board": "Naukri", "title": "Duck Creek Policy Developer", "company": "Moxieit Digital", "location": "Kolkata", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "Just Now", "age": 0, "rank": 50.8, "rank_label": "score", "url": "https://www.naukri.com/job-listings-duck-creek-policy-developer-moxieit-digital-private-limited-kolkata-3-to-8-years-311226910411", "remote": false, "easy": true, "note": "API, Development, SQL, Native", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:311226910510", "board": "Naukri", "title": "Duck Creek Policy Developer", "company": "Moxieit Digital", "location": "Gurugram", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "Just Now", "age": 0, "rank": 50.7, "rank_label": "score", "url": "https://www.naukri.com/job-listings-duck-creek-policy-developer-moxieit-digital-private-limited-gurugram-3-to-8-years-311226910510", "remote": false, "easy": true, "note": "API, SQL, Native, Development", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:311226910289", "board": "Naukri", "title": "Duck Creek Policy Developer", "company": "Moxieit Digital", "location": "Noida", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "Just Now", "age": 0, "rank": 50.7, "rank_label": "score", "url": "https://www.naukri.com/job-listings-duck-creek-policy-developer-moxieit-digital-private-limited-noida-3-to-8-years-311226910289", "remote": false, "easy": true, "note": "API, SQL, Native, Development", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:311226910365", "board": "Naukri", "title": "Duck Creek Policy Developer", "company": "Moxieit Digital", "location": "Mumbai", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "Just Now", "age": 0, "rank": 50.7, "rank_label": "score", "url": "https://www.naukri.com/job-listings-duck-creek-policy-developer-moxieit-digital-private-limited-mumbai-3-to-8-years-311226910365", "remote": false, "easy": true, "note": "API, SQL, Native, Development", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:311226910445", "board": "Naukri", "title": "Duck Creek Policy Developer", "company": "Moxieit Digital", "location": "Kochi", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "Just Now", "age": 0, "rank": 50.6, "rank_label": "score", "url": "https://www.naukri.com/job-listings-duck-creek-policy-developer-moxieit-digital-private-limited-kochi-3-to-8-years-311226910445", "remote": false, "easy": true, "note": "Development, API, SQL, Native", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:311226010240", "board": "Naukri", "title": "Junior Engineer (IT Infrastructure)", "company": "Entrust Software & Services", "location": "Chennai", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "2-4 Yrs", "posted": "Just Now", "age": 0, "rank": 49.7, "rank_label": "score", "url": "https://www.naukri.com/job-listings-junior-engineer-it-infrastructure-entrust-software-services-chennai-2-to-4-years-311226010240", "remote": false, "easy": false, "note": "Software, Management", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:301226502689", "board": "Naukri", "title": "Software Engineer, Associate (Oracle Apps DBA)", "company": "Infor", "location": "Bengaluru", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-3 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 47.2, "rank_label": "score", "url": "https://www.naukri.com/job-listings-software-engineer-associate-oracle-apps-dba-infor-bengaluru-1-to-3-years-301226502689", "remote": false, "easy": false, "note": "Software", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:161226500313", "board": "Naukri", "title": "Engineering - Web (Laravel/PHP, JS) Professional", "company": "Silver Hamster", "location": "Panipat", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "2-5 Yrs", "posted": "14 Days Ago", "age": 15, "rank": 46.5, "rank_label": "score", "url": "https://www.naukri.com/job-listings-engineering-web-laravel-php-js-professional-silver-hamster-panipat-2-to-5-years-161226500313", "remote": false, "easy": false, "note": "Angular, HTML", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:231226929515", "board": "Naukri", "title": "Engineer, Senior- Audio/DSP Development", "company": "Qualcomm", "location": "Hyderabad", "salary": "Not disclosed", "lpa": 20.0, "lpa_kind": "typical", "lpa_source": "typical for Qualcomm (Big tech, 0-2 yrs)", "mnc": true, "mnc_tier": "bigtech", "mnc_name": "Qualcomm", "experience": "3-8 Yrs", "posted": "7 Days Ago", "age": 8, "rank": 45.7, "rank_label": "score", "url": "https://www.naukri.com/job-listings-engineer-senior-audio-dsp-development-qualcomm-india-pvt-ltd-hyderabad-3-to-8-years-231226929515", "remote": false, "easy": false, "note": "", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:301226502746", "board": "Naukri", "title": "Security Engineer", "company": "Uffizio India Software Consultants", "location": "Valsad", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 44.0, "rank_label": "score", "url": "https://www.naukri.com/job-listings-security-engineer-uffizio-india-software-consultant-pvt-ltd-valsad-3-to-8-years-301226502746", "remote": false, "easy": false, "note": "Server, AWS", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:301226503532", "board": "Naukri", "title": "Application Support Coordinator", "company": "Bluewhyte Software Solutions", "location": "Kozhikode", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-5 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 41.6, "rank_label": "score", "url": "https://www.naukri.com/job-listings-application-support-coordinator-bluewhyte-software-solutions-kozhikode-1-to-5-years-301226503532", "remote": false, "easy": false, "note": "Operations", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:301226502822", "board": "Naukri", "title": "JC29122026 - BMC Sustaining Engineer", "company": "Amakshar Technology", "location": "Bengaluru", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 40.1, "rank_label": "score", "url": "https://www.naukri.com/job-listings-jc29122026-bmc-sustaining-engineer-amakshar-technology-bengaluru-3-to-8-years-301226502822", "remote": false, "easy": false, "note": "Linux, Development", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:301226922348", "board": "Naukri", "title": "Data Governance professional", "company": "Moxieit Digital", "location": "Gurugram, Noida, Hyderabad", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 40.0, "rank_label": "score", "url": "https://www.naukri.com/job-listings-data-governance-professional-moxieit-digital-private-limited-noida-hyderabad-gurugram-3-to-8-years-301226922348", "remote": false, "easy": true, "note": "AWS, SQL", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:181226025700", "board": "Naukri", "title": "MLOps Engineer", "company": "Aliqan Services", "location": "Noida, Bengaluru, Pune, Mumbai (All Areas), Chennai", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "12 Days Ago", "age": 13, "rank": 38.0, "rank_label": "score", "url": "https://www.naukri.com/job-listings-mlops-engineer-aliqan-services-noida-pune-chennai-bengaluru-mumbai-all-areas-3-to-8-years-181226025700", "remote": false, "easy": false, "note": "Operations, AWS", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:301226500625", "board": "Naukri", "title": "Engineer - Emerson AspenTech OMS", "company": "TRC Companies", "location": "Hyderabad", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-7 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 37.9, "rank_label": "score", "url": "https://www.naukri.com/job-listings-engineer-emerson-aspentech-oms-trc-companies-hyderabad-3-to-7-years-301226500625", "remote": false, "easy": false, "note": "Operations, AWS", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:301226502898", "board": "Naukri", "title": "Tarde Lifecycle Specialist", "company": "JPMorgan Chase Bank", "location": "Mumbai", "salary": "Not disclosed", "lpa": 19.0, "lpa_kind": "typical", "lpa_source": "typical for JPMorgan Chase (Finance / bank, 0-2 yrs)", "mnc": true, "mnc_tier": "finance", "mnc_name": "JPMorgan Chase", "experience": "3-8 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 37.9, "rank_label": "score", "url": "https://www.naukri.com/job-listings-tarde-lifecycle-specialist-jp-morgan-and-chase-mumbai-3-to-8-years-301226502898", "remote": false, "easy": false, "note": "Management", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:211226504165", "board": "Naukri", "title": "PI AF Engineer", "company": "Quest Global", "location": "Bengaluru", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-7 Yrs", "posted": "9 Days Ago", "age": 10, "rank": 36.1, "rank_label": "score", "url": "https://www.naukri.com/job-listings-pi-af-engineer-quest-global-engineering-services-private-limited-bengaluru-3-to-7-years-211226504165", "remote": false, "easy": false, "note": "Python, SQL", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:070325502493", "board": "Naukri", "title": "Software Engineer", "company": "Kongsberg Maritime", "location": "Navi Mumbai, Mumbai", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "4-6 Yrs", "posted": "30+ Days Ago", "age": 664, "rank": 36.1, "rank_label": "score", "url": "https://www.naukri.com/job-listings-software-engineer-kongsberg-maritime-mumbai-navi-mumbai-4-to-6-years-070325502493", "remote": false, "easy": false, "note": "Software", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:301226921090", "board": "Naukri", "title": "Virtualization Backup Engineer", "company": "Veeam Software", "location": "Bengaluru", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 35.4, "rank_label": "score", "url": "https://www.naukri.com/job-listings-virtualization-backup-engineer-veeam-software-private-limited-bengaluru-3-to-8-years-301226921090", "remote": false, "easy": false, "note": "Server", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:311226011316", "board": "Naukri", "title": "Operations claims underwriting", "company": "Fulcrum Worldwide Software", "location": "Pune", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "1-4 Yrs", "posted": "Just Now", "age": 0, "rank": 35.2, "rank_label": "score", "url": "https://www.naukri.com/job-listings-operations-claims-underwriting-fulcrum-worldwide-software-pune-1-to-4-years-311226011316", "remote": false, "easy": false, "note": "Operations", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:301226503449", "board": "Naukri", "title": "Project Coordinator", "company": "Smartify Software Solutions", "location": "Hyderabad", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-4 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 33.5, "rank_label": "score", "url": "https://www.naukri.com/job-listings-project-coordinator-smartify-software-solutions-llp-hyderabad-3-to-4-years-301226503449", "remote": false, "easy": false, "note": "Management, Software development", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:211226506869", "board": "Naukri", "title": "UEFI BIOS Engineer", "company": "Quest Global", "location": "Bengaluru", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "9 Days Ago", "age": 10, "rank": 32.2, "rank_label": "score", "url": "https://www.naukri.com/job-listings-uefi-bios-engineer-quest-global-engineering-services-private-limited-bengaluru-3-to-8-years-211226506869", "remote": false, "easy": false, "note": "Development", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:301226926076", "board": "Naukri", "title": "WAF, F5, Cloudflare CDN & Network Security Engineer", "company": "Suzva Software Technologies", "location": "Jaipur", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 31.9, "rank_label": "score", "url": "https://www.naukri.com/job-listings-waf-f5-cloudflare-cdn-network-security-engineer-suzva-software-technology-jaipur-3-to-8-years-301226926076", "remote": false, "easy": true, "note": "Management", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:301226926099", "board": "Naukri", "title": "WAF, F5, Cloudflare CDN & Network Security Engineer", "company": "Suzva Software Technologies", "location": "Jaipur", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 31.6, "rank_label": "score", "url": "https://www.naukri.com/job-listings-waf-f5-cloudflare-cdn-network-security-engineer-suzva-software-technology-jaipur-3-to-8-years-301226926099", "remote": false, "easy": true, "note": "Analysis", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:311226500536", "board": "Naukri", "title": "Attendant", "company": "College Of Art (college Of Art Delhi), New Delhi, Delhi", "location": "New Delhi", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "0-5 Yrs", "posted": "Just Now", "age": 0, "rank": 29.4, "rank_label": "score", "url": "https://www.naukri.com/job-listings-attendant-college-of-art-college-of-art-delhi-new-delhi-delhi-new-delhi-0-to-5-years-311226500536", "remote": false, "easy": false, "note": "", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:301226502897", "board": "Naukri", "title": "Project Management Executive", "company": "BMO Software", "location": "Chennai", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-7 Yrs", "posted": "1 Day Ago", "age": 1, "rank": 28.7, "rank_label": "score", "url": "https://www.naukri.com/job-listings-project-management-executive-bmo-software-chennai-3-to-7-years-301226502897", "remote": false, "easy": false, "note": "Delivery", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:311226500534", "board": "Naukri", "title": "Assistant Professor (01 Applied Art) (03 Visual Communication)", "company": "College Of Art (college Of Art Delhi), New Delhi, Delhi", "location": "New Delhi", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "0-5 Yrs", "posted": "Just Now", "age": 0, "rank": 28.3, "rank_label": "score", "url": "https://www.naukri.com/job-listings-assistant-professor-01-applied-art-03-visual-communication-college-of-art-college-of-art-delhi-new-delhi-delhi-new-delhi-0-to-5-years-311226500534", "remote": false, "easy": false, "note": "", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:311226500525", "board": "Naukri", "title": "Young Professionals (YPs)", "company": "Department For Promotion Of Industry And Internal Trade", "location": "New Delhi", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "0-5 Yrs", "posted": "Just Now", "age": 0, "rank": 28.2, "rank_label": "score", "url": "https://www.naukri.com/job-listings-young-professionals-yps-department-for-promotion-of-industry-and-internal-trade-new-delhi-0-to-5-years-311226500525", "remote": false, "easy": false, "note": "", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:311226500539", "board": "Naukri", "title": "Peon", "company": "College Of Art (college Of Art Delhi), New Delhi, Delhi", "location": "New Delhi", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "0-5 Yrs", "posted": "Just Now", "age": 0, "rank": 28.0, "rank_label": "score", "url": "https://www.naukri.com/job-listings-peon-college-of-art-college-of-art-delhi-new-delhi-delhi-new-delhi-0-to-5-years-311226500539", "remote": false, "easy": false, "note": "", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:311226500537", "board": "Naukri", "title": "Carpenter", "company": "College Of Art (college Of Art Delhi), New Delhi, Delhi", "location": "New Delhi", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "2-7 Yrs", "posted": "Just Now", "age": 0, "rank": 28.0, "rank_label": "score", "url": "https://www.naukri.com/job-listings-carpenter-college-of-art-college-of-art-delhi-new-delhi-delhi-new-delhi-2-to-7-years-311226500537", "remote": false, "easy": false, "note": "", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}, {"id": "naukri:311226500538", "board": "Naukri", "title": "Mechanic Gr. B", "company": "College Of Art (college Of Art Delhi), New Delhi, Delhi", "location": "New Delhi", "salary": "Not disclosed", "lpa": null, "lpa_kind": "", "lpa_source": "", "mnc": false, "mnc_tier": "", "mnc_name": "", "experience": "3-8 Yrs", "posted": "Just Now", "age": 0, "rank": 22.0, "rank_label": "score", "url": "https://www.naukri.com/job-listings-mechanic-gr-b-college-of-art-college-of-art-delhi-new-delhi-delhi-new-delhi-3-to-8-years-311226500538", "remote": false, "easy": false, "note": "", "ai": "", "new": true, "first_seen": "2026-12-31", "status": "", "status_note": ""}]</script>
+<script>
+  const ROWS = JSON.parse(document.getElementById('data').textContent);
+  const KEY = 'jobtracker.applied';
+  const TODAY = '2026-12-31';
+
+  const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };
+  const save = (v) => { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) {} };
+  let applied = load();
+  let filter = 'all';
+  let postedMax = null;   // null = any age
+  let query = '';
+
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, c => (
+    {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+  function visible(r) {
+    if (filter === 'new' && !r.new) return false;
+    if (filter === 'remote' && !r.remote) return false;
+    if (filter === 'easy' && !r.easy) return false;
+    if (filter === 'todo' && (applied[r.id] || r.status === 'applied')) return false;
+    if (filter === 'mnc' && !r.mnc) return false;
+    if (filter === 'pay' && !((r.lpa || 0) >= 10)) return false;
+    // Posted is a separate axis, so "remote" and "2 days" combine rather than
+    // replacing each other. A row with no readable date is excluded whenever a
+    // date filter is on - it cannot be shown to satisfy it.
+    if (postedMax !== null && (r.age === null || r.age > postedMax)) return false;
+    if (query) {
+      const hay = (r.title + ' ' + r.company + ' ' + r.location).toLowerCase();
+      if (!hay.includes(query)) return false;
+    }
+    return true;
+  }
+
+  function statusTag(r) {
+    const note = r.status_note ? ' title="' + esc(r.status_note) + '"' : '';
+    if (r.status === 'applied') return '<span class="tag easy"' + note + '>Applied by agent</span>';
+    if (r.status === 'would-apply') return '<span class="tag easy"' + note + '>Would apply</span>';
+    if (r.status === 'questionnaire') return '<span class="tag new"' + note + '>Needs your answer</span>';
+    if (r.status === 'offsite') return '<span class="tag"' + note + '>Company site</span>';
+    if (r.status === 'already') return '<span class="tag"' + note + '>Applied earlier</span>';
+    if (r.status) return '<span class="tag"' + note + '>' + esc(r.status) + '</span>';
+    return '';
+  }
+
+  function rowHtml(r) {
+    const done = !!applied[r.id] || r.status === 'applied';
+    const tags = [
+      statusTag(r),
+      r.new ? '<span class="tag new">New</span>' : '',
+      r.remote ? '<span class="tag remote">Remote</span>' : '',
+      r.easy ? '<span class="tag easy">One-click</span>' : '',
+      r.mnc ? '<span class="tag new" title="' + esc(r.mnc_name || '') + '">MNC' + (r.mnc_tier ? ' · ' + esc(r.mnc_tier) : '') + '</span>' : '',
+      r.lpa ? '<span class="tag' + (r.lpa >= 10 ? ' easy' : '') + '" title="' + esc(r.lpa_source || '') + '">' +
+                (r.lpa_kind === 'stated' ? '' : '~') + '₹' + esc(r.lpa) + ' LPA' + (r.lpa_kind === 'stated' ? '' : ' (' + esc(r.lpa_kind) + ')') + '</span>' : '',
+      '<span class="tag">' + esc(r.board) + '</span>',
+      (!r.new && r.first_seen) ? '<span class="tag">seen ' + esc(r.first_seen) + '</span>' : '',
+    ].join('');
+    return '' +
+      '<div class="row' + (done ? ' done' : '') + '" data-id="' + esc(r.id) + '">' +
+        '<input type="checkbox" ' + (done ? 'checked' : '') +
+          ' aria-label="Mark ' + esc(r.title) + ' as applied">' +
+        '<div>' +
+          '<div class="title"><a href="' + esc(r.url) + '" target="_blank" rel="noopener">' + esc(r.title) + '</a></div>' +
+          '<div class="company">' + esc(r.company) + '</div>' +
+          '<div class="tags">' + tags + '</div>' +
+          (r.note ? '<div class="note">' + esc(r.note) + '</div>' : '') +
+          (r.ai ? '<div class="note ai" title="from the local model">' + esc(r.ai) + '</div>' : '') +
+        '</div>' +
+        '<div class="meta"><div>' + (r.location ? esc(r.location) : '&mdash;') + '</div>' +
+          (r.salary ? '<div>' + esc(r.salary) + '</div>' : '') + '</div>' +
+        '<div class="meta">' + (r.experience ? '<div>' + esc(r.experience) + '</div>' : '') +
+          (r.posted ? '<div>' + esc(r.posted) + '</div>' : '') + '</div>' +
+        '<div class="rank">' + (r.rank == null ? '&mdash;' : esc(r.rank)) +
+          '<small>' + esc(r.rank_label) + '</small></div>' +
+      '</div>';
+  }
+
+  function render() {
+    const list = document.getElementById('list');
+    const shown = ROWS.filter(visible);
+    const boards = ['Naukri', 'LinkedIn'];
+    let html = '';
+    boards.forEach(board => {
+      const group = shown.filter(r => r.board === board);
+      if (!group.length) return;
+      html += '<div class="group-head"><h2>' + board + '</h2>' +
+              '<span class="count">' + group.length + ' shown</span></div>';
+      html += group.map(rowHtml).join('');
+    });
+    list.innerHTML = html || '<p class="empty">Nothing matches this filter.</p>';
+    stats();
+  }
+
+  function stats() {
+    const n = (id, v) => document.getElementById(id).textContent = v;
+    const doneCount = ROWS.filter(r => applied[r.id] || r.status === 'applied').length;
+    n('s-total', ROWS.length);
+    n('s-new', ROWS.filter(r => r.new).length);
+    n('s-remote', ROWS.filter(r => r.remote).length);
+    n('s-applied', doneCount);
+    n('s-left', ROWS.length - doneCount);
+  }
+
+  document.getElementById('list').addEventListener('change', (e) => {
+    if (e.target.type !== 'checkbox') return;
+    const row = e.target.closest('.row');
+    const id = row.getAttribute('data-id');
+    if (e.target.checked) applied[id] = { date: TODAY };
+    else delete applied[id];
+    save(applied);
+    row.classList.toggle('done', e.target.checked);
+    if (filter === 'todo') render(); else stats();
+  });
+
+  function wire(selector, apply) {
+    document.querySelectorAll(selector).forEach(chip => {
+      chip.addEventListener('click', () => {
+        apply(chip);
+        document.querySelectorAll(selector).forEach(c =>
+          c.setAttribute('aria-pressed', String(c === chip)));
+        render();
+      });
+    });
+  }
+  wire('.chip[data-filter]', chip => { filter = chip.dataset.filter; });
+  wire('.chip[data-posted]', chip => {
+    postedMax = chip.dataset.posted === 'any' ? null : Number(chip.dataset.posted);
+  });
+
+  document.getElementById('q').addEventListener('input', (e) => {
+    query = e.target.value.trim().toLowerCase();
+    render();
+  });
+
+  render();
+</script>
+
+<style>
+  details.fgrp { display: inline-block; vertical-align: middle; border: 1px solid rgba(127,127,127,.28);
+    border-radius: 12px; padding: 3px 6px; }
+  details.fgrp > summary { display: inline-flex; align-items: center; gap: 4px; cursor: pointer; list-style: none;
+    font-size: 0.6875rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; opacity: .7;
+    padding: 4px 4px; white-space: nowrap; user-select: none; }
+  details.fgrp > summary::-webkit-details-marker { display: none; }
+  details.fgrp > summary::before { content: "\25B8"; font-size: 0.625rem; transition: transform .15s; }
+  details.fgrp[open] > summary::before { transform: rotate(90deg); }
+  details.fgrp > summary:hover { opacity: 1; }
+  details.fgrp > .fbody { display: inline-flex; flex-wrap: wrap; gap: 6px; align-items: center; vertical-align: middle; margin-left: 4px; }
+  details.fgrp:not([open]) { opacity: .9; }
+  /* a filter field: a labelled group, always open - only the whole toolbar collapses */
+  span.fgrp { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 6px; vertical-align: middle;
+    border: 1px solid rgba(127,127,127,.28); border-radius: 12px; padding: 3px 8px; }
+  span.fgrp > .flabel { font-size: 0.6875rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+    opacity: .7; padding: 4px 2px; white-space: nowrap; }
+  span.fgrp > .fbody { display: inline-flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+
+  /* the whole filter toolbar can be hidden: only its Filters button stays */
+  .tb-toggle { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; font: inherit; font-size: 0.75rem; font-weight: 700;
+    letter-spacing: .05em; text-transform: uppercase; padding: 5px 10px; border-radius: 8px; border: 1px solid rgba(127,127,127,.35);
+    background: transparent; color: inherit; opacity: .85; flex: none; }
+  .tb-toggle:hover { opacity: 1; }
+  .tb-toggle::after { content: "\25B4"; font-size: 0.7rem; }
+  .tb-hidden .tb-toggle::after { content: "\25BE"; }
+  .tb-hidden > :not(.tb-toggle) { display: none !important; }
+  .tb-hidden { padding-top: 4px !important; padding-bottom: 4px !important; }
+
+  /* thin scrollbars that follow the page's light / dark theme */
+  :root { color-scheme: light dark; } :root[data-theme="light"] { color-scheme: light; } :root[data-theme="dark"] { color-scheme: dark; }
+  * { scrollbar-width: thin; }
+
+  /* V2 skin (the site's portfolio look): one layer over each page's own variables */
+  :root[data-ui="v2"] {
+    --bg: #E9EAE4; --surface: #FFFFFF; --surface-2: #F5F6F2; --card: #FFFFFF; --card2: #F5F6F2;
+    --ink: #11151A; --fg: #11151A; --muted: #4E575F; --line: #11151A; --line2: #C9CCC3;
+    --accent: #EE3D28; --accent-on: #FFFFFF; --accent-soft: rgba(238,61,40,.12); --accent-bg: rgba(238,61,40,.12);
+    --v2-mono: 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; --v2-display: 'Archivo Black', Impact, system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) { :root[data-ui="v2"]:not([data-theme="light"]) {
+    --bg: #0D1114; --surface: #151A1F; --surface-2: #1B2228; --card: #151A1F; --card2: #1B2228;
+    --ink: #ECEEE9; --fg: #ECEEE9; --muted: #98A4AC; --line: #2B333A; --line2: #232A30;
+    --accent: #FF5F49; --accent-on: #11151A; --accent-soft: rgba(255,95,73,.16); --accent-bg: rgba(255,95,73,.16); } }
+  :root[data-ui="v2"][data-theme="dark"] {
+    --bg: #0D1114; --surface: #151A1F; --surface-2: #1B2228; --card: #151A1F; --card2: #1B2228;
+    --ink: #ECEEE9; --fg: #ECEEE9; --muted: #98A4AC; --line: #2B333A; --line2: #232A30;
+    --accent: #FF5F49; --accent-on: #11151A; --accent-soft: rgba(255,95,73,.16); --accent-bg: rgba(255,95,73,.16); }
+  :root[data-ui="v2"] body, :root[data-ui="v2"] button, :root[data-ui="v2"] input, :root[data-ui="v2"] select, :root[data-ui="v2"] textarea {
+    font-family: 'Archivo', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+  :root[data-ui="v2"] h1, :root[data-ui="v2"] h2, :root[data-ui="v2"] h3 { font-family: var(--v2-display); font-weight: 400; letter-spacing: -.01em; }
+  :root[data-ui="v2"] .chip, :root[data-ui="v2"] .tag, :root[data-ui="v2"] .pill, :root[data-ui="v2"] .ghost, :root[data-ui="v2"] .tb-toggle,
+  :root[data-ui="v2"] details.fgrp > summary, :root[data-ui="v2"] span.fgrp > .flabel, :root[data-ui="v2"] .muted, :root[data-ui="v2"] th, :root[data-ui="v2"] code {
+    font-family: var(--v2-mono); letter-spacing: .02em; }
+  :root[data-ui="v2"] *:not(svg):not(path):not(circle) { border-radius: 0 !important; }
+  :root[data-ui="v2"] button, :root[data-ui="v2"] input, :root[data-ui="v2"] select, :root[data-ui="v2"] textarea,
+  :root[data-ui="v2"] .chip, :root[data-ui="v2"] .tb-toggle, :root[data-ui="v2"] details.fgrp, :root[data-ui="v2"] span.fgrp { border: 2px solid var(--line) !important; }
+  :root[data-ui="v2"] button, :root[data-ui="v2"] .chip, :root[data-ui="v2"] .tb-toggle { box-shadow: 2px 2px 0 var(--line); font-weight: 700; }
+  :root[data-ui="v2"] .chip[aria-pressed="true"], :root[data-ui="v2"] button[aria-pressed="true"] { background: var(--accent) !important; color: #fff !important; }
+  :root[data-ui="v2"] [class*="card"], :root[data-ui="v2"] .app, :root[data-ui="v2"] .stat, :root[data-ui="v2"] section,
+  :root[data-ui="v2"] .q, :root[data-ui="v2"] .row, :root[data-ui="v2"] article { border-color: var(--line) !important; box-shadow: 3px 3px 0 var(--line); }
+</style>
+<script>
+(function () {
+  "use strict";
+  // collapsible filter groups, open / closed remembered
+  document.querySelectorAll("details.fgrp[data-acc]").forEach(function (d) {
+    var key = "acc:" + d.getAttribute("data-acc");
+    try { var v = localStorage.getItem(key); if (v !== null) d.open = v === "1"; } catch (e) { /* private window */ }
+    d.addEventListener("toggle", function () {
+      try { localStorage.setItem(key, d.open ? "1" : "0"); } catch (e) { /* private window */ }
+    });
+  });
+
+  // a Filters button on every filter toolbar: hides / shows the whole bar
+  var kind = (document.title || "page").split(/\s+/).slice(0, 2).join("-").toLowerCase();
+  var bars = Array.prototype.filter.call(document.querySelectorAll(".bar-tools, section.controls, div.bar"), function (el) {
+    return el.querySelector(".chip, input[type=search], .search, select");   // a real filter bar, not a progress bar
+  });
+  bars.forEach(function (bar, i) {
+    if (bar.querySelector(":scope > .tb-toggle")) return;
+    var key = "tb:" + kind + ":" + i, btn = document.createElement("button");
+    btn.type = "button"; btn.className = "tb-toggle";
+    function paint(hidden) {
+      bar.classList.toggle("tb-hidden", hidden);
+      btn.textContent = hidden ? "Show filters" : "Filters";
+      btn.setAttribute("aria-expanded", hidden ? "false" : "true");
+      btn.title = hidden ? "Show the filters" : "Hide the filters";
+    }
+    var hidden = false;
+    try { hidden = localStorage.getItem(key) === "1"; } catch (e) {}
+    bar.insertBefore(btn, bar.firstChild);
+    paint(hidden);
+    btn.addEventListener("click", function () {
+      var h = !bar.classList.contains("tb-hidden"); paint(h);
+      try { h ? localStorage.setItem(key, "1") : localStorage.removeItem(key); } catch (e) {}
+    });
+  });
+
+  // the site's theme / skin changed while this page is open: follow it
+  window.addEventListener("storage", function (e) {
+    if (e.key !== "jh:theme" && e.key !== "jh:ui") return;
+    var r = document.documentElement, t = localStorage.getItem("jh:theme") || "auto";
+    if (t === "light" || t === "dark") r.setAttribute("data-theme", t); else r.removeAttribute("data-theme");
+    if (localStorage.getItem("jh:ui") === "v2") r.setAttribute("data-ui", "v2"); else r.removeAttribute("data-ui");
+  });
+})();
+</script>
+
