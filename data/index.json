@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-01T09:49:38Z",
+ "updated": "2027-01-01T10:43:15Z",
  "items": [
+  {
+   "id": "naukri-20270101-104314-naukri-openings-2026-12-02-run-3",
+   "kind": "naukri",
+   "title": "Naukri openings 2026-12-02 run 3",
+   "when": "2027-01-01T10:43:14Z",
+   "file": "data/naukri/naukri-20270101-104314-naukri-openings-2026-12-02-run-3.html",
+   "bytes": 70688,
+   "meta": {
+    "jobs_file": "data/naukri/naukri-20270101-104314-naukri-openings-2026-12-02-run-3.jobs.json"
+   }
+  },
   {
    "id": "careers-20270101-094938-engineer-senior-software-developer-sse-s",
    "kind": "careers",
