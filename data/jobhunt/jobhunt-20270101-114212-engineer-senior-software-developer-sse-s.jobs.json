@@ -1,0 +1,174 @@
+[
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "RF Systems Engineer",
+  "company": "Loftorbital",
+  "url": "https://www.arbeitnow.fr/jobs/companies/loftorbital/rf-systems-engineer-toulouse-occitanie-406148",
+  "country": "DE",
+  "location": "Toulouse, Occitanie",
+  "remote": false,
+  "posted": "2027-01-01",
+  "posted_at": "2027-01-01T06:07:32+00:00",
+  "posted_raw": 1798783652,
+  "salary": "",
+  "snippet": "Wanna join the adventure? Loft Orbital is making space simple. We build and operate reliable, shareable satellites that give customers a faster, simpler path to orbit. By combining flight-proven spacecraft platforms with our own hardware and software, we make it easier to deploy missions in space. As an RF Systems Engineer, you'll contribute to the design, development, and integration of communica",
+  "description": "Wanna join the adventure? Loft Orbital is making space simple. We build and operate reliable, shareable satellites that give customers a faster, simpler path to orbit. By combining flight-proven spacecraft platforms with our own hardware and software, we make it easier to deploy missions in space. As an RF Systems Engineer, you'll contribute to the design, development, and integration of communication systems across our satellite connectivity and next-generation RF payload programs. You'll work on RF system architecture, signal processing algorithms, and performance analysis, collaborating closely with FPGA , embedded software, systems, and hardware engineers to develop and integrate complex RF technologies. This role is ideal for an engineer who enjoys working at the intersection of RF hardware and signal processing, solving challenging technical problems, and seeing their work go from initial design to in-orbit operation. About this Role: Contribute to the design and development of RF systems for satellite connectivity and payload applications, including architecture, requirements, and technical trade-offs. Perform RF link budget analysis and evaluate subsystem performance across S-band, X-band, and inter-satellite link (ISL) applications. Develop and optimize signal processing algorithms for RF payloads using MATLAB and related simulation tools. Support RF payload development across the signal chain, from antennas and RF frontends to ADCs and SDR systems, including signal detection and geolocation. Collaborate with FPGA , embedded software, and systems teams to translate RF requirements into implementable solutions and integrate signal processing algorithms. Define and track system requirements, documenting technical decisions, integration activities, and verification results. Support RF testing, hardware integration, troubleshooting, and performance verification through AIT and in-orbit commissioning. Work across engineering and AIT teams to drive successful development and integration of RF systems and payloads. Must Haves: 2+ years of experience in Radio Frequency ( RF ) systems engineering, subsystem integration, or a closely related field. Proven experience with RF system integration, debugging, testing, and performance analysis. Experience with signal processing algorithms, including the ability to model, analyze, or evaluate RF signal processing approaches. Knowledge of RF communication systems and subsystems, particularly S-band and X-band communications. Experience with RF link budget calculations and RF system-level performance analysis. Hands-on experience with RF hardware, test equipment, and subsystem validation. Demonstrated ability to independently drive technical activities and collaborate across system and software integration efforts. Excellent communication, problem-solving, and teamwork skills. Fluency in both French and English. Nice to Haves: Experience with Software-Defined Radio ( SDR ) architectures and development. Familiarity with FPGA -based signal processing, including experience working with FPGA teams to implement digital signal processing algorithms or IP blocks. Knowledge of key SDR components and technologies, including channelizers, analog-to-digital converters ( ADC ), and digital-to-analog converters ( DAC ). Experience using MATLAB for signal processing, modeling, simulation, or algorithm development. Experience translating system-level RF and signal processing requirements into FPGA or embedded software implementation requirements. Experience with antenna systems, RF frontends, and RF payload architecture. Familiarity with RF geolocation, signal detection, spectrum analysis, or SIGINT -related applications. Experience with RF testing, integration, and performance verification in an aerospace or satellite environment. Some of Our Awesome Benefits: Equity, we want you to have an active role in our success Up to 35 days of Paid Time Off (vacations & RTT ) and flexible working hours, we want you to be at your best Health and life insurance, we care about your health Lunch Vouchers, because let’s be honest, we love food! (we even have a slack channel about it #loft-gourmand ) Cross-office travel opportunities between San Francisco, Colorado, and Toulouse to learn from our differences Company and team off-sites and many other events to work & celebrate together Relocation assistance to Toulouse when applicable * Research shows that while men apply to jobs where they meet an average of 60% of the criteria, women and other underrepresented people tend to only apply when they meet 100% of the qualifications. At Loft, we value respectful debate and people who aren’t afraid to challenge assumptions. We strongly encourage you to apply, even if you don’t check all the boxes. Who We Are Loft: Space Made Simple. Founded in 2017, Loft provides governments, companies, and research institutions with a fast, reliable, and simple way to deploy missions in orbit. We integrate, launch, and operate spacecraft, offering end-to-end missions as a service across Earth observation, IoT connectivity, on-orbit AI, national security missions, and more. Leveraging our existing space infrastructure and an extensive inventory of satellite buses, Loft is reducing years-long integration and launch timelines to months. With more than 30 missions flown, Loft’s flight heritage and proven technologies enable customers to focus on their mission objectives. With a growing fleet on track to reach 30 satellites by 2027, we are scaling up quickly across our offices in San Francisco, CA | Golden, CO | and Toulouse, France to meet accelerating demand for space infrastructure. As an international company your resume will be reviewed by people across our offices so please attach a copy in English. Find more English Speaking Jobs in France on Arbeitnow",
+  "skills": [
+   "RF Systems & Signal Processing"
+  ],
+  "employment_type": "Full time",
+  "exp_min": 2.0,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "fit",
+  "exp_class": "A",
+  "exp_class_label": "DIRECT MATCH",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 42.1,
+  "matched_skills": [
+   "data structures",
+   "english"
+  ],
+  "missing_skills": [
+   "fpga",
+   "embedded",
+   "matlab",
+   "french",
+   "iot",
+   "artificial intelligence"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "06c7ad69b876",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…Toulouse to learn from our differences Company and team off-sites and many other events to work & celebrate together Relocation assistance to Toulouse when applicable * Research shows that while men apply to jobs where they meet an average of 60% of the criteria, women and other underrepresented…"
+   },
+   "semantic": 0.213,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong backend experience with Kafka, PostgreSQL, and AWS aligns well with RF system integration and signal processing algorithm development.",
+    "gaps": "Lacks direct RF hardware integration, FPGA, and MATLAB experience required for this role."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Toulouse%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Toulouse%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Toulouse%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Senior%20engineer%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Senior%20engineer%22%29%20%22Toulouse%22"
+     }
+    }
+   }
+  }
+ },
+ {
+  "source": "arbeitnow",
+  "source_name": "Arbeitnow",
+  "title": "Onboard Software Engineer - Peripheral Services",
+  "company": "Loftorbital",
+  "url": "https://www.arbeitnow.fr/jobs/companies/loftorbital/onboard-software-engineer-peripheral-services-toulouse-occitanie-226814",
+  "country": "DE",
+  "location": "Toulouse, Occitanie",
+  "remote": false,
+  "posted": "2027-01-01",
+  "posted_at": "2027-01-01T06:07:32+00:00",
+  "posted_raw": 1798783652,
+  "salary": "",
+  "snippet": "Wanna join the adventure? Loft’s Onboard Software group provides the on-orbit software that powers our satellite fleet — from the Linux services running on the Hub’s onboard computers, to the containerized workloads executing customer applications in low Earth orbit. The Peripheral Services team owns the software that integrates third-party devices and payloads into Loft’s standardized satellite p",
+  "description": "Wanna join the adventure? Loft’s Onboard Software group provides the on-orbit software that powers our satellite fleet — from the Linux services running on the Hub’s onboard computers, to the containerized workloads executing customer applications in low Earth orbit. The Peripheral Services team owns the software that integrates third-party devices and payloads into Loft’s standardized satellite platform. We enable the control and monitoring of many key spacecraft components, including optical payloads, radios, power controllers, and GNSS receivers. Many of these components are reused across all satellite programs and form the building blocks of our onboard architecture. The applications developed by our team handle the low-level communication protocol details, exposing the connected devices behind standardized APIs used across mission operations. The team is also responsible for the automation and orchestration that allows Loft to safely and reliably operate the equipment at scale. In this role, you’ll help develop the software that connects diverse spacecraft hardware to the rest of the platform, and ultimately enables successful missions in orbit. About this role: Design, implement, and refine software with a high degree of ownership, driving impactful features from concept through delivery while ensuring robustness and reliability. Review code, provide clear feedback, and enforce adherence to established development processes, style guides, and design standards to maintain consistency and quality across the codebase. Design and implement unit and integration tests for both self-authored and peer-authored code. Utilize version control systems to create feature branches, push code, and merge approved code into production branches. Contribute to the onboard software architecture through design proposals and collaborative review Participate in the review and enhancement of software development processes and design standards. Coordinate with downstream teams on the distribution and adoption of the latest releases. In addition to responsibilities within onboard software, you’ll have the opportunity to directly be involved in operating our on-orbit fleet of satellites. Must Haves: 3+ years' software engineering experience, using programming languages including C/C++ (C++11 or newer) and Python. Proficiency with Git and collaborative development workflows Experience with continuous integration tools (GitLab-CI, Jenkins, or similar). Knowledge of build systems (e.g., Make, CMake). Understanding of distributed architecture. Familiarity with networking protocols (e.g., UDP , TCP, IP) and POSIX standards. Experience in developing multi-threaded applications. Previous team leader or manager role Nice to Haves: Familiarity with additional programming languages, such as Go or Rust. Experience with embedded Linux operation, including Yocto, device trees, systemd, and Linux on ARM platforms. Proficiency with unit test frameworks (e.g., pytest, Googletest, Unity) Experience with middleware framework (gRPC, ZMQ / NATS , etc.) Experience with containerization technologies (Docker, K3S , systemd-nspawn) Experience with space systems and concepts Some of Our Awesome Benefits: Equity, we want you to have an active role in our success Up to 35 days of Paid Time Off (vacations & RTT ) and flexible working hours, we want you to be at your best Health and life insurance, we care about your health Lunch Vouchers, because let’s be honest, we love food! (we even have a slack channel about it #loft-gourmand ) Cross-office travel opportunities between San Francisco, Colorado, and Toulouse to learn from our differences Company and team off-sites and many other events to work & celebrate together Relocation assistance to Toulouse when applicable * Research shows that while men apply to jobs where they meet an average of 60% of the criteria, women and other underrepresented people tend to only apply when they meet 100% of the qualifications. At Loft, we value respectful debate and people who aren’t afraid to challenge assumptions. We strongly encourage you to apply, even if you don’t check all the boxes. Who We Are Loft: Space Made Simple. Founded in 2017, Loft provides governments, companies, and research institutions with a fast, reliable, and simple way to deploy missions in orbit. We integrate, launch, and operate spacecraft, offering end-to-end missions as a service across Earth observation, IoT connectivity, on-orbit AI, national security missions, and more. Leveraging our existing space infrastructure and an extensive inventory of satellite buses, Loft is reducing years-long integration and launch timelines to months. With more than 30 missions flown, Loft’s flight heritage and proven technologies enable customers to focus on their mission objectives. With a growing fleet on track to reach 30 satellites by 2027, we are scaling up quickly across our offices in San Francisco, CA | Golden, CO | and Toulouse, France to meet accelerating demand for space infrastructure. As an international company your resume will be reviewed by people across our offices so please attach a copy in English. Find more English Speaking Jobs in France on Arbeitnow",
+  "skills": [
+   "Onboard Software"
+  ],
+  "employment_type": "Full time",
+  "exp_min": 3.0,
+  "exp_max": null,
+  "seniority": "",
+  "fit": "stretch",
+  "exp_class": "C",
+  "exp_class_label": "STRETCH OPPORTUNITY",
+  "freshness": "Very fresh",
+  "relevance": 1.0,
+  "score": 38.7,
+  "matched_skills": [
+   "linux",
+   "english",
+   "ci/cd",
+   "docker"
+  ],
+  "missing_skills": [
+   "monitoring",
+   "integration testing",
+   "c++",
+   "python",
+   "git",
+   "gitlab ci",
+   "jenkins",
+   "rust"
+  ],
+  "also_on": [],
+  "query": "",
+  "id": "0fa9e3e02981",
+  "extra": {
+   "salary_stated": false,
+   "reloc": {
+    "label": "yes",
+    "relocation": "yes",
+    "visa": "unknown",
+    "evidence": "…Toulouse to learn from our differences Company and team off-sites and many other events to work & celebrate together Relocation assistance to Toulouse when applicable * Research shows that while men apply to jobs where they meet an average of 60% of the criteria, women and other underrepresented…"
+   },
+   "semantic": 0.358,
+   "score_confidence": "high",
+   "ai_summary": {
+    "why": "Strong backend experience with Kafka, PostgreSQL, and AWS aligns well with the onboard software architecture and CI/CD needs.",
+    "gaps": "Lacks specific C/C++ and Python proficiency required for satellite platform integration."
+   },
+   "is_mnc": false,
+   "contacts": {
+    "domain": "",
+    "site": "",
+    "emails": [],
+    "people": [],
+    "searches": {
+     "Tech recruiters": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Technical%20Recruiter%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22Recruiter%22%29%20%22Toulouse%22"
+     },
+     "Engineering managers": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Engineering%20Manager%22%20OR%20%22Team%20Lead%22%29%20%22Toulouse%22"
+     },
+     "Head of Engineering / CTO": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Head%20of%20Engineering%22%20OR%20%22VP%20Engineering%22%20OR%20%22CTO%22%29%20%22Toulouse%22"
+     },
+     "Senior engineer": {
+      "linkedin": "https://www.linkedin.com/search/results/people/?keywords=%22Loftorbital%22%20%28%22Senior%20engineer%22%29%20%22Toulouse%22",
+      "google": "https://www.google.com/search?q=site%3Alinkedin.com/in%20%22Loftorbital%22%20%28%22Senior%20engineer%22%29%20%22Toulouse%22"
+     }
+    }
+   }
+  }
+ }
+]
